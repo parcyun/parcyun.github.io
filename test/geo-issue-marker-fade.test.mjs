@@ -1,0 +1,6 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {advanceIssueMarkerFade} from '../src/components/geoIssueMarkerFade.js';
+test('enter and exit retain intermediate opacity before completing',()=>{const state={};const entry=advanceIssueMarkerFade(state,1,.06);assert.ok(entry>0&&entry<1);for(let i=0;i<4;i++)advanceIssueMarkerFade(state,1,.06);assert.equal(state.value,1);const exit=advanceIssueMarkerFade(state,0,.04);assert.ok(exit>0&&exit<1);for(let i=0;i<5;i++)advanceIssueMarkerFade(state,0,.04);assert.equal(state.value,0);});
+test('rapid filter reversal continues from the current opacity',()=>{const state={};advanceIssueMarkerFade(state,1,.1);const before=advanceIssueMarkerFade(state,0,.04);const after=advanceIssueMarkerFade(state,1,0);assert.equal(after,before);assert.ok(advanceIssueMarkerFade(state,1,.04)>before);});
+test('reduced motion switches immediately',()=>{const state={};assert.equal(advanceIssueMarkerFade(state,1,.01,true),1);assert.equal(advanceIssueMarkerFade(state,0,.01,true),0);});
+
+test('horizon and map-transition opacity changes also interpolate',()=>{const state={};advanceIssueMarkerFade(state,1,.1,true);const value=advanceIssueMarkerFade(state,.3,.03);assert.ok(value>.3&&value<1);});

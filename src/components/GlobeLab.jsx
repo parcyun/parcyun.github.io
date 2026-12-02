@@ -4,6 +4,9 @@ import useGeoMusic from "./useGeoMusic.js";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import GeoGame from './GeoGame.jsx';
 import {preloadPhotoCatalog} from './geoPhotoPreload.js';
+import './geoWorldIssues.css';
+import {advanceIssueMarkerFade} from './geoIssueMarkerFade.js';
+import GeoWorldIssueCard from './GeoWorldIssueCard.jsx';
 import GeoMobileNavigation from './GeoMobileNavigation.jsx';
 import { buildGamePools } from './geoGameData.js';
 import { STARDUST_FRAGMENT } from './globeStarlight.js';
@@ -309,6 +312,93 @@ function DraggablePanel({corner,onDock,otherCorner,className,children,collapsed,
   return <div ref={ref} className={'floaty'+(dragging?' dragging':'')+(collapsed?' collapsed':'')+(className?' '+className:'')} onPointerDown={onDown}>{children}</div>;
 }
 
+// Example placements for visual review; these are not verified news locations.
+const WORLD_ISSUE_DEMOS=[
+  {
+    "id": "climate",
+    "kind": "기후와 재난",
+    "icon": "M8 4v10a5 5 0 1 0 8 0V4a4 4 0 0 0-8 0Zm4 4v9m-2 1h4M19 4h2m-2 4h2",
+    "continent": "아시아",
+    "country": "대한민국",
+    "name": "동아시아",
+    "lon": 127,
+    "lat": 37,
+    "title": "더워지는 지구와 우리 생활",
+    "summary": "기후와 재난에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "forest",
+    "kind": "환경과 생태",
+    "icon": "M5 19C-1 8 11 3 21 3c0 12-5 19-16 16Zm0 0L16 8",
+    "continent": "남아메리카",
+    "country": "브라질",
+    "name": "남아메리카",
+    "lon": -60,
+    "lat": -5,
+    "title": "숲과 함께 살아가는 사람들",
+    "summary": "환경과 생태에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "water",
+    "kind": "자원과 에너지",
+    "icon": "M9 3S3 10 3 14a6 6 0 0 0 10 4M19 3l-7 10h6l-2 8 7-11h-6Z",
+    "continent": "아프리카",
+    "country": "케냐",
+    "name": "동아프리카",
+    "lon": 38,
+    "lat": 0,
+    "title": "깨끗한 물과 에너지를 함께 나누려면",
+    "summary": "자원과 에너지에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "poverty",
+    "kind": "빈곤과 불평등",
+    "icon": "M3 13h18a9 9 0 0 1-18 0Zm2 8h14M8 9V5m4 4V3m4 6V5",
+    "continent": "아시아",
+    "country": "네팔",
+    "name": "남아시아",
+    "lon": 84,
+    "lat": 28,
+    "title": "모두가 든든한 하루를 보내려면",
+    "summary": "빈곤과 불평등에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "peace",
+    "kind": "전쟁과 평화",
+    "icon": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 0v20M12 12l-7 7m7-7 7 7",
+    "continent": "유럽",
+    "country": "우크라이나",
+    "name": "동유럽",
+    "lon": 31,
+    "lat": 49,
+    "title": "평화로운 일상을 지키는 노력",
+    "summary": "전쟁과 평화에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "rights",
+    "kind": "인권과 공존",
+    "icon": "M8 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm8 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM2 21v-6a4 4 0 0 1 8 0v6m4 0v-6a4 4 0 0 1 8 0v6M10 17h4",
+    "continent": "유럽",
+    "country": "독일",
+    "name": "중부유럽",
+    "lon": 10,
+    "lat": 51,
+    "title": "서로 다른 우리가 함께 살아가는 방법",
+    "summary": "인권과 공존에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  },
+  {
+    "id": "health",
+    "kind": "건강과 질병",
+    "icon": "M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z",
+    "continent": "북아메리카",
+    "country": "미국",
+    "name": "북아메리카",
+    "lon": -100,
+    "lat": 39,
+    "title": "누구나 건강하게 살아갈 권리",
+    "summary": "건강과 질병에 관해 함께 생각해 보는 디자인 예시입니다. 실제 기사나 해당 국가의 상황을 설명하는 자료는 아닙니다."
+  }
+];
 export default function GlobeLab(){
   const musicControls=useGeoMusic();
   const {musicEnabled,toggleMusic}=musicControls;
@@ -320,12 +410,21 @@ export default function GlobeLab(){
     const idle=window.requestIdleCallback?.(start,{timeout:1500});if(idle===undefined)timer=setTimeout(start,500);
     return()=>{cancelled=true;clearTimeout(timer);if(idle!==undefined)window.cancelIdleCallback(idle);for(const image of images)image.onload=image.onerror=null;};
   },[]);
+  const issueLayerRef=useRef(null),issuePrevious=useRef(null);
+  const [issueCategory,setIssueCategory]=useState(null);
+  const [issueArticles,setIssueArticles]=useState([]);
+  useEffect(()=>{const controller=new AbortController();fetch('/geoweb-issues/articles.json',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[]);
+  const [issuesEnabled,setIssuesEnabled]=useState(false),[selectedIssue,setSelectedIssue]=useState(null);
+  useEffect(()=>{if(!selectedIssue)return;const close=event=>{if(event.key==='Escape')setSelectedIssue(null);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[selectedIssue]);
   const mountRef=useRef(null),labelRef=useRef(null),api=useRef({}),toolsRef=useRef(null),toolsSize=useRef(null),toolsAnimation=useRef(null);
   const [gameActive,setGameActive]=useState(false),[gameWipe,setGameWipe]=useState(false),[gamePools,setGamePools]=useState(null);
   useEffect(()=>gamePools?preloadPhotoCatalog(gamePools):undefined,[gamePools]);
   const gameSnapshot=useRef(null),gameTimers=useRef([]);
   const S=useRef({view:'flat',country:false,dayNight:false,dnPlay:true,month:6,grat:true,eq:true,prime:true,dateline:true,step:20,sunLon:-90,climate:false,climateZones:ALL_CLIMATE_SELECTION,terrain:false,terrainLayers:EMPTY_LANDFORM_SELECTION});
   const [view,setView]=useState('flat');
+  useEffect(()=>{S.current.issuesEnabled=issuesEnabled;S.current.issueCategory=issueCategory;},[issuesEnabled,issueCategory]);
+  useEffect(()=>{S.current.issueSelected=!!selectedIssue;},[selectedIssue]);
+  const openIssue=issue=>{S.current.issueSelected=true;S.current.focusReq={lon:issue.lon,lat:issue.lat};setSelectedIssue(issue);if(view==='globe')api.current.goView?.('globe');else setView('globe');};
   const [country,setCountry]=useState(false),[dayNight,setDayNight]=useState(false),[dnPlay,setDnPlay]=useState(true),[month,setMonth]=useState(6);
   const [grat,setGrat]=useState(true),[eq,setEq]=useState(true),[prime,setPrime]=useState(true),[dateline,setDateline]=useState(true),[step,setStep]=useState(20);
   const [sel,setSel]=useState(null),[status,setStatus]=useState('로딩 중…');
@@ -342,6 +441,17 @@ export default function GlobeLab(){
   const [panels,setPanels]=useState({tools:'tl',legend:'tr'}); // #6 기본: 도구=좌상, 대륙/대양=우상 · #5 드래그로 이동/스냅
   const [toolsCollapsed,setToolsCollapsed]=useState(()=>typeof window!=='undefined'&&window.matchMedia('(max-width:760px)').matches); // 도구 상자 접힘
   const [legendCollapsed,setLegendCollapsed]=useState(()=>typeof window!=='undefined'&&window.matchMedia('(max-width:760px)').matches); // 대륙/대양 상자 접힘
+  const closeIssues=()=>{
+    const previous=issuePrevious.current;issuePrevious.current=null;
+    setIssuesEnabled(false);setIssueCategory(null);setSelectedIssue(null);S.current.issueSelected=false;
+    if(previous){setToolsCollapsed(previous.toolsCollapsed);setLegendCollapsed(previous.legendCollapsed);S.current.focusReq=previous.camera;setView(previous.view);if(view===previous.view)api.current.goView?.(previous.view);window.dispatchEvent(new CustomEvent('geo-restore-mobile-tools',{detail:previous.mobilePanel}));}
+  };
+  const enterIssues=()=>{
+    if(issuesEnabled){closeIssues();return;}
+    issuePrevious.current={view,toolsCollapsed,legendCollapsed,camera:api.current.captureView?.(),mobilePanel:document.querySelector('.gl-app')?.dataset.mobilePanel||''};
+    setIssuesEnabled(true);setSelectedIssue(null);setToolsCollapsed(true);setLegendCollapsed(true);setView('globe');window.dispatchEvent(new Event('geo-close-mobile-tools'));
+  };
+
   const [lang,setLang]=useState('ko'); // #10 언어 토글(한국어/영어)
   useLayoutEffect(()=>{
     const node=toolsRef.current;if(!node)return;
@@ -349,7 +459,7 @@ export default function GlobeLab(){
     toolsAnimation.current?.cancel();
     const target=node.getBoundingClientRect();toolsSize.current={width:target.width,height:target.height};
     if(!current||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    const animation=node.animate([{width:`${current.width}px`,height:`${current.height}px`},{width:`${target.width}px`,height:`${target.height}px`}],{duration:360,easing:'cubic-bezier(.22,1,.36,1)'});
+    const animation=node.animate([{width:`${current.width}px`},{width:`${target.width}px`}],{duration:360,easing:'cubic-bezier(.22,1,.36,1)'});
     toolsAnimation.current=animation;animation.finished.then(()=>{if(toolsAnimation.current===animation)toolsAnimation.current=null;}).catch(()=>{});
   },[climate,terrain,lang,toolsCollapsed]);
   useEffect(()=>()=>toolsAnimation.current?.cancel(),[]);
@@ -390,7 +500,7 @@ export default function GlobeLab(){
   useEffect(()=>{S.current.population=population;S.current.populationCompare=populationCompare;},[population,populationCompare]);
   useEffect(()=>{S.current.terrain=terrain;S.current.terrainLayers=terrainLayers;if(api.current.applySel)api.current.applySel(S.current.sel);},[terrain,terrainLayers]);
   useEffect(()=>{S.current.trueSize=trueSize;if(api.current.refreshTrueSize)api.current.refreshTrueSize();},[trueSize,sel,view]);
-  useEffect(()=>{S.current.northUp=northUp;if(api.current.applyNorthUp)api.current.applyNorthUp(northUp);},[northUp,view]);
+  useEffect(()=>{S.current.northUp=issuesEnabled||northUp;if(api.current.applyNorthUp)api.current.applyNorthUp(issuesEnabled||northUp);},[northUp,view,issuesEnabled]);
   useEffect(()=>{S.current.lang=lang;if(api.current.setMapLang)api.current.setMapLang(lang);},[lang]); // #3 지도 라벨 언어 동기화
   useEffect(()=>{
     if(!searchQuery.trim()){setSearchBusy(false);setSearchResults([]);return;}
@@ -616,7 +726,7 @@ export default function GlobeLab(){
       const flatSafeZmin=()=>{const w=mount.clientWidth,h=mount.clientHeight;if(!(w>0&&h>0))return VIEW.flat.zmin; // mount이 아직 0×0(초기 레이아웃 전)이면 aspect가 NaN → zoom NaN → 화면 blank. 폴백으로 기본 zmin 사용.
         return Math.max(VIEW.flat.zmin,(w/h)*1.08/(Math.PI*MS));};
       let tr=null,cloneFadeT=0,nuAnim=null; // nuAnim: 정북 고정 레벨링 애니메이션(#4)
-      const goView=(v)=>{const to=VIEW[v];
+      const goView=(v)=>{nuAnim=null;const to=VIEW[v];
         // 현재 화면 상태로 소스 중심 경위도(rad) 산출 → 뷰 전환 후에도 같은 지점 유지(#5)
         const m=U.morph.value,l=U.lens.value; let clR,claR;
         const home=S.current.homeReq;S.current.homeReq=false;
@@ -650,7 +760,7 @@ export default function GlobeLab(){
         const srcScale=(m>0.5)?MS/cosLat:(l>0.5?STE:1.0); // 소스 중심 월드스케일: 평면=MS/cos, 렌즈=STE, 지구본=1
         let toZoomv=to.zoom;
         if(focus&&!home){
-          toZoomv={flat:2.15,lens:0.78,globe:1.75}[v]||to.zoom;
+          toZoomv=focus.zoom??({flat:2.15,lens:0.78,globe:1.75}[v]||to.zoom);
           toZoomv=THREE.MathUtils.clamp(toZoomv,v==='flat'?flatSafeZmin():to.zmin,to.zmax);
         } else if(!home){ // 홈(⟳)은 기본 zoom 리셋. 그 외에는 소스 중심 크기에 맞춰 목표 zoom 계산
           if(v==='lens') toZoomv=THREE.MathUtils.clamp(srcScale*camera.zoom/STE,VIEW.lens.zmin,VIEW.lens.zmax);
@@ -670,7 +780,7 @@ export default function GlobeLab(){
       // #2 정북 고정: "적도로 되돌리는 것"이 아니라, 현재 보고 있는 지점은 그대로 둔 채 지구본의 극축(북극)이 화면 위(정방향)를
       //   향하도록 레벨링. 원리: uRotX(위도 틸트)를 0으로 만들면 북극이 월드 +Y = 화면 위가 됨. 대신 그 위도를 보기 위해
       //   카메라를 그 지점 방향으로 옮김(중심 유지). 레벨링 후엔 자유 궤도(수평=경도 자전, 수직=위도 이동)로도 북극이 계속 위.
-      const applyNorthUp=(on)=>{ if(!controls)return;
+      const applyNorthUp=(on)=>{ if(!controls||tr)return;
         controls.minPolarAngle=0; controls.maxPolarAngle=Math.PI; // polar 잠금 없음(자유 궤도)
         if(S.current.view==='globe'&&on){
           const tgt=controls.target;
@@ -719,7 +829,7 @@ export default function GlobeLab(){
         if(sel.type==='country')feats=world.features.filter(f=>f.properties.n===sel.name);
         else if(sel.type==='continent')feats=world.features.filter(f=>f.properties.c===sel.key);
         if(feats&&feats.length)buildGhost(feats); else removeGhost(); };
-      api.current={applyGrid,applySel,onDN,dolly,goView,applySat,refreshTrueSize,applyNorthUp,
+      api.current={captureView:()=>({lon:centerLonRad()*R2D,lat:centerLatRad()*R2D,zoom:camera.zoom}),applyGrid,applySel,onDN,dolly,goView,applySat,refreshTrueSize,applyNorthUp,
         tsDrag:{begin:()=>{if(tsGhost&&S.current.trueSize){tsDragging=true;return true;}return false;},
           move:(wx,wy)=>{if(tsDragging)updateGhost(wx,wy);},end:()=>{tsDragging=false;},active:()=>tsDragging},
         pickContinent:(k)=>setSel(sameSel(S.current.sel,{type:'continent',key:k})?null:{type:'continent',key:k}),
@@ -825,11 +935,15 @@ export default function GlobeLab(){
       const sizeObserver=new ResizeObserver(onResize);sizeObserver.observe(mount);
       const clock=new THREE.Clock(),v3=new THREE.Vector3();
       const reducedStars=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const issueMarkerFades=new WeakMap();
+      let issueOffset=0,issueOffsetY=0;
       const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const dt=clock.getDelta();const st=S.current;
+        const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0,offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;
+        if(issueOffset>.0001||issueOffsetY>.0001)camera.setViewOffset(mount.clientWidth,mount.clientHeight,mount.clientWidth*issueOffset,mount.clientHeight*issueOffsetY,mount.clientWidth,mount.clientHeight);else if(camera.view?.enabled)camera.clearViewOffset();
         starBg.visible=U.morph.value<0.5&&U.lens.value<0.5;
         if(starBg.visible&&!reducedStars)starTime.value+=dt;
         u.sunLat.value=solarDeclDeg(st.month);
-        if(st.game&&!st.gameMode&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
+        if((!st.game||!st.gameMode)&&!st.issueSelected&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
         if(st.dayNight&&st.dnPlay&&!ptrDown&&(!tr||st.gameMode==='flag')){ // 국기 문제 전환 중에도 낮과 밤 재생을 이어간다.
           // 지구본도 이제 지구를 자전시키지 않고 sunLon만 이동 → 그림자가 표면에 붙어 함께 도는 게 아니라 표면 위를 따로 지나감(요청 #3).
           if(st.view==='lens')U.uLon0.value=((U.uLon0.value+dt*8*D2R+Math.PI*3)%(Math.PI*2))-Math.PI; // 렌즈=시선 자전(원본 유지)
@@ -896,6 +1010,27 @@ export default function GlobeLab(){
           const p=w3.clone().project(camera);
           if(!faceOk||p.z>1||Math.abs(p.x)>1.06||Math.abs(p.y)>1.06){el.style.display='none';continue;}
           el.style.display='block';el.style.left=((p.x*0.5+0.5)*mount.clientWidth)+'px';el.style.top=((-p.y*0.5+0.5)*mount.clientHeight)+'px';}
+        const placedIssueMarkers=[];
+        for(const el of issueLayerRef.current?.children||[]){
+          const lon=Number(el.dataset.lon),lat=Number(el.dataset.lat),w3=projectJS(lon,lat),p=w3.clone().project(camera);
+          const facing=globeish?rotX(rotY(lonLatToVec3(lon,lat,1),U.uRotY.value),U.uRotX.value).dot(v3.copy(camera.position).sub(w3).normalize()):1;
+          const projectable=facing>0&&p.z<1&&Math.abs(p.x)<1.03&&Math.abs(p.y)<1.03;
+          const wanted=st.issuesEnabled&&(!st.issueCategory||st.issueCategory===el.dataset.category)&&projectable;
+          const fadeState=issueMarkerFades.get(el)||{};issueMarkerFades.set(el,fadeState);
+          const horizonFade=globeish?THREE.MathUtils.clamp(facing/.18,0,1):1;
+          const edgeFade=THREE.MathUtils.clamp((1.03-Math.max(Math.abs(p.x),Math.abs(p.y)))/.08,0,1);
+          const opacity=advanceIssueMarkerFade(fadeState,wanted?horizonFade*edgeFade:0,dt,motionPreference.matches);
+          el.style.opacity=String(opacity);el.style.pointerEvents=wanted&&opacity>.1?'auto':'none';el.tabIndex=wanted&&opacity>.1?0:-1;
+          el.style.display=opacity>.001?'grid':'none';if(opacity<=.001||!projectable)continue;
+          const anchorX=(p.x*.5+.5)*mount.clientWidth,anchorY=(-p.y*.5+.5)*mount.clientHeight;
+          let x=THREE.MathUtils.clamp(anchorX,22,mount.clientWidth-22),y=THREE.MathUtils.clamp(anchorY,22,mount.clientHeight-22);
+          for(let attempt=0;attempt<80&&placedIssueMarkers.some(point=>Math.hypot(point.x-x,point.y-y)<44);attempt++){
+            const ring=Math.floor(attempt/12)+1,angle=attempt%12*Math.PI/6;x=THREE.MathUtils.clamp(anchorX+Math.cos(angle)*ring*46,22,mount.clientWidth-22);y=THREE.MathUtils.clamp(anchorY+Math.sin(angle)*ring*46,22,mount.clientHeight-22);
+          }
+          x=THREE.MathUtils.clamp(x,22,mount.clientWidth-22);y=THREE.MathUtils.clamp(y,22,mount.clientHeight-22);
+          placedIssueMarkers.push({x,y});el.style.left=x+'px';el.style.top=y+'px';
+          el.style.setProperty('--issue-line-length',Math.hypot(anchorX-x,anchorY-y)+'px');el.style.setProperty('--issue-line-angle',Math.atan2(anchorY-y,anchorX-x)+'rad');
+        }
         // #8 격자 도수 라벨: 격자가 켜져 있고 전환 중이 아닐 때만. 경선은 뷰 중심 위도에, 위선은 뷰 중심 경도에 샘플점을 잡아 투영.
         const showGrid=gridFade.grat>.001&&!tr; const cLon=R2D*centerLonRad(),cLat=THREE.MathUtils.clamp(R2D*centerLatRad(),-80,80);
         // #4 위도 라벨은 카메라를 따라오도록: 평면에선 화면 좌측 가장자리 근처 경도에 고정(팬하면 함께 이동), 경도 라벨은 상단 근처 위도에.
@@ -941,12 +1076,16 @@ export default function GlobeLab(){
     <div id="app" className={'gl-app'+(gameActive?' game-active':'')}>
       {gameWipe&&<div className="gg-wipe" aria-hidden="true"/>}
       {gameActive&&gamePools&&<GeoGame musicControls={musicControls} pools={gamePools} onTarget={gameTarget} onExit={exitGame} onFinish={mode=>api.current.finishGame?.(mode)}/>}
-      <GeoMobileNavigation musicControls={musicControls} english={EN} view={view} onView={setView} onZoom={factor=>api.current.dolly?.(factor)} onHome={()=>{setSel(null);S.current.homeReq=true;if(view==='flat')api.current.goView?.('flat');else setView('flat');}} northUp={northUp} onNorthUp={()=>setNorthUp(value=>!value)} gameActive={gameActive} gameDisabled={!gamePools||gameWipe} onGame={enterGame} onExit={exitGame} regions={[...CONT_ORDER.map(key=>({type:'continent',key,label:EN?CONT[key].en.split(' ')[0]:CONT[key].ko,color:CONT[key].color,selected:sel?.type==='continent'&&sel.key===key})),...OCEAN_ORDER.map(key=>({type:'ocean',key,label:EN?OCEAN[key].en.split(' ')[0]:OCEAN[key].ko,color:OCEAN[key].color,selected:sel?.type==='ocean'&&sel.key===key}))]} onRegion={(type,key)=>type==='continent'?api.current.pickContinent?.(key):api.current.pickOcean?.(key)} />
+      <GeoMobileNavigation musicControls={musicControls} english={EN} view={view} onView={setView} onZoom={factor=>api.current.dolly?.(factor)} onHome={()=>{setSel(null);S.current.homeReq=true;if(view==='flat')api.current.goView?.('flat');else setView('flat');}} northUp={issuesEnabled||northUp} northLocked={issuesEnabled} onNorthUp={()=>{if(!issuesEnabled)setNorthUp(value=>!value);}} gameActive={gameActive} gameDisabled={!gamePools||gameWipe} onGame={enterGame} onExit={exitGame} regions={[...CONT_ORDER.map(key=>({type:'continent',key,label:EN?CONT[key].en.split(' ')[0]:CONT[key].ko,color:CONT[key].color,selected:sel?.type==='continent'&&sel.key===key})),...OCEAN_ORDER.map(key=>({type:'ocean',key,label:EN?OCEAN[key].en.split(' ')[0]:OCEAN[key].ko,color:OCEAN[key].color,selected:sel?.type==='ocean'&&sel.key===key}))]} onRegion={(type,key)=>type==='continent'?api.current.pickContinent?.(key):api.current.pickOcean?.(key)} />
       <div className="topbar">
         <a className="home-fab" href="/atlas-gears/" title="아틀라스 기어즈로 이동" aria-label="아틀라스 기어즈로 이동"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/></svg></a>
         <div className="title-wrap"><div className="kicker">{T.kicker}</div><div className="title">{T.title}<span className="en">{T.subtitle}</span></div></div>
       </div>
       <div id="stage" onPointerDownCapture={()=>setHint(false)}><div ref={mountRef} className="gl-canvas" /><div ref={labelRef} className="gl-labels" /></div>
+      <div ref={issueLayerRef} className="geo-issue-layer" aria-label="지구촌 문제 지역">{issueArticles.map(issue=><button key={issue.id} data-issue={issue.id} data-category={issue.category||issue.id} data-lon={issue.lon} data-lat={issue.lat} className="geo-issue-marker" style={{display:'none'}} title={`${issue.kind} · ${issue.country} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-label={`${issue.country} · ${issue.kind} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-pressed={selectedIssue?.id===issue.id} onClick={()=>openIssue(issue)}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg></button>)}</div>
+      {issuesEnabled&&<div className="geo-issue-mode-pill"><span>지구촌 문제 알아보기</span><button type="button" aria-label="지구촌 문제 뷰 닫기" onClick={closeIssues}>×</button></div>}
+      {issuesEnabled&&<details className="geo-issue-key" open><summary>지구촌 문제 분류 <span>7</span></summary><div>{WORLD_ISSUE_DEMOS.map(issue=><button type="button" className="geo-issue-key-item" key={issue.id} aria-pressed={issueCategory===issue.id} onClick={()=>{setIssueCategory(current=>current===issue.id?null:issue.id);setSelectedIssue(null);}}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg><span>{issue.kind}</span></button>)}</div><small>{issueCategory?'같은 분류를 다시 누르면 전체 표시':'분류를 누르면 해당 문제만 표시'}</small></details>}
+      {selectedIssue&&issuesEnabled&&<GeoWorldIssueCard key={selectedIssue.id} issue={selectedIssue} onClose={()=>setSelectedIssue(null)}/>}
       {status && <div className="gl-status">{status}</div>}
       {/* #4 도구 상자: 좌상단 고정, 접힘/펼침만(드래그 제거) */}
       <div ref={toolsRef} className={'floaty grid-panel tools-fixed'+(toolsCollapsed?' collapsed':'')+(guide?' guide-lift':'')}>
@@ -986,6 +1125,7 @@ export default function GlobeLab(){
         </div>}
         <label className="tg tg-sep"><input type="checkbox" checked={sat} onChange={e=>setSat(e.target.checked)} /><span>{T.sat}</span></label>
         <label className="tg"><input type="checkbox" checked={dayNight} onChange={e=>setDayNight(e.target.checked)} /><span>{T.dayNight}</span></label>
+        <section className="geo-world-tools tg-sep"><h4>도구</h4><button type="button" aria-pressed={issuesEnabled} onClick={enterIssues}>◎ <span>지구촌 문제 알아보기</span></button></section>
         <div className="lang-seg tg-sep"><span className="lang-lbl">{T.langLabel}</span><div className="lang-btns"><button className={lang==='ko'?'on':''} onClick={()=>setLang('ko')}>한국어</button><button className={lang==='en'?'on':''} onClick={()=>setLang('en')}>ENG</button></div></div>
         <a className="earth-link tg-sep" href="https://earth.google.com/web/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18"/></svg><span>{T.earth}</span><span className="earth-ext">↗</span></a>
         </div>
@@ -1059,7 +1199,7 @@ export default function GlobeLab(){
         <button className={view==='globe'?'on':''} onClick={()=>setView('globe')}>{T.globe}</button>
       </div>
       <div className={'controls'+(guide?' guide-lift':'')}>
-        {view==='globe' && <button className={'ctrl northup'+(northUp?' on':'')} aria-label={T.northUp} title={T.northUp} onClick={()=>setNorthUp(v=>!v)}><span key={northUp?'on':'off'} className="nu-glyph">N</span></button>}
+        {view==='globe' && <button className={'ctrl northup'+(issuesEnabled||northUp?' on':'')} disabled={issuesEnabled} aria-label={T.northUp} title={T.northUp} onClick={()=>setNorthUp(v=>!v)}><span key={issuesEnabled||northUp?'on':'off'} className="nu-glyph">N</span></button>}
         <button className="ctrl game-entry" disabled={!gamePools||gameWipe} onClick={enterGame}>게임 모드</button>
         <button className="ctrl geo-sound" data-music-toggle aria-pressed={musicEnabled} onClick={toggleMusic}>SOUND {musicEnabled?"ON":"OFF"}</button>
         <button className="ctrl" aria-label={T.zoomIn} onClick={()=>api.current.dolly&&api.current.dolly(0.8)}>+</button>

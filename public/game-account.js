@@ -120,7 +120,14 @@ async function loadSdk() {
   })().catch(error => { sdkPromise = null; throw error; });
   return sdkPromise;
 }
+window.psGameCommentAccountReady=()=>accountReady;
+window.psGameCommentIdentity=()=>{
+  if(!accountReady)return null;
+  if(user&&!user.isAnonymous)return {kind:'google',id:user.uid,name:profile.nickname||user.displayName||'플레이어'};
+  const local=localProfiles.current();return local?{kind:'browser',id:local.version,name:local.nickname}:null;
+};
 function renderTrigger() {
+  window.dispatchEvent(new Event('ps-game-account-updated'));
   if (!trigger) return;
   trigger.disabled=!accountReady;
   trigger.replaceChildren();

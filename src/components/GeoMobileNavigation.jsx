@@ -6,7 +6,7 @@ const tabs=[['map','지도'],['search','검색'],['settings','설정'],['game','
 const paths={sound:<path d="M3 9h4l5-4v14l-5-4H3Zm13-1q4 4 0 8"/> ,map:<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a17 17 0 0 1 0 18 17 17 0 0 1 0-18Z"/></>,search:<><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></>,settings:<><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></>,game:<><path d="M6 7h12a3 3 0 0 1 3 2l1 9a2 2 0 0 1-3 2l-4-3H9l-4 3a2 2 0 0 1-3-2l1-9a3 3 0 0 1 3-2Z"/><path d="M6 12h5M8.5 9.5v5M16 11h.01M19 14h.01"/></>,more:<><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></>,exit:<><path d="M9 3H4v18h5M10 12h11m-4-4 4 4-4 4"/></>,finish:<><path d="M6 21V3m0 1h13l-3 4 3 4H6"/></>,practice:<><path d="M4 4h6a3 3 0 0 1 3 3v14a4 4 0 0 0-4-3H4Zm16 0h-4a3 3 0 0 0-3 3m7-3v14h-3"/></>,ranking:<><path d="M8 3h8v7a4 4 0 0 1-8 0ZM8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4M12 14v7m-5 0h10"/></>};
 function Icon({name}){return <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;}
 
-export default function GeoMobileNavigation({musicControls,english=false,view,onView,onZoom,onHome,northUp,onNorthUp,regions,onRegion,onGame,onExit,gameActive,gameDisabled}){
+export default function GeoMobileNavigation({musicControls,english=false,view,onView,onZoom,onHome,northUp,northLocked=false,onNorthUp,regions,onRegion,onGame,onExit,gameActive,gameDisabled}){
   const [panel,setPanel]=useState(null),[playing,setPlaying]=useState(false),[practice,setPractice]=useState(false);
   const root=useRef(null),opener=useRef(null),pending=useRef(null),closing=useRef(false);
   const surface=()=>panel==='settings'?root.current?.querySelector('.tools-fixed'):panel==='search'?root.current?.querySelector('.country-search-panel'):document.querySelector('.geo-mobile-surface');
@@ -25,6 +25,8 @@ export default function GeoMobileNavigation({musicControls,english=false,view,on
     const observer=new MutationObserver(sync);observer.observe(node,{subtree:true,childList:true,attributes:true,attributeFilter:['class','aria-pressed']});sync();return()=>observer.disconnect();
   },[]);
   useEffect(()=>{if(gameActive)setPanel(null);},[gameActive]);
+  useEffect(()=>{const restore=event=>changePanel(event.detail||null);window.addEventListener('geo-restore-mobile-tools',restore);return()=>window.removeEventListener('geo-restore-mobile-tools',restore);},[panel]);
+  useEffect(()=>{const close=()=>changePanel(null);window.addEventListener('geo-close-mobile-tools',close);return()=>window.removeEventListener('geo-close-mobile-tools',close);},[panel]);
   useEffect(()=>{
     if(!panel)return;
     const node=surface(),unbind=node?window.psModalMotion.bindSheet(node,()=>changePanel(null),false):()=>{};
@@ -50,7 +52,7 @@ export default function GeoMobileNavigation({musicControls,english=false,view,on
       <header><div><small>GEOWEB</small><h2>{panel==='map'?(english?'Explore the map':'지도 둘러보기'):(english?'Explore together':'함께하는 지구 탐험')}</h2></div><button type="button" className="geo-mobile-close" onClick={()=>changePanel(null)} aria-label="메뉴 닫기">×</button></header>
       {panel==='map'?<>
         <div className="geo-mobile-views" aria-label="지도 보기">{[['flat',english?'Flat':'평면'],['lens',english?'Focus Lens':'어안뷰'],['globe',english?'Globe':'지구본']].map(([key,label])=><button type="button" key={key} aria-pressed={view===key} onClick={()=>onView(key)}>{label}</button>)}</div>
-        <div className="geo-mobile-zoom"><button type="button" onClick={()=>onZoom(.8)} aria-label="확대">+</button><button type="button" onClick={()=>onZoom(1.25)} aria-label="축소">−</button><button type="button" onClick={onHome}>{english?'Reset':'처음 위치'}</button>{view==='globe'&&<button type="button" aria-pressed={northUp} onClick={onNorthUp}>{english?'North up':'정북'}</button>}</div>
+        <div className="geo-mobile-zoom"><button type="button" onClick={()=>onZoom(.8)} aria-label="확대">+</button><button type="button" onClick={()=>onZoom(1.25)} aria-label="축소">−</button><button type="button" onClick={onHome}>{english?'Reset':'처음 위치'}</button>{view==='globe'&&<button type="button" aria-pressed={northUp} disabled={northLocked} onClick={onNorthUp}>{english?'North up':'정북'}</button>}</div>
         <h3>{english?'Continents & oceans':'대륙과 대양'}</h3><div className="geo-mobile-regions">{regions.map(region=><button type="button" key={region.type+region.key} aria-pressed={region.selected} onClick={()=>{onRegion(region.type,region.key);changePanel(null);}}><i style={{background:region.color}}/>{region.label}</button>)}</div>
       </>:<div className="geo-mobile-more">
         {[['.ps-brand-coffee','커피 사주기'],['.ps-brand-feedback','기능 개선 요청'],['.ps-brand-review','리뷰 남기기']].map(([selector,label])=><button type="button" key={selector} onClick={()=>activate(selector)}>{label}<span aria-hidden="true">↗</span></button>)}

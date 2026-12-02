@@ -17,7 +17,6 @@ try{
   const initialCollapsed=await page.locator('.tools-fixed').evaluate(e=>e.classList.contains('collapsed'));
   await page.locator('.geo-world-tools>button').click();
   await page.waitForFunction(()=>document.querySelectorAll('.geo-issue-marker').length===100);
-  if(viewport.width===1440)await page.screenshot({path:path.join(output,'issues-overview.png')});
   const categories=['climate','forest','water','poverty','peace','rights','health'];
   for(let i=0;i<7;i++){
    await page.locator('.geo-issue-key-item').nth(i).click();
@@ -26,6 +25,8 @@ try{
    if(i===0&&viewport.width===1440)await page.screenshot({path:path.join(output,'issues-category.png')});
   }
   await page.locator('.geo-issue-key-item').nth(6).click();
+  await page.waitForFunction(()=>[...document.querySelectorAll('.geo-issue-marker')].some(e=>e.dataset.category==='climate'&&e.getBoundingClientRect().width&&+getComputedStyle(e).opacity>.9));
+  if(viewport.width===1440)await page.screenshot({path:path.join(output,'issues-overview.png')});
   await page.waitForFunction(()=>[...document.querySelectorAll('.geo-issue-marker')].some(e=>e.getBoundingClientRect().width&&+getComputedStyle(e).opacity>.9));
   const id=await page.evaluate(()=>[...document.querySelectorAll('.geo-issue-marker')].find(e=>e.getBoundingClientRect().width&&+getComputedStyle(e).opacity>.9).dataset.issue);
   const markerBox=await page.locator(`.geo-issue-marker[data-issue="${id}"]`).boundingBox();

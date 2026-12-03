@@ -26,3 +26,6 @@ body.geoweb-page :is(
 
 /* Photo letterboxing reveals the same glass as its containing card. */
 body.geoweb-page .geo-issue-photo-track img{background:transparent}
+
+/* Keep dismissal above nested backdrop-filter stacking contexts. */
+body.geoweb-page .geo-issue-reader>.geo-issue-close{z-index:2}

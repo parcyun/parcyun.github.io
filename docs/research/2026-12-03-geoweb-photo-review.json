@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 185,
+  "replacementsReviewed": 189,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 150,
+  "remainingReplacementTargets": 146,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -921,11 +921,21 @@
     {
       "articleId": "am-mz-flood-access",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 강·시가지·빨래 또는 타국 사진으로 홍수 현장·대응이 아님",
       "visualSheet": "contact-2.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2/3012102_b7ecdbf754_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29105233@N00/3012102"
+      "sourceUrl": "https://www.flickr.com/photos/29105233@N00/3012102",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/190408-F-RP963-0172_%2832649603587%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:190408-F-RP963-0172_(32649603587).jpg",
+        "author": "Tech. Sgt. Thomas Grimes / U.S. Air Force",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2019년 4월 모잠비크 베베두에서 주민들이 세계식량계획 헬리콥터가 실어 온 구호 물품을 내려요. 사이클론 이다이 뒤 실제 현지 지원 활동이며 2026년 홍수 대응 장면은 아니에요.",
+        "sourceDescription": "Local women help unload humanitarian aid from a World Food Programme helicopter in Bebedo, Mozambique, April 8, 2019, during humanitarian relief efforts in the Republic of Mozambique and surrounding areas following Cyclone Idai. Combined Joint Task Force-Horn of Africa is leading U.S. Department of Defense Cyclone Idai relief efforts in support of U.S. Agency for International Development’s (USAID) Disaster Assistance Response Team. The task force is helping meet requirements identified by USAID assessment teams and humanitarian organizations working in the region by providing logistics support and manpower to USAID at the request of the Government of the Republic of Mozambique. (U.S. Air Force photo by Tech. Sgt. Thomas Grimes)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-mz-flood-access",
@@ -949,11 +959,21 @@
     {
       "articleId": "am-mz-flood-access",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 강·시가지·빨래 또는 타국 사진으로 홍수 현장·대응이 아님",
       "visualSheet": "contact-2.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5054/5421279610_a216a489f1_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/8787706@N04/5421279610"
+      "sourceUrl": "https://www.flickr.com/photos/8787706@N04/5421279610",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/190406-F-PS957-0798_%2832649604277%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:190406-F-PS957-0798_(32649604277).jpg",
+        "author": "Tech. Sgt. Chris Hibben / U.S. Air Force",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2019년 4월 모잠비크 냐가우에서 주민들이 식량 지원을 기다리고, 마을 관계자들이 옥수수·콩 혼합 식품 자루를 쌓아요. 사이클론 이다이 구호 현장이며 현재 지원받는 사람 수를 보여 주는 사진은 아니에요.",
+        "sourceDescription": "Villagers wait for food aid to be distributed while the village authorities stack Corn Soy Blend (CSB) in a building in Nhagau, Mozambique, April 6, 2019. Combined Joint Task Force-Horn of Africa is helping meet requirements identified by U.S. Agency for International Development (USAID) assessment teams and humanitarian organizations working in the region by providing logistics support and manpower to USAID at the request of the Government of the Republic of Mozambique. (U.S. Air Force Photo by Tech. Sgt. Chris Hibben)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-mz-flood-access",
@@ -7479,20 +7499,40 @@
     {
       "articleId": "ea-2026-greece-sea-protection",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "레스보스의 과거 시설 외벽으로 기사 속 크레타 구호·보호 활동과 직접 연결 부족",
       "visualSheet": "contact-21.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Kara-Tepe-Camp-Lesvos-Perimeter-%28c%29_O%27Leary-James.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kara-Tepe-Camp-Lesvos-Perimeter-(c)_O%27Leary-James.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kara-Tepe-Camp-Lesvos-Perimeter-(c)_O%27Leary-James.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Families_wait_in_long_lines_for_food_from_aid_organizations._Many_have_now_run_out_of_money_to_purchase_their_own_food_in_Indomeni%2C_Greece%2C_March_31%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Families_wait_in_long_lines_for_food_from_aid_organizations._Many_have_now_run_out_of_money_to_purchase_their_own_food_in_Indomeni,_Greece,_March_31,_2016.jpg",
+        "author": "Heather Murdock/Voice of America",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2016년 3월 그리스 이도메니에서 피란 온 가족들이 구호단체의 식량 지원을 기다려요. 실제 그리스의 생활 지원 현장이며 2026년 크레타섬·가브도스섬에 도착한 사람들의 사진은 아니에요.",
+        "sourceDescription": "Families wait in long lines for food from aid organizations. Many have now run out of money to purchase their own food in Indomeni, Greece, March 31, 2016.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-greece-sea-protection",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "레스보스의 과거 시설 외벽으로 기사 속 크레타 구호·보호 활동과 직접 연결 부족",
       "visualSheet": "contact-21.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moria_Camp.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moria_Camp.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moria_Camp.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Camp_refugiats_militar_Oreokastro_%28Gr%C3%A8cia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camp_refugiats_militar_Oreokastro_(Gr%C3%A8cia).jpg",
+        "author": "Dolorslola00",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2016년 6월 그리스 오레오카스트로 난민 캠프의 임시 천막과 생활 모습을 촬영했어요. 머물 곳을 마련한 과거 현지 기록이며 현재 크레타섬의 임시 보호시설 상태를 보여 주지는 않아요.",
+        "sourceDescription": "tents, refugeecamp, greece",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-bonaire-climate-rights",

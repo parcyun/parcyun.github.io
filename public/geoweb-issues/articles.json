@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:58:45.512Z",
+  "updatedAt": "2026-12-03T10:09:21.801Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -2640,30 +2640,30 @@
       "curriculumAlignment": "2022 개정 사회과 [6사12-02]: 지구촌의 평화·발전과 지속 가능한 미래를 위한 국가·국제기구·시민의 공동 대응을 탐구해요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/0b57294cf027e1c4.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/0b57294cf027e1c4.webp",
-          "sourceUrl": "https://www.flickr.com/photos/23442653@N00/463733103",
-          "author": "Dave Proffer",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "르완다 기세니의 오토바이 택시 모습이에요. 전기 차량의 보급 실적을 보여 주는 사진은 아니에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/ce263dd26eb0a702.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/ce263dd26eb0a702.webp",
+          "sourceUrl": "https://www.mdpi.com/2073-4433/17/1/47#fig_body_display_atmosphere-17-00047-f002",
+          "author": "Gershome G. Abaho 외 연구진 / Atmosphere 17(1), 47, Figure 2 (2025) / 크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "키갈리의 오토바이 배기가스를 검사하고 운전자와 면담하는 연구진이에요. 현지에서 직접 조사하고 촬영한 사진으로, 전기 교통수단으로 바꾸려는 배경인 배기가스 문제를 살펴볼 수 있어요. 2025년 12월에 공개된 연구의 사진이며 정확한 촬영일은 제시되지 않았어요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/218/463733103_c1fea6af9b_b.jpg",
-          "width": 1023,
-          "height": 789
+          "originalImageUrl": "https://mdpi-res.com/atmosphere/atmosphere-17-00047/article_deploy/html/images/atmosphere-17-00047-g002.png",
+          "width": 960,
+          "height": 391
         },
         {
-          "imageUrl": "/geoweb-issues/photos/8a6ba40b76c6152d.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/8a6ba40b76c6152d.webp",
-          "sourceUrl": "https://www.flickr.com/photos/88357066@N07/8085982575",
-          "author": "lorihowesm",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "르완다 키갈리에서 이동 수단으로 쓰이는 오토바이 택시들이에요. 사진 속 차량의 동력은 전기로 확인되지 않았어요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/9339de518677360d.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/9339de518677360d.webp",
+          "sourceUrl": "https://doi.org/10.53894/ijirss.v8i3.6503",
+          "author": "Pascal Hategekimana 외 연구진 / IJIRSS 8(3), 300–311, Figure 1 (2025) / 원본 그림 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "르완다 REM 작업장에서 오토바이를 전기 구동 방식으로 개조하는 과정을 기록했어요. 엔진 등 기존 부품을 떼어 내고 전기 부품을 장착하는 실제 작업 자료예요. 2025년 4월 공개된 연구에 실린 네 장의 사진 묶음을 그대로 담았어요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/8474/8085982575_520da9c4f0_b.jpg",
-          "width": 1024,
-          "height": 678
+          "originalImageUrl": "https://www.ijirss.com/index.php/ijirss/article/download/6503/1252/10388#figure1",
+          "width": 743,
+          "height": 211
         },
         {
           "imageUrl": "/geoweb-issues/photos/f795532d346971df.webp",

@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 306,
+  "replacementsReviewed": 308,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 29,
+  "remainingReplacementTargets": 27,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -1216,20 +1216,40 @@
     {
       "articleId": "am-rw-electric-mobility",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "전기오토바이·배터리 현장이 아닌 일반 오토바이·자전거·거리 사진",
       "visualSheet": "contact-3.jpg",
       "originalImageUrl": "https://live.staticflickr.com/218/463733103_c1fea6af9b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/23442653@N00/463733103"
+      "sourceUrl": "https://www.flickr.com/photos/23442653@N00/463733103",
+      "replacement": {
+        "originalImageUrl": "https://mdpi-res.com/atmosphere/atmosphere-17-00047/article_deploy/html/images/atmosphere-17-00047-g002.png",
+        "sourceUrl": "https://www.mdpi.com/2073-4433/17/1/47#fig_body_display_atmosphere-17-00047-f002",
+        "author": "Gershome G. Abaho 외 연구진 / Atmosphere 17(1), 47, Figure 2 (2025) / 크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "키갈리의 오토바이 배기가스를 검사하고 운전자와 면담하는 연구진이에요. 현지에서 직접 조사하고 촬영한 사진으로, 전기 교통수단으로 바꾸려는 배경인 배기가스 문제를 살펴볼 수 있어요. 2025년 12월에 공개된 연구의 사진이며 정확한 촬영일은 제시되지 않았어요.",
+        "sourceDescription": "Figure 2. Emissions testing and interviews were conducted in the city of Kigali. Photos taken by the authors during fieldwork.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-rw-electric-mobility",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "전기오토바이·배터리 현장이 아닌 일반 오토바이·자전거·거리 사진",
       "visualSheet": "contact-3.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8474/8085982575_520da9c4f0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/88357066@N07/8085982575"
+      "sourceUrl": "https://www.flickr.com/photos/88357066@N07/8085982575",
+      "replacement": {
+        "originalImageUrl": "https://www.ijirss.com/index.php/ijirss/article/download/6503/1252/10388#page=2",
+        "sourceUrl": "https://doi.org/10.53894/ijirss.v8i3.6503",
+        "author": "Pascal Hategekimana 외 연구진 / IJIRSS 8(3), 300–311, Figure 1 (2025) / 원본 그림 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "르완다 REM 작업장에서 오토바이를 전기 구동 방식으로 개조하는 과정을 기록했어요. 엔진 등 기존 부품을 떼어 내고 전기 부품을 장착하는 실제 작업 자료예요. 2025년 4월 공개된 연구에 실린 네 장의 사진 묶음을 그대로 담았어요.",
+        "sourceDescription": "Retrofitting process: From original petrol-drive to full retrofitted at REM workshops.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-rw-electric-mobility",

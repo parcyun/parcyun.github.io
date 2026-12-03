@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 139,
+  "replacementsReviewed": 151,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 196,
+  "remainingReplacementTargets": 184,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -144,11 +144,21 @@
     {
       "articleId": "am-so-climate-food",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "가뭄 농업·식량 회복과 직접 연결되지 않거나 타국 촬영",
       "visualSheet": "contact-0.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5267/5758429400_60a4142857_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/5758429400"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/5758429400",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Farm_group_activities_in_aburin%2C_near_Hargeisa_Domalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farm_group_activities_in_aburin,_near_Hargeisa_Domalia.jpg",
+        "author": "Dahir",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2017년 6월 소말리아 북서부 하르게이사 근교 아부린에서 주민들이 함께 밭을 가꾸는 모습이에요. 농사와 생활이 이어지는 실제 현지 사진이며, 2026년 협력 사업 참가자를 촬영한 것은 아니에요.",
+        "sourceDescription": "This is an image of \"African people at work\" from",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-so-climate-food",
@@ -197,11 +207,21 @@
     {
       "articleId": "am-so-climate-food",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "가뭄 농업·식량 회복과 직접 연결되지 않거나 타국 촬영",
       "visualSheet": "contact-0.jpg",
       "originalImageUrl": "https://live.staticflickr.com/6133/5977577531_3ee6acd4e8_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/5977577531"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/5977577531",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Harvesting_time_in_Abyrin_near_Hargeisa_Somaliland.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvesting_time_in_Abyrin_near_Hargeisa_Somaliland.png",
+        "author": "Dahir",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2016년 11월 소말리아 북서부 하르게이사 근교 아비린에서 수확물을 옮기는 트랙터를 촬영했어요. 농산물을 거두고 운반하는 실제 지역의 과거 모습이며, 다른 나라 난민 캠프 사진은 아니에요.",
+        "sourceDescription": "This is an image of \"African people at work\" from",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-solar-access",
@@ -643,29 +663,59 @@
     {
       "articleId": "am-ng-hunger-warning",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "대표단 방문·일반 출산 진료 사진으로 식량 위기와 직접 연결되지 않음",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/589/33345456595_4d34be1d15_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/33345456595"
+      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/33345456595",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bags_of_grain_in_Potiskum_grain_market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bags_of_grain_in_Potiskum_grain_market.jpg",
+        "author": "El-hussain14",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2024년 9월 나이지리아 북동부 요베주의 포티스쿰 곡물 시장에 쌓인 곡물 자루예요. 주민이 먹을거리를 구하는 실제 지역 시장이며, 사진만으로 당시 식량 가격이나 재고 부족을 단정하지 않아요.",
+        "sourceDescription": "bags of grain in Potiskum grain market",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-hunger-warning",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "대표단 방문·일반 출산 진료 사진으로 식량 위기와 직접 연결되지 않음",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2816/33304820816_296e9d6015_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/33304820816"
+      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/33304820816",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Dawanau_Market.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawanau_Market.png",
+        "author": "SMMIMAGES",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2016년 10월 나이지리아 북부 카노의 다와나우 곡물 시장에서 상인들이 손님을 기다려요. 식량이 거래되는 실제 현지 모습이며, 사진 속 사람을 2026년 식량 지원 대상자로 확인한 것은 아니에요.",
+        "sourceDescription": "This is an image with the theme \"Farm to Plate\" from:",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-hunger-warning",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "대표단 방문·일반 출산 진료 사진으로 식량 위기와 직접 연결되지 않음",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3852/32962907990_18a4f0c14b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/32962907990"
+      "sourceUrl": "https://www.flickr.com/photos/35010152@N06/32962907990",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Logistics_Cluster_in_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logistics_Cluster_in_Nigeria.jpg",
+        "author": "Joseluispaulinc",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2017년 5월 나이지리아의 물류 지원팀이 구호 물품 상자를 차량에 싣는 모습이에요. 지원 물품이 주민에게 닿도록 옮기는 실제 현지 활동이며, 2026년 배급 현장은 아니에요.",
+        "sourceDescription": "Logistics Cluster in Nigeria",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-hunger-warning",
@@ -689,11 +739,21 @@
     {
       "articleId": "am-ng-hunger-warning",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "대표단 방문·일반 출산 진료 사진으로 식량 위기와 직접 연결되지 않음",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5816/21544088293_3554f9b0e1.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/21544088293"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/21544088293",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Food_aid_Nigeria.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://phil.cdc.gov/Details.aspx?pid=7162",
+        "author": "CDC/ Dr. Lyle Conrad",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "1968년 나이지리아 내전 때 구호팀이 항공편으로 운반한 말린 생선 상자를 내리는 모습이에요. CDC가 공개한 실제 과거 식량 지원 기록이며, 오늘날 북동부 지역의 구호 장면은 아니에요.",
+        "sourceDescription": "This photograph showed members of the Nigerian-Biafran civil war relief team unloading crates of codfish, which were airlifted from either of the Nigerian cities of Calabar, or Port Harcourt.\nWith the assistance of the Nigerian military, food supplies, like the dried fish shown here, were distributed to Red Cross refugee camps outside of the war zone. The CDC responded to widespread famine among refugees of the civil war by carrying out rapid health and nutrition assessments, coordinating the overall health and nutrition response, and implementing surveillance systems to track rates of illness and death.\n\nCreation Date : 1968",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-mg-forest-carbon",
@@ -720,11 +780,21 @@
     {
       "articleId": "am-mg-forest-carbon",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "산림 탄소·벌채 주제와 직접 관련 없는 동물 단독 사진",
       "visualSheet": "contact-2.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4568/24349839588_33351d5fa1_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/64607715@N05/24349839588"
+      "sourceUrl": "https://www.flickr.com/photos/64607715@N05/24349839588",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Madagascar_highland_plateau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?title=File:Madagascar_highland_plateau.jpg&oldid=19410013",
+        "author": "C. Michael Hogan (Anlace)",
+        "license": "by-sa 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "caption": "2006년 봄 마다가스카르 중앙 고원을 하늘에서 촬영했어요. 나무가 드문 언덕과 강의 물길이 보이는 실제 현장 사진이에요. 숲과 땅의 관계를 살펴보는 과거 자료이며, 사진만으로 줄어든 숲의 면적을 계산하지는 않아요.",
+        "sourceDescription": "Aerial photograph of the Madagascar Central Highland Plateau, where deforestation has led to extensive siltation and unstable flows of western rivers.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-mg-forest-carbon",
@@ -1319,29 +1389,59 @@
     {
       "articleId": "am-zm-anticipatory-food-security",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "다른 나라 촬영 또는 가뭄 대비와 직접 연결되지 않은 일반 소득 활동",
       "visualSheet": "contact-3.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2762/4444801507_9f097841ca_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/32348003@N02/4444801507"
+      "sourceUrl": "https://www.flickr.com/photos/32348003@N02/4444801507",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Conservation_farming_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conservation_farming_01.jpg",
+        "author": "13tainonge",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2017년 10월 잠비아 리빙스턴 카시야 지역에서 농민이 비가 오면 파종할 수 있도록 준비한 밭을 설명해요. 촬영자가 기록한 실제 보전농업 현장이며, 2026년 구호 사업 사진은 아니에요.",
+        "sourceDescription": "This is an image of \"African people at work\" from",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-zm-anticipatory-food-security",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "다른 나라 촬영 또는 가뭄 대비와 직접 연결되지 않은 일반 소득 활동",
       "visualSheet": "contact-3.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8248/8559468210_ba1760aef6_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/52797059@N06/8559468210"
+      "sourceUrl": "https://www.flickr.com/photos/52797059@N06/8559468210",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Drought_in_the_Zambezi_Basin_%28MODIS_2024-04-24%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drought_in_the_Zambezi_Basin_(MODIS_2024-04-24).jpg",
+        "author": "MODIS Land Rapid Response Team, NASA GSFC",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 4월 20일 NASA가 잠비아를 포함한 잠베지강 유역을 관측한 위성 사진이에요. 당시 가뭄과 작물 피해를 설명한 실제 관측 자료이며, 2026년의 비나 수확량을 보여 주는 사진은 아니에요.",
+        "sourceDescription": "April 20, 2024 April 13, 2023\nA prolonged dry spell in southern Africa in early 2024 scorched crops and threatened food security for millions of people. The drought has been fueled in large part by the ongoing El Niño, which shifted rainfall patterns during the growing season.\nFrom late January through mid-March, parts of southern Africa received half or less of their typical rainfall, according to researchers at the Climate Hazards Center (CHC) at the University of California, Santa Barbara. They also found that February 2024 was the driest February in the 40-year data record for an area spanning much of Zambia, Zimbabwe, southeastern Angola, and northern Botswana. This area includes the Zambezie River basin.\nFalling crop harvests and water shortages led to Zambia, Malawi, and Zimbabwe declaring national disasters. Water for drinking and cooking has become scarcer as the region deals with an ongoing cholera outbreak.\nOn April 20, 2024, the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Terra satellite acquired a false-color image of part of the drought-stricken Zambezi River basin. It is compared to a second Terra MODIS image acquired on April 13, 2023, when rainfall was more nearly normal. This type of false-color image helps to visually separate water (blue) from vegetation (green) and open land (tan or brown).\nOn April 20, 2024, water was visible in the Zambezi River, which crosses the entire image. The Chobe River flows into the Zambezi River, but most of the course of the Chobe blends into the background except for near confluence with the Zambezi. Normally, lush wetlands straddle the confluence of the two rivers, but here the wetland area appears brown.\nClicking on the April 13, 2023 date will reveal striking different conditions. Not only was the Zambezi River wide and full, but the Chobe River was also filled to the brim and beyond. The wetlands, which appear brown on April 20, 2024, were verdant and filled with green vegetation on April 13, 2023.\nThe UN Office for the Coordination of Humanitarian Affairs (OCHA) has forecast dry conditions and below-normal rainfall until June 2024 for much of southern Africa. Many farmers in the region are either in or approaching the time of crop harvest, so the full impacts of the failed season are yet to be felt.\n\nAlthough there may be no relief on the horizon for crop production in the near term, next year may have more favorable conditions. The April ENSO forecast indicates that there is an 85 percent likelihood of a La Niña developing in late 2024 and early 2025, which is often associated with above-normal precipitation and normal or above-normal maize yields in southern Africa.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-zm-anticipatory-food-security",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "다른 나라 촬영 또는 가뭄 대비와 직접 연결되지 않은 일반 소득 활동",
       "visualSheet": "contact-3.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8234/8558359365_a84c97fe38_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/52797059@N06/8558359365"
+      "sourceUrl": "https://www.flickr.com/photos/52797059@N06/8558359365",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Drought_in_Lake_Kariba%2C_Zambia_%28Copernicus_2024-10-21%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drought_in_Lake_Kariba,_Zambia_(Copernicus_2024-10-21).png",
+        "author": "European Union, Copernicus Sentinel-2 imagery / Contains modified Copernicus Sentinel data 2024",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2024년 10월 10일 센티널-2가 잠비아와 짐바브웨 사이 카리바호를 관측했어요. 잠비아 쪽 북쪽 물가에 수위가 낮아져 드러난 땅이 보여요. 실제 가뭄 관측 자료이며 2026년 현재 수위와는 구분해요.",
+        "sourceDescription": "Located on the border between Zambia and Zimbabwe, Lake Kariba is the largest man-made lake in the world. It is home to the essential Kariba Dam, which provides over 80% of Zambia's national electricity supply. However, recent effects of El Niño and rising temperatures have intensified drought conditions in the region, threatening the sustainability of the dam’s hydroelectric station. Low water levels have led to less than 10% of the normal output of the station and have impacted Zambians' access to electricity. In this Copernicus Sentinel-2 image acquired on 10 October 2024, the Kariba dam is visible to the east. Along the northern shore, northwest of the city of Siavonga, the significant drop in the lake’s water level reveals more coastline than usual. Data from the Global Drought Observatory, managed by the Copernicus Emergency Management Service, provides important insights into the ongoing drought in southern Africa and its consequences on local communities.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-zm-anticipatory-food-security",
@@ -1549,11 +1649,21 @@
     {
       "articleId": "am-za-energy-transition",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "나이지리아 태양광으로 다른 나라 촬영",
       "visualSheet": "contact-4.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2555/5844466595_6399da3108_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/53406795@N00/5844466595"
+      "sourceUrl": "https://www.flickr.com/photos/53406795@N00/5844466595",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Augrabies-windpump-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Augrabies-windpump-001.jpg",
+        "author": "NJR ZA",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2010년 10월 남아프리카공화국 Augrabies Falls 국립공원의 태양광 패널과 옛 풍력펌프예요. 촬영자는 태양광 전기로 물을 끌어올리는 펌프를 돌린다고 설명해요. 실제 현지의 에너지 이용 변화이며 2026년 신규 사업 시설은 아니에요.",
+        "sourceDescription": "Retired windpump at a watering hole in Augrabies Falls National Park, South Africa. The windpump no longer has a pump-shaft and the pair of solar panels now power an electric pump.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-za-rhino-trafficking",
@@ -6288,11 +6398,21 @@
     {
       "articleId": "ea-2026-rhine-navigation",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스위스 라인폭포로 독일의 저수위 항로·화물 운송 현장이 아님",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Rheinfall_with_low_water_%284%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rheinfall_with_low_water_(4).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rheinfall_with_low_water_(4).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Niedrigwasser_Mittelrhein_2026_-_TMS_Stolt_Ludwigshafen_vor_Sankt_Goarshausen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niedrigwasser_Mittelrhein_2026_-_TMS_Stolt_Ludwigshafen_vor_Sankt_Goarshausen.jpg",
+        "author": "Rolf Kranz",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 8월 독일 장크트고아르 근처 라인강에서 화물선이 지나가요. 강물 높이가 낮아졌을 때 운항하는 실제 배와 드러난 강변을 촬영했어요. 사진만으로 배에 실린 짐의 양을 판단하지는 않아요.",
+        "sourceDescription": "The German tanker “Stolt Ludwigshafen” (MMSI: 244377391) on its downstream voyage through the Upper Middle Rhine Valley, a UNESCO World Heritage Site. Photo taken from the left bank of the Rhine in St. Goar, looking east toward Sankt Goarshausen. In the background, Katz Castle towers over the steep slope, which has withered due to the prolonged drought. The photo documents the empty voyage (downstream journey) of the innovative chemical tanker. Clearly visible is the extremely lightweight hull, which, when unloaded, protrudes far above the water, leaving all three draft indicators almost completely exposed. While conventional freight traffic will largely come to a standstill in August 2026 due to extremely low water levels, the “Stolt Ludwigshafen” (built in 2023, 135 meters long, 18 meters wide) was developed by BASF and Stolt Tankers specifically for these climate change scenarios. Thanks to its very wide, hydrodynamically optimized hull, it can still transport significant cargo volumes even at extreme water levels, where other ships would have long since become stuck.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-swiss-glaciers",

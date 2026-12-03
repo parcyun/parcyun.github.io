@@ -269,7 +269,7 @@ function buildTrueSizeShape(features,spherical=false){ // features=선택된 대
   const x0=MX(clon),y0=tsMercY(clat),lat0=clat*D2R;
   const fill=[],outlines=[];
   for(const poly of polys){const o=poly[0];if(!o||o.length<4)continue;
-    let mn=180,mx=-180;for(const p of o){if(p[0]<mn)mn=p[0];if(p[0]>mx)mx=p[0];}if(mx-mn>180)continue; // 반자오선 횡단 스킵
+    let mn=180,mx=-180;for(const p of o){if(p[0]<mn)mn=p[0];if(p[0]>mx)mx=p[0];}if(mx-mn>180&&!o.some(p=>Math.abs(p[1])===90))continue; // 반자오선 횡단 스킵
     const shape=new THREE.Shape(o.map(p=>new THREE.Vector2(MX(p[0])-x0,tsMercY(p[1])-y0)));
     for(let h=1;h<poly.length;h++){const r=poly[h];if(r&&r.length>=4)shape.holes.push(new THREE.Path(r.map(p=>new THREE.Vector2(MX(p[0])-x0,tsMercY(p[1])-y0))));}
     let sg;try{sg=new THREE.ShapeGeometry(shape);if(spherical){const original=sg;sg=new TessellateModifier(0.1,8).modify(original);original.dispose();}}catch(e){continue;}
@@ -444,14 +444,15 @@ export default function GlobeLab(){
   const closeIssues=()=>{
     const previous=issuePrevious.current;issuePrevious.current=null;
     setIssuesEnabled(false);setIssueCategory(null);setSelectedIssue(null);S.current.issueSelected=false;
-    if(previous){setToolsCollapsed(previous.toolsCollapsed);setLegendCollapsed(previous.legendCollapsed);S.current.focusReq=previous.camera;setView(previous.view);if(view===previous.view)api.current.goView?.(previous.view);window.dispatchEvent(new CustomEvent('geo-restore-mobile-tools',{detail:previous.mobilePanel}));}
+    if(previous){const b=previous.features;if(b){setSel(b.sel);setSelectedCountry(b.selectedCountry);setSearchQuery(b.searchQuery);setCountry(b.country);setSat(b.sat);setClimate(b.climate);setDensity(b.density);setPopulation(b.population);setPopulationCompare(b.populationCompare);setTerrain(b.terrain);setTrueSize(b.trueSize);setDayNight(b.dayNight);setGrat(b.grat);setEq(b.eq);setPrime(b.prime);setDateline(b.dateline);}setToolsCollapsed(previous.toolsCollapsed);setLegendCollapsed(previous.legendCollapsed);S.current.focusReq=previous.camera;setView(previous.view);if(view===previous.view)api.current.goView?.(previous.view);window.dispatchEvent(new CustomEvent('geo-restore-mobile-tools',{detail:previous.mobilePanel}));}
   };
   const enterIssues=()=>{
     if(issuesEnabled){closeIssues();return;}
-    issuePrevious.current={view,toolsCollapsed,legendCollapsed,camera:api.current.captureView?.(),mobilePanel:document.querySelector('.gl-app')?.dataset.mobilePanel||''};
-    setIssuesEnabled(true);setSelectedIssue(null);setToolsCollapsed(true);setLegendCollapsed(true);setView('globe');window.dispatchEvent(new Event('geo-close-mobile-tools'));
+    issuePrevious.current={features:{sel,selectedCountry,searchQuery,country,sat,climate,density,population,populationCompare,terrain,trueSize,dayNight,grat,eq,prime,dateline},view,toolsCollapsed,legendCollapsed,camera:api.current.captureView?.(),mobilePanel:document.querySelector('.gl-app')?.dataset.mobilePanel||''};
+    setSel(null);setSelectedCountry(null);setSearchQuery('');setSearchResults([]);setCountry(false);setSat(false);setClimate(false);setDensity(false);setPopulation(false);setPopulationCompare(false);setTerrain(false);setTrueSize(false);setDayNight(false);setGrat(false);setEq(false);setPrime(false);setDateline(false);setSystemPopover(null);S.current.issueSelected=false;S.current.homeReq=true;setIssuesEnabled(true);setSelectedIssue(null);setToolsCollapsed(true);setLegendCollapsed(true);setView('globe');if(view==='globe')api.current.goView?.('globe');window.dispatchEvent(new Event('geo-close-mobile-tools'));
   };
 
+  useEffect(()=>{const node=toolsRef.current;if(!node)return;const observer=new ResizeObserver(()=>{const width=node.getBoundingClientRect().width;if(width>0)node.closest('.gl-app')?.style.setProperty('--geo-tools-width',`${width}px`);});observer.observe(node);return()=>observer.disconnect();},[]);
   const [lang,setLang]=useState('ko'); // #10 언어 토글(한국어/영어)
   useLayoutEffect(()=>{
     const node=toolsRef.current;if(!node)return;
@@ -478,7 +479,7 @@ export default function GlobeLab(){
   const gameTarget=useCallback((question,mode)=>api.current.gameTarget?.(question,mode),[]);
   const enterGame=()=>{
     if(!gamePools||gameWipe)return;
-    gameSnapshot.current={...S.current};setGuide(false);setUpdateStory(false);setGameWipe(true);
+    const base=issuesEnabled?issuePrevious.current:null;if(issuesEnabled){closeIssues();}gameSnapshot.current={...S.current,...base?.features,view:base?.view||S.current.view,issuesEnabled:false,issueSelected:false};setGuide(false);setUpdateStory(false);setGameWipe(true);
     const delay=window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:320;
     gameTimers.current.push(setTimeout(()=>{api.current.enterGameLobby?.();setGameActive(true);},delay));
     gameTimers.current.push(setTimeout(()=>setGameWipe(false),delay?680:0));
@@ -647,7 +648,7 @@ export default function GlobeLab(){
           const polys=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
           for(const poly of polys){const outer0=poly[0];if(!outer0||outer0.length<4)continue;
             let mn=180,mx=-180;for(const p of outer0){if(p[0]<mn)mn=p[0];if(p[0]>mx)mx=p[0];}
-            if(mx-mn>180)continue; // 반자오선 횡단 폴리곤 스킵(삼각분할 왜곡 방지 — 딥줌에선 텍스처 폴백)
+            if(mx-mn>180&&!outer0.some(p=>Math.abs(p[1])===90))continue; // 반자오선 횡단 폴리곤 스킵(삼각분할 왜곡 방지 — 딥줌에선 텍스처 폴백)
             const outer=densifyPopulation(outer0,maxStep),targets=new Map(outer.map(p=>[populationVertexKey(p[0],p[1]),populationPoint(p)]));
             const shape=new THREE.Shape(outer.map(p=>new THREE.Vector2(p[0],p[1])));
             for(let h=1;h<poly.length;h++){const r0=poly[h];if(r0&&r0.length>=4){const r=densifyPopulation(r0,maxStep);for(const p of r)targets.set(populationVertexKey(p[0],p[1]),populationPoint(p));shape.holes.push(new THREE.Path(r.map(p=>new THREE.Vector2(p[0],p[1]))));}}
@@ -716,8 +717,9 @@ export default function GlobeLab(){
         const oc=!!s&&s.type==='ocean';
         for(const {el,o} of oceanLblEls){el.classList.toggle('active',oc&&o===s.key);el.classList.toggle('dim',oc&&o!==s.key);}};
       const applySel=(selection)=>{if(motionPreference.matches){pendingOverlay=null;paintSelection(selection);overlayOpacity.value=1;}else pendingOverlay=()=>paintSelection(selection);};
-      const centerLonRad=()=>U.lens.value>0.5?U.uLon0.value:(U.morph.value>0.5?controls.target.x/MS:-Math.PI/2-U.uRotY.value);
-      const centerLatRad=()=>U.lens.value>0.5?U.uLat0.value:(U.morph.value>0.5?(2*Math.atan(Math.exp(controls.target.y/MS))-Math.PI/2):U.uRotX.value); // #8 격자 라벨 배치용 뷰 중심 위도
+      const globeCenter=()=>vec3ToLonLat(rotY(rotX(camera.position.clone().sub(controls.target).normalize(),-U.uRotX.value),-U.uRotY.value));
+      const centerLonRad=()=>U.lens.value>0.5?U.uLon0.value:(U.morph.value>0.5?controls.target.x/MS:globeCenter()[0]*D2R);
+      const centerLatRad=()=>U.lens.value>0.5?U.uLat0.value:(U.morph.value>0.5?(2*Math.atan(Math.exp(controls.target.y/MS))-Math.PI/2):globeCenter()[1]*D2R); // #8 격자 라벨 배치용 뷰 중심 위도
       const onDN=(on)=>{if(on&&!u.dayNightOn.value)S.current.sunLon=R2D*centerLonRad()-90;}; // 새로 켤 때만 명암 경계선을 현재 뷰에 맞춘다.
       const dolly=(f)=>{camera.zoom=THREE.MathUtils.clamp(camera.zoom/f,controls.minZoom,controls.maxZoom);camera.updateProjectionMatrix();controls.update();};
       // 평면 seam은 항상 화면 중심 대척점(WORLD_W/2 거리)에 파킹되지만, 그 가정은 "화면 반너비(월드단위) < WORLD_W/2"일 때만 성립.
@@ -749,7 +751,8 @@ export default function GlobeLab(){
         if(v==='globe'){ toRotY=-Math.PI/2-clR;toRotXv=claR;
           if(m>.5||l>.5){fromRotY=toRotY;fromRotX=toRotXv;}
           else{toRotY=fromRotY+Math.atan2(Math.sin(toRotY-fromRotY),Math.cos(toRotY-fromRotY));}
-          toLon0=fromLon0;toLat0=fromLat0;toTgt=new THREE.Vector3(0,0,0);toPos=new THREE.Vector3(0,0,10);}
+          toLon0=fromLon0;toLat0=fromLat0;toTgt=new THREE.Vector3(0,0,0);toPos=new THREE.Vector3(0,0,10);
+          if(S.current.northUp){toRotXv=0;toPos=rotY(lonLatToVec3(clR*R2D,THREE.MathUtils.clamp(claR*R2D,-89.5,89.5),10),toRotY);}}
         else if(v==='lens'){ toLon0=clR;toLat0=claR;fromLon0=toLon0;fromLat0=toLat0; // 렌즈 중심 즉시(시작 시 lens=0)
           toRotY=fromRotY;toRotXv=fromRotX;toTgt=new THREE.Vector3(0,0,0);toPos=new THREE.Vector3(0,0,10);} // 구 회전 유지(구→렌즈 스핀 방지)
         else{ toRotY=fromRotY;toRotXv=fromRotX;toLon0=fromLon0;toLat0=fromLat0; // 평면: 구 회전 유지(구→평면 스핀 방지), 중심은 카메라 팬
@@ -781,6 +784,7 @@ export default function GlobeLab(){
       //   향하도록 레벨링. 원리: uRotX(위도 틸트)를 0으로 만들면 북극이 월드 +Y = 화면 위가 됨. 대신 그 위도를 보기 위해
       //   카메라를 그 지점 방향으로 옮김(중심 유지). 레벨링 후엔 자유 궤도(수평=경도 자전, 수직=위도 이동)로도 북극이 계속 위.
       const applyNorthUp=(on)=>{ if(!controls||tr)return;
+        if(on&&Math.abs(U.uRotX.value)<.000001){nuAnim=null;camera.up.set(0,1,0);return;}
         controls.minPolarAngle=0; controls.maxPolarAngle=Math.PI; // polar 잠금 없음(자유 궤도)
         if(S.current.view==='globe'&&on){
           const tgt=controls.target;
@@ -1023,12 +1027,18 @@ export default function GlobeLab(){
           el.style.opacity=String(opacity);el.style.pointerEvents=wanted&&opacity>.1?'auto':'none';el.tabIndex=wanted&&opacity>.1?0:-1;
           el.style.display=opacity>.001?'grid':'none';if(opacity<=.001||!projectable)continue;
           const anchorX=(p.x*.5+.5)*mount.clientWidth,anchorY=(-p.y*.5+.5)*mount.clientHeight;
-          let x=THREE.MathUtils.clamp(anchorX,22,mount.clientWidth-22),y=THREE.MathUtils.clamp(anchorY,22,mount.clientHeight-22);
-          for(let attempt=0;attempt<80&&placedIssueMarkers.some(point=>Math.hypot(point.x-x,point.y-y)<44);attempt++){
-            const ring=Math.floor(attempt/12)+1,angle=attempt%12*Math.PI/6;x=THREE.MathUtils.clamp(anchorX+Math.cos(angle)*ring*46,22,mount.clientWidth-22);y=THREE.MathUtils.clamp(anchorY+Math.sin(angle)*ring*46,22,mount.clientHeight-22);
+          const blend=motionPreference.matches?1:1-Math.exp(-Math.min(dt,.1)*2);
+          const fresh=fadeState.x===undefined||opacity<.05;
+          let x=fresh?anchorX:fadeState.x+(anchorX-(fadeState.anchorX??anchorX))+(anchorX-fadeState.x)*blend;
+          let y=fresh?anchorY:fadeState.y+(anchorY-(fadeState.anchorY??anchorY))+(anchorY-fadeState.y)*blend;
+          // Retain each marker's route instead of choosing a new packing ring each frame.
+          for(let pass=0;pass<16;pass++){
+            x=THREE.MathUtils.clamp(x,24,mount.clientWidth-24);y=THREE.MathUtils.clamp(y,24,mount.clientHeight-24);
+            let collision=false;
+            for(const point of placedIssueMarkers){const dx=x-point.x,dy=y-point.y,d=Math.hypot(dx,dy);if(d<56){const angle=d>.001?Math.atan2(dy,dx):(placedIssueMarkers.length*2.39996);x+=Math.cos(angle)*(56-d);y+=Math.sin(angle)*(56-d);collision=true;}}
+            if(!collision)break;
           }
-          x=THREE.MathUtils.clamp(x,22,mount.clientWidth-22);y=THREE.MathUtils.clamp(y,22,mount.clientHeight-22);
-          placedIssueMarkers.push({x,y});el.style.left=x+'px';el.style.top=y+'px';
+          Object.assign(fadeState,{x,y,anchorX,anchorY});placedIssueMarkers.push({x,y});el.style.left='0px';el.style.top='0px';el.style.transform=`translate3d(${x}px,${y}px,0) translate(-50%,-50%)`;
           el.style.setProperty('--issue-line-length',Math.hypot(anchorX-x,anchorY-y)+'px');el.style.setProperty('--issue-line-angle',Math.atan2(anchorY-y,anchorX-x)+'rad');
         }
         // #8 격자 도수 라벨: 격자가 켜져 있고 전환 중이 아닐 때만. 경선은 뷰 중심 위도에, 위선은 뷰 중심 경도에 샘플점을 잡아 투영.

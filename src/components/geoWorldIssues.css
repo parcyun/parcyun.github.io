@@ -28,4 +28,4 @@ button.geo-issue-key-item{width:100%;border:1px solid transparent;border-radius:
 .geo-issue-mode-pill{justify-content:space-between;gap:8px;padding:9px 10px;font-size:12px}
 .geo-issue-mode-pill button{flex-shrink:0}
 
-@media(max-width:760px),(min-width:600px) and (max-height:500px) and (max-width:1000px){.geo-issue-key,.geo-issue-mode-pill{width:min(560px,calc(100% - 24px));border-radius:26px}.geo-issue-key{max-height:calc(100dvh - 280px);overflow-y:auto;scrollbar-width:none}}
+@media(max-width:760px),(min-width:600px) and (max-height:500px) and (max-width:1000px){.geo-issue-key,.geo-issue-mode-pill{width:min(560px,calc(100% - 24px));border-radius:26px}.geo-issue-key{max-height:calc(100dvh - var(--ps-footer-h,0px) - var(--ps-brand-h,30px) - 270px - env(safe-area-inset-bottom,0px));overflow-y:auto;scrollbar-width:none}}

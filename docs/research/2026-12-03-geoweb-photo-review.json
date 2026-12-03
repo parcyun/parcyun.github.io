@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 262,
+  "replacementsReviewed": 267,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 73,
+  "remainingReplacementTargets": 68,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -3897,47 +3897,97 @@
     {
       "articleId": "ao-2026-tv-migration",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해변·학교·거리·가로등·호텔의 일반 경관으로 기후 이주·권리 현장과 직접 연결되지 않음",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/120/304273855_f8881be443_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/68467272@N00/304273855"
+      "sourceUrl": "https://www.flickr.com/photos/68467272@N00/304273855",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tuvalu_Land_Reclamation_Program_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Land_Reclamation_Program_2025.jpg",
+        "author": "JialiangGao",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2025년 10월 투발루 푸나푸티 해안에서 모래주머니와 건설 장비를 이용해 땅을 넓히고 높이는 작업을 촬영했어요. 고향에서 안전하게 살 수 있도록 준비하는 실제 현지 공사 자료이며, 호주 이주민의 정착 시설은 아니에요.",
+        "sourceDescription": "The ongoing Tuvalu Land Reclamation Project, a major national effort to safeguard the island nation from rising sea levels and coastal erosion. Located near Funafuti, the project involves large-scale dredging and the construction of a new land platform using sandbags, geotextile barriers, and heavy machinery such as excavators and dredge pipes. The goal is to create several dozen hectares of new, elevated land that will serve both as climate-resilient housing space and as a buffer against storm surges. This initiative, supported by international partners like Japan and the UN, represents Tuvalu’s most ambitious climate adaptation measure to date.\nBeyond engineering, the project carries deep symbolic weight: for a nation whose highest point barely rises above sea level, land reclamation is an assertion of permanence and sovereignty. The juxtaposition of modern equipment and the tranquil lagoon scenery, as captured in these photos, underscores the paradox of Tuvalu’s struggle, preserving a fragile paradise through the very technologies of human intervention that elsewhere have accelerated environmental change.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-tv-migration",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해변·학교·거리·가로등·호텔의 일반 경관으로 기후 이주·권리 현장과 직접 연결되지 않음",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/115/304273872_38ac3d9498_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/68467272@N00/304273872"
+      "sourceUrl": "https://www.flickr.com/photos/68467272@N00/304273872",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Panapasi_Nelesone_meets_with_Pat_Conroy_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panapasi_Nelesone_meets_with_Pat_Conroy_2023.jpg",
+        "author": "Samuel Phelps / DFAT / Department of Foreign Affairs and Trade website – www.dfat.gov.au",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2023년 8월 28일 투발루 푸나푸티에서 투발루와 호주 장관들이 만나 기후·경제 협력을 논의해요. 실제 양국 협력 회담 사진이며, 팔레필리 이주 협정의 서명식이나 비자 발급 장면은 아니에요.",
+        "sourceDescription": "The Hon Pat Conroy, Minister for International Development&the Pacific undertakes a bilateral meeting with the Hon Panapasi Nelesone, Minister for Justice, Communications and Foreign Affairs of Tuvalu at the Convention Centre, Funafuti, Tuvalu on August 28, 2023.Minister Conroy travelled to Tuvalu to hear first-hand from the Government about its priorities and to continue to deepen our close partnership. He met with Prime Minister Kausea Natano and members of his Cabinet to discuss how the countries can work together to strengthen Tuvalu’s economic and environmental resilience. The visit is a key opportunity to advance our shared interests in a strong and united Pacific Islands Forum. Tuvalu is a global leader in climate action. During the visit, Minister Conroy reaffirmed Australia’s commitment to ambitious climate action. Healso visited the Tuvalu Coastal Adaptation Project to see the critical work Australia is supporting to protect the lives, livelihoods and culture of Tuvaluans in the face of climate change.Host country attendees:•Minister PanapasiAustralian attendees:•Minister Conroy•A/g High Commissioner David Slattery•Ms Bianca Birdsall, Senior Advisor, MIDPO•Ms Elizabeth Peak, Head, Office of the Pacific•Ms Celeste Powell, Assistant Secretary, Pacific Partnerships•Mr Brenton Garlick, High Commissioner designate•Mr Louis Henley, Director, Nauru and Tuvalu Section (Notetaker)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-tv-migration",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해변·학교·거리·가로등·호텔의 일반 경관으로 기후 이주·권리 현장과 직접 연결되지 않음",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8678/28128055123_7c589f0041_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/28128055123"
+      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/28128055123",
+      "replacement": {
+        "originalImageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25777/PIA25777.jpg",
+        "sourceUrl": "https://science.nasa.gov/photojournal/swot-measures-tuvalu-sea-level/",
+        "author": "Courtesy NASA/JPL-Caltech",
+        "license": "JPL 출처 표시 재사용",
+        "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+        "caption": "2023년 3월 21일 SWOT 위성이 투발루 나누메아·나누망가섬 주변 바닷물 높이를 관측한 자료예요. 붉은색은 당시 평소보다 높은 바닷물을 나타내며 조수와 해류의 영향도 포함해요. 색을 장기 해수면 상승량이나 땅이 잠긴 범위로 읽으면 안 돼요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-tv-migration",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해변·학교·거리·가로등·호텔의 일반 경관으로 기후 이주·권리 현장과 직접 연결되지 않음",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8165/28225617684_28e54e593f_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/28225617684"
+      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/28225617684",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Coastal_adaptation_measures_in_Tuvalu_%28Copernicus_2025-06-29%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coastal_adaptation_measures_in_Tuvalu_(Copernicus_2025-06-29).png",
+        "author": "European Union, Copernicus Sentinel-2 imagery / Contains modified Copernicus Sentinel data (2023, 2025)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2023년 2월 20일과 2025년 6월 4일에 관측한 투발루 퐁가팔레섬의 해안을 나란히 비교해요. 해안 보호를 위해 새로 마련한 땅과 시설을 살펴보는 실제 코페르니쿠스 위성 자료이며, 현재 침수 범위나 이주 인원을 표시한 지도는 아니에요.",
+        "sourceDescription": "Funafuti, an atoll of numerous islets in the west-central Pacific, is the capital of Tuvalu, the world’s fourth smallest country by land area. The country is vulnerable to challenges stemming from sea-level rise and coastal erosion. In this context, the Tuvalu Coastal Adaptation Project helps reduce coastal risks by supporting coastal adaptation measures. This has included the construction or reinforcement of artificial and natural buffers against flooding, respectively. These Copernicus Sentinel-2 image, acquired on 20 February 2023 and 4 June 2025, show newly constructed buffers on Fongafale, Funafuti’s largest islet, which are designed to mitigate the effects of coastal erosion. Copernicus free and open satellite data supports the monitoring of coastal erosion and the impacts of climate change, providing essential information for long-term adaptation strategies.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-tv-migration",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해변·학교·거리·가로등·호텔의 일반 경관으로 기후 이주·권리 현장과 직접 연결되지 않음",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8304/8005363580_5ca4e9ec25_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/76029069@N00/8005363580"
+      "sourceUrl": "https://www.flickr.com/photos/76029069@N00/8005363580",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/President_Masato_Kanda_Highlights_Climate_Resilience_Investments_in_Tuvalu_at_Start_of_Pre-COP31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_Highlights_Climate_Resilience_Investments_in_Tuvalu_at_Start_of_Pre-COP31.jpg",
+        "author": "Asian Development Bank",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 10월 투발루의 기후 대응 현장을 방문한 아시아개발은행 총재 간다 마사토의 모습이에요. 해안을 지키는 투자와 회복력을 논의하기 위한 실제 현지 방문 자료예요.",
+        "sourceDescription": "ADB President Masato Kanda underscored the urgency of climate action and resilience-building during a visit to Tuvalu at the start of his participation in Pre-COP31. Hosted by Prime Minister Feleti Teo, President Kanda joined other leaders in witnessing firsthand the impacts of climate change on Tuvalu’s vulnerable coastline.\nPresident Kanda highlighted ADB’s support for the proposed Funafuti Climate Adaptation and Disaster Resilience Infrastructure Project, which aims to expand critical coastal protection measures. He emphasized that ADB is integrating stronger climate resilience, environmental and social safeguards, and higher-quality procurement standards across its investments, reaffirming the bank’s commitment to helping Pacific communities protect their future and remain on the lands they call home.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-ki-islands",

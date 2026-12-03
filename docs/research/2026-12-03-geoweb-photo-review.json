@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 182,
+  "replacementsReviewed": 185,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 153,
+  "remainingReplacementTargets": 150,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2628,20 +2628,40 @@
     {
       "articleId": "am-eg-nile-cooperation",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "실제 물 관리·농업과 직접 연결이 확인되지 않는 일반 관광선·일몰·주택 사진",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2449/4058831224_96443d57f9_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058831224"
+      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058831224",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Assuan-Hochdamm_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assuan-Hochdamm_12.JPG",
+        "author": "Olaf Tausch",
+        "license": "by 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "caption": "2011년 3월 이집트 아스완 하이댐의 북쪽 면과 나일강을 촬영했어요. 실제 댐과 물길의 연결을 보여 주는 과거 자료사진이며 현재 방류량이나 나라 사이의 합의 결과를 뜻하지는 않아요.",
+        "sourceDescription": "Nordseite des Assuan-Hochdamms, Ägypten",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-eg-nile-cooperation",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "실제 물 관리·농업과 직접 연결이 확인되지 않는 일반 관광선·일몰·주택 사진",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2504/4058778872_51ce108f8e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058778872"
+      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058778872",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Power_plant_at_Aswan_High_Dam%2C_Aswan%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_plant_at_Aswan_High_Dam,_Aswan,_Egypt.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2007년 5월 이집트 아스완 하이댐의 발전·송전 시설을 촬영했어요. 강물을 관리하는 댐이 전기 생산과도 이어지는 실제 현장이며 현재 발전량을 보여 주는 자료는 아니에요.",
+        "sourceDescription": "The 2100 MW Aswan High Dam is world's largest embankment dam, 4000 metres (13000 ft) long, 980 m (3220 ft) wide at the base, and 111 m (364 ft) tall. Aswan, Egypt.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-eg-nile-cooperation",
@@ -2668,11 +2688,21 @@
     {
       "articleId": "am-eg-nile-cooperation",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "실제 물 관리·농업과 직접 연결이 확인되지 않는 일반 관광선·일몰·주택 사진",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2452/4058777754_4ae1e6678d_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058777754"
+      "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058777754",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg",
+        "author": "Tour Mana Ali",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2014년 11월 이집트 나일강의 아시우트 수문 시설을 촬영했어요. 강물의 흐름을 조절하는 실제 하류 시설을 보여 주며 최근 댐 운영 협상이나 현재 방류 장면은 아니에요.",
+        "sourceDescription": "أهم عوامل الجذب السياحي في محافظة أسيوط",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-women-protection",

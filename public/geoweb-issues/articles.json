@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:20:46.626Z",
+  "updatedAt": "2026-12-03T04:24:39.650Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -6882,30 +6882,30 @@
           "height": 768
         },
         {
-          "imageUrl": "/geoweb-issues/photos/454791ce965f6a9b.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/454791ce965f6a9b.webp",
-          "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058831224",
-          "author": "David Berkowitz",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "이집트 나일강 주변의 경작지와 물길이에요. 강물과 농업이 이어지는 경관을 살펴봐요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/3a6a4de642f82aa2.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/3a6a4de642f82aa2.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assuan-Hochdamm_12.JPG",
+          "author": "Olaf Tausch",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "caption": "2011년 3월 이집트 아스완 하이댐의 북쪽 면과 나일강을 촬영했어요. 실제 댐과 물길의 연결을 보여 주는 과거 자료사진이며 현재 방류량이나 나라 사이의 합의 결과를 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2449/4058831224_96443d57f9_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Assuan-Hochdamm_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 719
         },
         {
-          "imageUrl": "/geoweb-issues/photos/16f0cdd5c01106dd.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/16f0cdd5c01106dd.webp",
-          "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058778872",
-          "author": "David Berkowitz",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "이집트 나일강의 물가와 생활 공간이에요. 촬영 당시 풍경이며2026년의 수량을 측정한 사진은 아니에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/6697736c27680a13.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/6697736c27680a13.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Power_plant_at_Aswan_High_Dam,_Aswan,_Egypt.jpg",
+          "author": "Vyacheslav Argenberg",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "caption": "2007년 5월 이집트 아스완 하이댐의 발전·송전 시설을 촬영했어요. 강물을 관리하는 댐이 전기 생산과도 이어지는 실제 현장이며 현재 발전량을 보여 주는 자료는 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2504/4058778872_51ce108f8e_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Power_plant_at_Aswan_High_Dam%2C_Aswan%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/5d610f43b3299c9f.webp",
@@ -6921,17 +6921,17 @@
           "height": 768
         },
         {
-          "imageUrl": "/geoweb-issues/photos/4f3412c6b1e96180.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/4f3412c6b1e96180.webp",
-          "sourceUrl": "https://www.flickr.com/photos/25897810@N00/4058777754",
-          "author": "David Berkowitz",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "이집트 나일강 주변의 경관이에요. 물·농업·마을이 한 강과 연결된 공간을 살펴봐요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/9bea08e606d36047.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/9bea08e606d36047.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg",
+          "author": "Tour Mana Ali",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2014년 11월 이집트 나일강의 아시우트 수문 시설을 촬영했어요. 강물의 흐름을 조절하는 실제 하류 시설을 보여 주며 최근 댐 운영 협상이나 현재 방류 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2452/4058777754_4ae1e6678d_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D8%AE%D8%B2%D8%A7%D9%86_%D8%A3%D8%B3%D9%8A%D9%88%D8%B7_-_%D9%85%D8%B5%D8%B1_-_Assiut_Dam_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 638
         }
       ],
       "infographics": [

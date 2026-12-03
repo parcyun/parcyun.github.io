@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:40:33.737Z",
+  "updatedAt": "2026-12-03T05:51:28.861Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -4890,17 +4890,17 @@
           "height": 683
         },
         {
-          "imageUrl": "/geoweb-issues/photos/b692e3a5fb3a9d63.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/b692e3a5fb3a9d63.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/11173659465",
-          "author": "Russell Watkins/Department for International Development",
+          "imageUrl": "/geoweb-issues/photos/4873733da22fad29.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/4873733da22fad29.webp",
+          "sourceUrl": "https://www.flickr.com/photos/dfid/24222759420",
+          "author": "Adam Patterson/Panos/DFID",
           "license": "CC BY 2.0",
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "레바논 북부의 사회교육 공간에서 어린이들이 노래와 놀이 활동을 해요. 2026년 해당 기사 현장을 촬영한 사진이 아니라 사진 출처에서 확인한 과거 자료사진이에요.",
+          "caption": "2016년 1월 레바논 베이루트의 무함마드 샤멜 공립초등학교에서 레바논과 시리아 출신 학생들이 함께 수업을 들어요. 교육을 이어 가도록 국제사회가 지원한 실제 학교 모습이며 2026년 학교 피해나 복구 완료를 보여 주는 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/5535/11173659465_c5897642e8_b.jpg",
-          "width": 1024,
-          "height": 682
+          "originalImageUrl": "https://live.staticflickr.com/1572/24222759420_1670f245d5_b.jpg",
+          "width": 960,
+          "height": 640
         }
       ],
       "infographics": [
@@ -5568,17 +5568,17 @@
           "height": 680
         },
         {
-          "imageUrl": "/geoweb-issues/photos/3661cbea670530d3.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/3661cbea670530d3.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/39547490792",
-          "author": "DFID - UK Department for International Development",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "지부티 항구에서 예멘으로 보내는 구호 수송을 살펴봐요. 예멘 안의 현장이 아닌 국경 밖 물류 지원의 과거 사례예요. 사진 출처에서 확인한 과거 자료사진이며2026년 기사 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/d47792fdee04306b.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/d47792fdee04306b.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:18_November_2025,_Aden,_Yemen._UK_Minister_for_the_Middle_East,_Hamish_Falconer_MP,_visits_Yemen_-_8.jpg",
+          "author": "Foreign, Commonwealth & Development Office",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "caption": "2025년 11월 예멘 아덴에서 구호 담당자가 영국 방문단에 현금 지원 절차를 설명하고 있어요. 전쟁을 피해 집을 떠난 주민을 돕는 실제 현지 지원 활동이며 2026년의 신규 피란 규모나 지원 실적을 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4597/39547490792_c86f232973_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/18_November_2025%2C_Aden%2C_Yemen._UK_Minister_for_the_Middle_East%2C_Hamish_Falconer_MP%2C_visits_Yemen_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         }
       ],
       "infographics": [
@@ -8925,17 +8925,17 @@
           "height": 751
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9fdd018bf16217e0.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9fdd018bf16217e0.webp",
-          "sourceUrl": "https://www.flickr.com/photos/13667501@N02/8355909407",
-          "author": "Aflickion",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "피지 코럴코스트의 해안 지형이에요. 해안 보호의 대상이 되는 환경 자료이며 이번 침수 지역을 확인한 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/ac40029aef806d4e.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/ac40029aef806d4e.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rising_Sea_Levels_hit_Fiji.jpg",
+          "author": "European Union, Copernicus Sentinel-2 imagery / Contains modified Copernicus Sentinel data 2023",
+          "license": "Copernicus 출처 표시",
+          "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "caption": "2022년 12월 19일 센티널-2 위성이 촬영한 피지 비티레부섬 남부의 토고루 마을과 해안이에요. 해수면 상승에 취약한 지역을 코페르니쿠스가 소개한 실제 위성 자료로, 수바의 이번 침수 현장이나 해수면 상승량을 직접 측정한 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/8087/8355909407_443062e565_b.jpg",
-          "width": 1024,
-          "height": 207
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rising_Sea_Levels_hit_Fiji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 609
         }
       ],
       "infographics": [

@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 223,
+  "replacementsReviewed": 226,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 112,
+  "remainingReplacementTargets": 109,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2109,11 +2109,21 @@
     {
       "articleId": "am-lb-school-recovery",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "학교 복구·배움과 직접 연결되지 않은 놀이 사진",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5535/11173659465_c5897642e8_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/11173659465"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/11173659465",
+      "replacement": {
+        "originalImageUrl": "https://live.staticflickr.com/1572/24222759420_1670f245d5_b.jpg",
+        "sourceUrl": "https://www.flickr.com/photos/dfid/24222759420",
+        "author": "Adam Patterson/Panos/DFID",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "caption": "2016년 1월 레바논 베이루트의 무함마드 샤멜 공립초등학교에서 레바논과 시리아 출신 학생들이 함께 수업을 들어요. 교육을 이어 가도록 국제사회가 지원한 실제 학교 모습이며 2026년 학교 피해나 복구 완료를 보여 주는 사진은 아니에요.",
+        "sourceDescription": "Syrian and Lebanese students sit together in classes at the Mohammed Shamel mixed Elementary public school in Tariq el Jdideh, Beirut, Lebanon.  The school currently supports 759 students, of which 198 are Syrian.  Fatin Edlby, Director at Mohammed Shamel mixed Elementary public school, says:  “A child is a child, it doesn't matter where they are from.”  In 2015, through a unique collaboration between the Lebanese government, donors like the UK, the UN and NGOs, 200,000 Syrian refugees were enrolled into Lebanese schools.  “No country in history has been able to absorb this proportion of refugee children into its public education system,” says Amanda McLoughlin, Head of the UK's Department for International Development in Lebanon.  Background  Today, around 500,000 Syrian refugee children live in Lebanon - forced to flee the crisis in their homeland, and to leave their school behind.  But in the last year alone, more than 200,000 were brought back into school – thanks to a Lebanese government enrolment programme, backed by UK aid and UNICEF.  There is more to be done: we must ensure all refugee children get an education to avoid a lost generation of Syrian children.  Getting every Syrian refugee and host community child back into education by the end of the 2016-17 school year is a key aim of the Supporting Syria and the Region conference on 4 February. The conference is being co-hosted in London by the UK, Germany, Kuwait, Norway, and the United Nations.  For more information please visit www.supportingsyria2016.com  Picture: Adam Patterson/Panos/DFID  ------------------------------------------------------  Free-to-use photo  This image is posted under a Creative Commons - Attribution Licence, in accordance with the Open Government Licence. You are free to embed, download or otherwise re-use it, as long as you credit the source as 'Adam Patterson/Panos/DFID'.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-peace-talks",
@@ -2309,11 +2319,21 @@
     {
       "articleId": "am-ye-displaced-protection",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "지부티 항구에서 촬영한 타국 물류 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4597/39547490792_c86f232973_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/39547490792"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/39547490792",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/18_November_2025%2C_Aden%2C_Yemen._UK_Minister_for_the_Middle_East%2C_Hamish_Falconer_MP%2C_visits_Yemen_-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:18_November_2025,_Aden,_Yemen._UK_Minister_for_the_Middle_East,_Hamish_Falconer_MP,_visits_Yemen_-_8.jpg",
+        "author": "Foreign, Commonwealth & Development Office",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2025년 11월 예멘 아덴에서 구호 담당자가 영국 방문단에 현금 지원 절차를 설명하고 있어요. 전쟁을 피해 집을 떠난 주민을 돕는 실제 현지 지원 활동이며 2026년의 신규 피란 규모나 지원 실적을 뜻하지는 않아요.",
+        "sourceDescription": "18 November 2025, Aden, Yemen. UK Minister for the Middle East, Hamish Falconer MP, visits Yemen.\nDuring the one-day visit Minister Falconer met with UK-backed aid organisations working to address the dire humanitarian situation in Yemen. While at the Ash-Sha’b camp for internally displaced people and the Dar Saad Health Clinic, he saw how UK aid is helping to tackle malnutrition, deliver vaccination programmes, and provide assistance to the most vulnerable families.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-safe-return",
@@ -3603,11 +3623,21 @@
     {
       "articleId": "ao-2026-fj-coast",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 수바 항구·야경·교통·다른 피지 해안으로 해수면 상승·침수 현장 또는 대응 시설이 아님",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8087/8355909407_443062e565_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/13667501@N02/8355909407"
+      "sourceUrl": "https://www.flickr.com/photos/13667501@N02/8355909407",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rising_Sea_Levels_hit_Fiji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rising_Sea_Levels_hit_Fiji.jpg",
+        "author": "European Union, Copernicus Sentinel-2 imagery / Contains modified Copernicus Sentinel data 2023",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2022년 12월 19일 센티널-2 위성이 촬영한 피지 비티레부섬 남부의 토고루 마을과 해안이에요. 해수면 상승에 취약한 지역을 코페르니쿠스가 소개한 실제 위성 자료로, 수바의 이번 침수 현장이나 해수면 상승량을 직접 측정한 사진은 아니에요.",
+        "sourceDescription": "Fiji, an island nation in the Pacific Ocean, is facing a grave threat from climate change. Rising sea levels are affecting several coastal villages, with predictions that more than 600 communities could be forced to relocate in the coming years. This Copernicus Sentinel-2 image, acquired on the 19 of December 2022, shows the southern part of Viti Levu island, one of the areas most affected by the rising sea levels.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-deep-plastic",

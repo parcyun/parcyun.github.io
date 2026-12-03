@@ -1,0 +1,17 @@
+let configPromise,visitorPromise,visitorMemory='';
+const key='ps.geoweb-comment-visitor.v1';
+function visitor(){try{return localStorage.getItem(key)||visitorMemory;}catch{return visitorMemory;}}
+const config=()=>configPromise??=fetch('/geoweb-comments.json').then(async r=>{if(!r.ok)throw Error('댓글을 연결하지 못했어요.');return r.json();}).catch(error=>{configPromise=null;throw error;});
+async function request(path,{body,idToken,signal}={}){const {apiBase}=await config(),headers={};const token=visitor();if(token)headers['X-Visitor-Token']=token;if(idToken)headers.Authorization='Bearer '+idToken;if(body)headers['Content-Type']='application/json';const response=await fetch(apiBase+path,{method:body?'POST':'GET',headers,body:body?JSON.stringify(body):undefined,signal});const data=await response.json();if(!response.ok)throw Error(data.error||'잠시 뒤 다시 시도해 주세요.');return data;}
+export async function ensureCommentVisitor(){
+ if(visitor())return;
+ if(!visitorPromise){
+  const create=async()=>{if(visitor())return;const {token}=await request('/api/visitors',{body:{}});visitorMemory=token;try{localStorage.setItem(key,token);}catch{}};
+  visitorPromise=(typeof navigator!=='undefined'&&navigator.locks?navigator.locks.request(key,create):create()).finally(()=>{visitorPromise=null;});
+ }
+ return visitorPromise;
+}
+export const listIssueComments=(issue,sort,cursor,signal)=>request(`/api/issues/${issue}/comments?sort=${sort}${cursor?'&cursor='+encodeURIComponent(cursor):''}`,{signal});
+export async function postIssueComment(issue,text,requestId){const identity=await window.psGameCommentCredentials?.();if(!identity?.idToken)throw Error('로그인하거나 브라우저 프로필을 만들어 주세요.');return request(`/api/issues/${issue}/comments`,{body:{text,requestId,identity},idToken:identity.idToken});}
+export async function likeIssueComment(issue,id,active){await ensureCommentVisitor();return request(`/api/issues/${issue}/comments/${id}/like`,{body:{active}});}
+export const sortIssueComments=(rows,sort)=>[...rows].sort((a,b)=>(sort==='popular'?b.likes-a.likes:0)||b.createdAt-a.createdAt||b.id.localeCompare(a.id));

@@ -123,8 +123,16 @@ async function loadSdk() {
 window.psGameCommentAccountReady=()=>accountReady;
 window.psGameCommentIdentity=()=>{
   if(!accountReady)return null;
-  if(user&&!user.isAnonymous)return {kind:'google',id:user.uid,name:profile.nickname||user.displayName||'플레이어'};
-  const local=localProfiles.current();return local?{kind:'browser',id:local.version,name:local.nickname}:null;
+  if(user&&!user.isAnonymous)return {kind:'google',id:user.uid,name:profile.nickname||user.displayName||'플레이어',photo:profile.photo||user.photoURL||'',school:profile.school||''};
+  const local=localProfiles.current();return local?{kind:'browser',id:local.version,name:local.nickname,photo:local.photo||'',school:local.school||''}:null;
+};
+window.psGameCommentCredentials=async()=>{
+  const s=await ensureBrowserIdentity(),u=s.auth.currentUser;
+  if(!u)return null;
+  const idToken=await u.getIdToken();
+  if(!u.isAnonymous)return {kind:'google',id:u.uid,idToken};
+  const local=localProfiles.current();
+  return local?{kind:'browser',id:local.version,name:local.nickname,photo:local.photo||'',school:local.school||'',idToken}:null;
 };
 function renderTrigger() {
   window.dispatchEvent(new Event('ps-game-account-updated'));

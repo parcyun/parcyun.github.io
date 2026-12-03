@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 const base=path.resolve(process.argv[2]||'../../geo-world-issues');
 const output=path.resolve('public/geoweb-issues');await fs.mkdir(output,{recursive:true});
 const read=async file=>{try{return JSON.parse(await fs.readFile(file,'utf8'));}catch(error){if(error.code==='ENOENT')return {};throw error;}};
@@ -46,7 +47,8 @@ for(const article of revision.articles||legacy){
     if(!graphic.file||!graphic.sourceUrls?.length)continue;
     const target=path.join(output,article.id,`${index+1}.svg`);await fs.mkdir(path.dirname(target),{recursive:true});await fs.copyFile(graphic.file,target);
     const {title,type,data,sourceUrls,sourceLabel,referencePeriod,note,description}=graphic;
-    graphics.push({title,type,data,sourceUrls,sourceLabel,referencePeriod,note,description,imageUrl:`/geoweb-issues/${article.id}/${index+1}.svg`});
+    const version=createHash('sha256').update(await fs.readFile(graphic.file)).digest('hex').slice(0,12);
+    graphics.push({title,type,data,sourceUrls,sourceLabel,referencePeriod,note,description,imageUrl:`/geoweb-issues/${article.id}/${index+1}.svg?v=${version}`});
   }
   articles.push({id:article.id,category:article.category,title:article.title,summary:article.summary,body:article.body,date,sourceUrl:article.sourceUrl,publisher:article.publisher,country:article.country,continent:article.continent,coordinates:article.coordinates,coordinateNote:article.coordinateNote,countryCode:article.countryCode,globalIssueRationale:article.globalIssueRationale,curriculumAlignment:article.curriculumAlignment,photos,infographics:graphics});
 }

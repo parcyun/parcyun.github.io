@@ -413,7 +413,7 @@ export default function GlobeLab(){
   const issueLayerRef=useRef(null),issuePrevious=useRef(null);
   const [issueCategory,setIssueCategory]=useState(null);
   const [issueArticles,setIssueArticles]=useState([]);
-  useEffect(()=>{const controller=new AbortController();fetch('/geoweb-issues/articles.json',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[]);
+  useEffect(()=>{const controller=new AbortController();fetch('/geoweb-issues/articles.json?v=20261203-easy-1',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[]);
   const [issuesEnabled,setIssuesEnabled]=useState(false),[selectedIssue,setSelectedIssue]=useState(null);
   useEffect(()=>{if(!selectedIssue)return;const close=event=>{if(event.key==='Escape')setSelectedIssue(null);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[selectedIssue]);
   const mountRef=useRef(null),labelRef=useRef(null),api=useRef({}),toolsRef=useRef(null),toolsSize=useRef(null),toolsAnimation=useRef(null);

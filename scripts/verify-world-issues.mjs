@@ -33,7 +33,7 @@ try{
   await page.mouse.click(markerBox.x+markerBox.width/2,markerBox.y+markerBox.height/2);
   const reader=page.locator('.geo-issue-reader');await reader.waitFor();
   await reader.evaluate(e=>Promise.all(e.getAnimations().map(animation=>animation.finished)));
-  const rect=await reader.boundingBox();assert(rect.y<=13);assert(rect.x>=0&&rect.x+rect.width<=viewport.width);assert(viewport.height-rect.y-rect.height<=(viewport.width<761?85:13));
+  const rect=await reader.boundingBox(),footer=await page.locator('.ps-brand-fixed').boundingBox();assert(rect.y>=(viewport.width<761?110:74)&&rect.y<=(viewport.width<761?114:78));assert(rect.x>=0&&rect.x+rect.width<=viewport.width);assert(rect.y+rect.height<=footer.y-10);assert.equal(await page.locator('#ps-footer-root').evaluate(e=>getComputedStyle(e).visibility),'visible');
   assert.equal(await page.locator('.right-stack').evaluate(e=>getComputedStyle(e).visibility),'hidden');
   const pill=await page.locator('.geo-issue-mode-pill').boundingBox();assert(pill.x<=21);
   assert.equal(await reader.locator('.geo-issue-photo-track img').count(),5);assert.equal(await reader.locator('.geo-issue-real-infographic').count(),5);
@@ -49,7 +49,7 @@ try{
   await page.getByRole('button',{name:'지구촌 문제 뷰 닫기',exact:true}).click();
   await reader.waitFor({state:'hidden'});await page.waitForFunction(()=>[...document.querySelectorAll('.geo-issue-marker')].every(e=>getComputedStyle(e).display==='none'));
   assert.equal(await page.locator('.tools-fixed').evaluate(e=>e.classList.contains('collapsed')),initialCollapsed);
-  results.push({viewport,id,passed:true,checks:['100 markers','7 filters','left exit','top and bottom card','continent tools hidden','5 photos and graphics load','carousel navigation','no horizontal overflow','exit restores tools']});
+  results.push({viewport,id,passed:true,checks:['100 markers','7 filters','left exit','card below top menu and above footer','continent tools hidden','5 photos and graphics load','carousel navigation','no horizontal overflow','exit restores tools']});
   await page.close();
  }
 }finally{await browser.close();await fs.writeFile(path.join(output,'e2e-results.json'),JSON.stringify(results,null,2));}

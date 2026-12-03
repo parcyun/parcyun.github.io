@@ -1,0 +1,26 @@
+import http from 'node:http';
+import {readFile} from 'node:fs/promises';
+import {initializeApp,applicationDefault} from 'firebase-admin/app';
+import {getFirestore} from 'firebase-admin/firestore';
+import {getAuth} from 'firebase-admin/auth';
+import {validateIssueComment} from './moderation.mjs';
+import {commentIdentity} from './identity.mjs';
+import {createCommentStore} from './store.mjs';
+const app=initializeApp({credential:applicationDefault(),projectId:process.env.GOOGLE_CLOUD_PROJECT||'parcyun'}),db=getFirestore(app),auth=getAuth(app),store=createCommentStore(db);
+const ids=new Set(JSON.parse(await readFile(new URL('./article-ids.json',import.meta.url))));
+const origins=new Set(['https://parcyun.github.io','http://127.0.0.1:4186','http://localhost:4186']);const rates=new Map();
+const json=(res,status,data)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(data));};
+async function body(req){let text='';for await(const chunk of req){text+=chunk;if(Buffer.byteLength(text)>120000)throw Object.assign(new Error('요청이 너무 커요.'),{status:413});}try{return JSON.parse(text||'{}');}catch{throw Object.assign(new Error('요청을 확인해 주세요.'),{status:400});}}
+http.createServer(async(req,res)=>{try{
+ const origin=req.headers.origin;if(origin&&!origins.has(origin))return json(res,403,{error:'허용되지 않은 접속 주소예요.'});if(origin){res.setHeader('Access-Control-Allow-Origin',origin);res.setHeader('Vary','Origin');}res.setHeader('Access-Control-Allow-Headers','Authorization,Content-Type,X-Visitor-Token');res.setHeader('Access-Control-Allow-Methods','GET,POST,OPTIONS');if(req.method==='OPTIONS'){res.writeHead(204);return res.end();}
+ const url=new URL(req.url,'http://local');if(url.pathname==='/health')return json(res,200,{ok:true,storage:'firestore'});
+ const address=String(req.headers['x-forwarded-for']||req.socket.remoteAddress).slice(-100),now=Date.now();let rate=rates.get(address);if(!rate||now-rate.start>60000){rate={start:now,n:0};rates.set(address,rate);}if(req.method==='POST'&&++rate.n>600)return json(res,429,{error:'잠시 뒤 다시 이용해 주세요.'});if(rates.size>5000)for(const [key,value]of rates)if(now-value.start>60000)rates.delete(key);
+ if(url.pathname==='/api/visitors'&&req.method==='POST')return json(res,201,{token:await store.visitor()});
+ const match=url.pathname.match(/^\/api\/issues\/([a-z0-9-]+)\/comments(?:\/([a-f0-9-]{36})\/like)?$/);if(!match||!ids.has(match[1]))return json(res,404,{error:'문제를 찾지 못했어요.'});const issue=match[1];
+ if(req.method==='GET'&&!match[2]){const sort=url.searchParams.get('sort')==='newest'?'newest':'popular',cursor=url.searchParams.get('cursor');if(cursor&&!/^[a-f0-9-]{36}$/.test(cursor))return json(res,400,{error:'목록을 다시 불러와 주세요.'});return json(res,200,await store.list(issue,{sort,cursor,visitor:req.headers['x-visitor-token']}));}
+ if(req.method!=='POST')return json(res,405,{error:'지원하지 않는 요청이에요.'});const input=await body(req);
+ if(match[2]){if(typeof input.active!=='boolean')return json(res,400,{error:'좋아요 상태를 확인해 주세요.'});return json(res,200,await store.like(issue,match[2],req.headers['x-visitor-token'],input.active));}
+ const token=req.headers.authorization?.replace(/^Bearer /,'');if(!token)return json(res,401,{error:'로그인하거나 브라우저 프로필을 만들어 주세요.'});let decoded;try{decoded=await auth.verifyIdToken(token);}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
+ if(typeof input.text!=='string')return json(res,400,{error:'댓글을 확인해 주세요.'});const text=String(input.text||'').normalize('NFKC').trim(),error=validateIssueComment(text);if(error)return json(res,400,{error});if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))return json(res,400,{error:'등록 요청을 다시 보내 주세요.'});let profile={};if(decoded.firebase?.sign_in_provider==='google.com'){const snap=await db.doc('profiles/'+decoded.uid).get();profile=snap.data()||{};}const identity=commentIdentity(decoded,input.identity||{},profile);return json(res,201,{comment:await store.add(issue,identity,text,input.requestId)});
+ }catch(error){console.error('comments-api',error.code||error.status||'error');json(res,error.status||500,{error:error.status?error.message:'잠시 뒤 다시 시도해 주세요.'});}
+}).listen(Number(process.env.PORT||47822),'0.0.0.0',()=>console.log('GeoWeb comments API ready'));

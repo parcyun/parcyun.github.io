@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 204,
+  "replacementsReviewed": 208,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 131,
+  "remainingReplacementTargets": 127,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -6342,38 +6342,78 @@
     {
       "articleId": "ea-2026-ukraine-humanitarian-access",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "타국에서 준비하는 지원 또는 다른 지역으로 기사 속 헤르손·올레시키 구호 현장과 불일치",
       "visualSheet": "contact-18.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Estonia_sends_Ukraine_buses_of_Humanitarian_aid_17_November_2023_-_%28_Bussid_Ukrainasse%29_-_12.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estonia_sends_Ukraine_buses_of_Humanitarian_aid_17_November_2023_-_(_Bussid_Ukrainasse)_-_12.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estonia_sends_Ukraine_buses_of_Humanitarian_aid_17_November_2023_-_(_Bussid_Ukrainasse)_-_12.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Aid_Distributions_by_Mitzvah_for_Ukraine_in_Kherson_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aid_Distributions_by_Mitzvah_for_Ukraine_in_Kherson_2.jpg",
+        "author": "Lightdispellsdarkness",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2022년 11월 우크라이나 헤르손에서 주민들에게 구호 물품을 나눠 줘요. 실제 현지 배급 기록이며 2026년 올레시키에 새 구호 통로가 열린 장면은 아니에요.",
+        "sourceDescription": "Additional Aid Distributions by Mitzvah for Ukraine in Kherson",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-ukraine-humanitarian-access",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "타국에서 준비하는 지원 또는 다른 지역으로 기사 속 헤르손·올레시키 구호 현장과 불일치",
       "visualSheet": "contact-18.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Humanitarian_Aid_Shipment_for_Ukraine%2C_2025.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humanitarian_Aid_Shipment_for_Ukraine,_2025.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humanitarian_Aid_Shipment_for_Ukraine,_2025.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Kherson_after_flooding_and_during_Russian_shelling%2C_2023-06-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kherson_after_flooding_and_during_Russian_shelling,_2023-06-08.jpg",
+        "author": "Ministry of Internal Affairs of Ukraine",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2023년 6월 우크라이나 헤르손에서 물에 잠긴 지역 주민들을 대피시키던 중 포격으로 물기둥이 솟은 모습이에요. 전쟁 속 대피가 위험했던 실제 현장이며 2026년 올레시키의 구호 활동 사진은 아니에요.",
+        "sourceDescription": "Korabelna Square in Kherson: an explosion from Russian shelling during the evacuation of residents of flooded areas (article).",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-ukraine-humanitarian-access",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "타국에서 준비하는 지원 또는 다른 지역으로 기사 속 헤르손·올레시키 구호 현장과 불일치",
       "visualSheet": "contact-18.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Humanitarian_aid_delivery_by_Revival.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_delivery_by_Revival.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Humanitarian_aid_delivery_by_Revival.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/%D0%95%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%86%D1%96%D1%8F_%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9_%D0%B7_%D0%B7%D0%B0%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%85_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%96%D0%B2_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D1%83.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B2%D0%B0%D0%BA%D1%83%D0%B0%D1%86%D1%96%D1%8F_%D0%BB%D1%8E%D0%B4%D0%B5%D0%B9_%D0%B7_%D0%B7%D0%B0%D1%82%D0%BE%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D1%85_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D1%96%D0%B2_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D1%83.jpg",
+        "author": "Vsevolod Ilin",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 6월 우크라이나 헤르손에서 적십자 구조대가 물에 잠긴 마을의 주민을 배로 대피시켜요. 카호우카 댐 붕괴 뒤의 실제 구조 기록이며 2026년 올레시키 구호 통로의 모습은 아니에요.",
+        "sourceDescription": "Евакуація людей Загонами швидкого реагування Товариства Червоного Хреста України з затоплених районів міста Херсон, 07.06.2023",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-ukraine-humanitarian-access",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "타국에서 준비하는 지원 또는 다른 지역으로 기사 속 헤르손·올레시키 구호 현장과 불일치",
       "visualSheet": "contact-18.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nova_Ukraine_Volunteer_Loading_Humanitarian_Aid_for_Ukraine.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nova_Ukraine_Volunteer_Loading_Humanitarian_Aid_for_Ukraine.png"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nova_Ukraine_Volunteer_Loading_Humanitarian_Aid_for_Ukraine.png",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kherson_after_Russian_shelling%2C_2023-01-15_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kherson_after_Russian_shelling,_2023-01-15_(02).jpg",
+        "author": "State Emergency Service of Ukraine / dsns.gov.ua",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2023년 1월 우크라이나 헤르손에서 포격으로 불이 난 적십자 사무실과 주택을 진화해요. 구호 활동 공간도 전쟁 피해를 입은 실제 사례이며 현재 올레시키의 지원 시설 사진은 아니에요.",
+        "sourceDescription": "Residential building in Kherson after Russian shelling on 15 January 2023. Red Cross office on the 1st floor and balconies of the apartments caught fire. The same building was already shelled in December (articles: 1, 2).",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-haiti-food-and-displacement",

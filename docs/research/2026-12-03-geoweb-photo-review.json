@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 323,
+  "replacementsReviewed": 325,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 12,
+  "remainingReplacementTargets": 10,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -8218,11 +8218,21 @@
     {
       "articleId": "ea-2026-honduras-food",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "건조회랑과 다른 농업 지역·일반 열매 또는 볼리비아·민주콩고 촬영",
       "visualSheet": "contact-20.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Pineapple_fields.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pineapple_fields.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pineapple_fields.jpg",
+      "replacement": {
+        "originalImageUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf#page=5",
+        "sourceUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf",
+        "author": "Marco Vásquez / Swisscontact·Alianza Bioversity–CIAT, Muriel 외 (2020), 5쪽 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "온두라스 퐁세카만의 농촌 사업 자료에 실린 물주기 모습이에요. 농사를 이어 가는 데 물 관리가 필요함을 보여 줘요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해를 찍은 사진은 아니에요.",
+        "sourceDescription": "온두라스 퐁세카만의 농촌 사업 자료에 실린 물주기 모습이에요. 농사를 이어 가는 데 물 관리가 필요함을 보여 줘요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해를 찍은 사진은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-honduras-food",
@@ -8246,11 +8256,21 @@
     {
       "articleId": "ea-2026-honduras-food",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "건조회랑과 다른 농업 지역·일반 열매 또는 볼리비아·민주콩고 촬영",
       "visualSheet": "contact-20.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1091/746003799_72c792b17d_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/16935515@N00/746003799"
+      "sourceUrl": "https://www.flickr.com/photos/16935515@N00/746003799",
+      "replacement": {
+        "originalImageUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf#page=18",
+        "sourceUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf",
+        "author": "Marco Vásquez / Swisscontact·Alianza Bioversity–CIAT, Muriel 외 (2020), 18쪽 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "온두라스 퐁세카만에서 캐슈나무의 가지를 관리하는 모습이에요. 농민이 농사를 이어 가도록 돕는 현지 사업 자료에 실렸어요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해 현장은 아니에요.",
+        "sourceDescription": "온두라스 퐁세카만에서 캐슈나무의 가지를 관리하는 모습이에요. 농민이 농사를 이어 가도록 돕는 현지 사업 자료에 실렸어요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해 현장은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-peru-glacier-lakes",

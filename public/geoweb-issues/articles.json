@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:04:13.374Z",
+  "updatedAt": "2026-12-03T11:17:05.145Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -18421,17 +18421,17 @@
           "height": 355
         },
         {
-          "imageUrl": "/geoweb-issues/photos/dc1fc2510a5c1126.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/dc1fc2510a5c1126.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pineapple_fields.jpg",
-          "author": "madmack66",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "caption": "온두라스 북부 라마시카 인근 파인애플 농장의 2005년 자료사진이에요. 농업 지역마다 재배·물 조건이 다름을 보여 주는 배경자료예요.",
+          "imageUrl": "/geoweb-issues/photos/a696c7ee179061b0.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/a696c7ee179061b0.webp",
+          "sourceUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf",
+          "author": "Marco Vásquez / Swisscontact·Alianza Bioversity–CIAT, Muriel 외 (2020), 5쪽 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "온두라스 퐁세카만의 농촌 사업 자료에 실린 물주기 모습이에요. 농사를 이어 가는 데 물 관리가 필요함을 보여 줘요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해를 찍은 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Pineapple_fields.jpg",
-          "width": 500,
-          "height": 375
+          "originalImageUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf#page=5",
+          "width": 960,
+          "height": 853
         },
         {
           "imageUrl": "/geoweb-issues/photos/90e185f77626ba0c.webp",
@@ -18447,17 +18447,17 @@
           "height": 757
         },
         {
-          "imageUrl": "/geoweb-issues/photos/807e148180e97e66.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/807e148180e97e66.webp",
-          "sourceUrl": "https://www.flickr.com/photos/16935515@N00/746003799",
-          "author": "Julien Harneis",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "caption": "민주콩고 룰림바에서 주민들이 공동 식수 펌프를 이용하는 과거 자료사진이에요. 온두라스 사업 현장이 아니라 물 공급 시설이 생활을 돕는 구체 사례예요.",
+          "imageUrl": "/geoweb-issues/photos/46b958fadc337ca4.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/46b958fadc337ca4.webp",
+          "sourceUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf",
+          "author": "Marco Vásquez / Swisscontact·Alianza Bioversity–CIAT, Muriel 외 (2020), 18쪽 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "온두라스 퐁세카만에서 캐슈나무의 가지를 관리하는 모습이에요. 농민이 농사를 이어 가도록 돕는 현지 사업 자료에 실렸어요. 2020년 공개 자료이며, 이번 기사 속 가뭄 피해 현장은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/1091/746003799_72c792b17d_b.jpg",
-          "width": 600,
-          "height": 399
+          "originalImageUrl": "https://www.swisscontact.org/_Resources/Persistent/d/f/d/d/dfdd7cea16c0c423d6ddd6ec25da30622b2144d0/Estrategia%20de%20g%C3%A9nero%20e%20inclusi%C3%B3n%20social%20en%20la%20cadena%20de%20valor%20de%20mara%C3%B1%C3%B3n.pdf#page=18",
+          "width": 960,
+          "height": 500
         }
       ],
       "infographics": [

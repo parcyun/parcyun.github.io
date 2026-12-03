@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 277,
+  "replacementsReviewed": 280,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 58,
+  "remainingReplacementTargets": 55,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -4828,20 +4828,40 @@
     {
       "articleId": "ao-2026-jp-shared-tuna",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "사육 수족관 또는 일반 음식 사진으로 실제 어업·어획 관리 현장과 차이",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Pacific_bluefin_tuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_bluefin_tuna.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_bluefin_tuna.jpg",
+      "replacement": {
+        "originalImageUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=22",
+        "sourceUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=22",
+        "author": "Paul Hillman / NOAA Fisheries",
+        "license": "pdm",
+        "licenseUrl": "https://www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers",
+        "caption": "2021년 NOAA 보고서에 실린 미국 샌디에이고의 태평양참다랑어 조사 현장이에요. 물고기의 길이를 재어 자원 상태를 알아보는 자료로 써요. 일본 항구나 2026년 협상 장면이 아닌, 여러 나라가 함께 관리하는 태평양 어종의 과거 조사 기록이에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-jp-shared-tuna",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "사육 수족관 또는 일반 음식 사진으로 실제 어업·어획 관리 현장과 차이",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Thunnus_orientalis_%28Osaka_Kaiyukan_Aquarium%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_orientalis_(Osaka_Kaiyukan_Aquarium).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_orientalis_(Osaka_Kaiyukan_Aquarium).jpg",
+      "replacement": {
+        "originalImageUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=23",
+        "sourceUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=23",
+        "author": "Paul Hillman / NOAA Fisheries",
+        "license": "pdm",
+        "licenseUrl": "https://www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers",
+        "caption": "2021년 NOAA 보고서에 실린 샌디에이고의 수산물 처리 시설이에요. 태평양참다랑어를 손질하기 전에 조사할 물고기를 살펴보는 실제 현장이에요. 이번 일본 어획 한도로 잡은 물고기라는 뜻은 아니에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-jp-shared-tuna",
@@ -4890,11 +4910,21 @@
     {
       "articleId": "ao-2026-jp-shared-tuna",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "사육 수족관 또는 일반 음식 사진으로 실제 어업·어획 관리 현장과 차이",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2652/4071889301_6f27c10b95_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/50902562@N00/4071889301"
+      "sourceUrl": "https://www.flickr.com/photos/50902562@N00/4071889301",
+      "replacement": {
+        "originalImageUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=19",
+        "sourceUrl": "https://swfsc-publications.fisheries.noaa.gov/publications/CR/2021/2021Heberer2.pdf#page=19",
+        "author": "Paul Hillman / NOAA Fisheries",
+        "license": "pdm",
+        "licenseUrl": "https://www.fisheries.noaa.gov/national/about-us/website-policies-and-disclaimers",
+        "caption": "2021년 NOAA 보고서에 실린 미국 샌디에이고 항구에서 어획물을 담은 통을 옮겨요. 보고서는 무게를 확인한 물고기를 처리 시설로 운반하는 과정이라고 설명해요. 태평양참다랑어 조사와 연결된 과거 현장이며, 일본 항구의 모습은 아니에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-jp-plastic",

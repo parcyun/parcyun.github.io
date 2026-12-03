@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:17:37.018Z",
+  "updatedAt": "2026-12-03T06:26:40.883Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -20432,17 +20432,17 @@
           "height": 281
         },
         {
-          "imageUrl": "/geoweb-issues/photos/ab80f38baa030418.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/ab80f38baa030418.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paddleboarding_at_Playa_Balandra_in_La_Paz,_Mexico.jpg",
-          "author": "Matthew T Rader",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "멕시코 라파스 발란드라 해변에서 패들보드를 타는 모습을 담은 과거 자료사진이에요. 해안 관광의 배경을 보여 줘요.",
+          "imageUrl": "/geoweb-issues/photos/21351a1d1732cc7a.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/21351a1d1732cc7a.webp",
+          "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/california-coastal-current-87575/",
+          "author": "Norman Kuring / NASA Ocean Color Web",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2016년 2월 8일 미국 서해안과 멕시코 서쪽 바다를 관측한 위성 자료를 합성했어요. 해류와 식물성 플랑크톤의 차이가 잘 보이도록 색을 강조한 NASA 영상이며, 초록색을 수온이나 오염 정도로 읽으면 안 돼요. 발란드라 해변의 현재 피해를 찍은 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Paddleboarding_at_Playa_Balandra_in_La_Paz%2C_Mexico.jpg",
-          "width": 500,
-          "height": 281
+          "originalImageUrl": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/87000/87575/easternPacific_vir_2016039_lrg.jpg",
+          "width": 720,
+          "height": 480
         },
         {
           "imageUrl": "/geoweb-issues/photos/c77fc7b855b06e87.webp",
@@ -20471,17 +20471,17 @@
           "height": 375
         },
         {
-          "imageUrl": "/geoweb-issues/photos/8058917b79be9714.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/8058917b79be9714.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg",
-          "author": "Vardhanjp",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "인도 안다만제도에서 촬영한 아크로포라 산호 백화의 자료사진이에요. 발란드라 현장이 아니라 산호 백화 현상을 살펴보는 비교자료예요.",
+          "imageUrl": "/geoweb-issues/photos/34c7593bcc831173.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/34c7593bcc831173.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexico_april_26_2001_1805Z.jpg",
+          "author": "NASA/ GSFC, MODIS Rapid Response System",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2001년 4월 26일 NASA 테라 위성이 멕시코 바하칼리포르니아반도 동쪽 칼리포르니아만의 식물성 플랑크톤을 관측했어요. 실제 해당 지역의 해양 생태 관측 자료이며, 바다의 초록색이 산호 백화나 이번 엘니뇨 피해를 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bleached_colony_of_Acropora_coral.jpg",
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mexico_april_26_2001_1805Z.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "width": 960,
-          "height": 561
+          "height": 720
         }
       ],
       "infographics": [

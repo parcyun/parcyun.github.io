@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:26:40.883Z",
+  "updatedAt": "2026-12-03T06:41:43.185Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -21795,17 +21795,17 @@
       "curriculumAlignment": "2022 사회과 [6사12-02]: 지구촌의 평화·발전·지속가능성을 위협하는 문제와 국가·시민·국제기구의 대응을 살펴봐요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/160a9e233322c305.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/160a9e233322c305.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dept_Health_and_Human_Services_HQ_sign_Washington_DC_2025-02-07_13-58-43_1.jpg",
-          "author": "G. Edward Johnson",
-          "license": "CC BY 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-          "caption": "2025년 2월 미국 워싱턴 보건복지부 청사와 표지의 자료사진이에요. 미국 보건 정책의 행정기관 배경을 보여 줘요.",
+          "imageUrl": "/geoweb-issues/photos/effc6140f1328f5d.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/effc6140f1328f5d.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_Meets_with_World_Health_Organization_Director-General_Ghebreyesus_(51346538759).jpg",
+          "author": "Ron Przysucha / U.S. Department of State",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2021년 7월 28일 쿠웨이트시티에서 미국 국무장관 블링컨과 WHO 사무총장 테워드로스가 실제로 만났어요. 미국과 WHO의 과거 협력 관계를 보여 주는 회담 사진이며, 미국 안에서 촬영한 사진이나 2026년 탈퇴 발표 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Dept_Health_and_Human_Services_HQ_sign_Washington_DC_2025-02-07_13-58-43_1.jpg",
-          "width": 500,
-          "height": 333
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Secretary_Blinken_Meets_with_World_Health_Organization_Director-General_Ghebreyesus_%2851346538759%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/47e3678ee18da8b5.webp",
@@ -21847,17 +21847,17 @@
           "height": 400
         },
         {
-          "imageUrl": "/geoweb-issues/photos/13861a642c6454e5.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/13861a642c6454e5.webp",
-          "sourceUrl": "https://www.flickr.com/photos/45160304@N02/8102951061",
-          "author": "SFU - Communications & Marketing",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "캐나다 SFU 실험실 연구자의 과거 자료사진이에요. 국제보건에 필요한 연구 활동의 배경이며 WHO 소속 연구자나 현재 지원 현황을 뜻하지 않아요.",
+          "imageUrl": "/geoweb-issues/photos/9280932913bd6ddc.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/9280932913bd6ddc.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Influenza_virus_research.jpg",
+          "author": "James Gathany / CDC",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2005년 미국 애틀랜타 CDC 연구실에서 연구자가 독감 바이러스를 살펴봐요. 감염병을 이해하고 백신·치료법을 준비하기 위한 실제 미국 연구 현장으로, WHO 연구실이나 2026년 탈퇴 뒤의 상황을 촬영한 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/8473/8102951061_8d2a1251ae_b.jpg",
-          "width": 600,
-          "height": 398
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Influenza_virus_research.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 677,
+          "height": 960
         }
       ],
       "infographics": [

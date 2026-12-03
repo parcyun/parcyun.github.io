@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 240,
+  "replacementsReviewed": 242,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 95,
+  "remainingReplacementTargets": 93,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -8850,11 +8850,21 @@
     {
       "articleId": "ea-2026-usa-who-cooperation",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 행정기관 건물 또는 영국·아프리카·캐나다의 다른 의료 연구·구호로 미국 WHO 협력 정책 현장과 차이",
       "visualSheet": "contact-24.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Dept_Health_and_Human_Services_HQ_sign_Washington_DC_2025-02-07_13-58-43_1.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dept_Health_and_Human_Services_HQ_sign_Washington_DC_2025-02-07_13-58-43_1.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dept_Health_and_Human_Services_HQ_sign_Washington_DC_2025-02-07_13-58-43_1.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Secretary_Blinken_Meets_with_World_Health_Organization_Director-General_Ghebreyesus_%2851346538759%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Blinken_Meets_with_World_Health_Organization_Director-General_Ghebreyesus_(51346538759).jpg",
+        "author": "Ron Przysucha / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2021년 7월 28일 쿠웨이트시티에서 미국 국무장관 블링컨과 WHO 사무총장 테워드로스가 실제로 만났어요. 미국과 WHO의 과거 협력 관계를 보여 주는 회담 사진이며, 미국 안에서 촬영한 사진이나 2026년 탈퇴 발표 장면은 아니에요.",
+        "sourceDescription": "Secretary of State Antony J. Blinken meets with World Health Organization Director-General Dr. Tedros Adhanom Ghebreyesus, in Kuwait City, Kuwait on July 28, 2021. [State Department photo by Ron Przysucha/ Public Domain]",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-usa-who-cooperation",
@@ -8886,11 +8896,21 @@
     {
       "articleId": "ea-2026-usa-who-cooperation",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 행정기관 건물 또는 영국·아프리카·캐나다의 다른 의료 연구·구호로 미국 WHO 협력 정책 현장과 차이",
       "visualSheet": "contact-24.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8473/8102951061_8d2a1251ae_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/45160304@N02/8102951061"
+      "sourceUrl": "https://www.flickr.com/photos/45160304@N02/8102951061",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Influenza_virus_research.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Influenza_virus_research.jpg",
+        "author": "James Gathany / CDC",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2005년 미국 애틀랜타 CDC 연구실에서 연구자가 독감 바이러스를 살펴봐요. 감염병을 이해하고 백신·치료법을 준비하기 위한 실제 미국 연구 현장으로, WHO 연구실이나 2026년 탈퇴 뒤의 상황을 촬영한 사진은 아니에요.",
+        "sourceDescription": "This 2005 photograph depicts Dr Terrence Tumpey, one of the Centers for Disease Control and Prevention’s staff microbiologists, examining reconstructed 1918 Pandemic Influenza Virus contained within a calibrated vial with a supernatant culture medium.\nThe photo is taken in a Biosafety Level 3-enhanced laboratory setting, where scientists work beneath a flow hood, where air outside the hood is pulled into the hood's confines and is then filtered of any pathogens before being recirculated inside the self-contained laboratory atmosphere.\nDr. Tumpey was chosen to be the only person authorized to work on the 1918 virus, and then only under biosecurity level 3 enhanced (BSL-3E) precautions. For example, to reduce risk to colleagues, Dr. Tumpey worked alone after normal agency hours. His health was continually monitored and he took influenza antiviral drugs preventively as a precaution in case he was exposed to infectious virus. [1]\nThe 1918 virus was recreated in order to identify the characteristics that made this organism such a deadly pathogen. Research efforts such as this, enables researchers to develop new vaccines and treatments for future pandemic influenza viruses.\n\nThe 1918 Spanish flu epidemic was caused by an influenza A (H1N1) virus, killing more than 500,000 people in the United States, and up to 50 million worldwide. The possible source was a newly emerged virus from a swine or an avian host of a mutated H1N1 virus. Many people died within the first few days after infection, and others died of complications later. Nearly half of those who died were young, healthy adults. Influenza A (H1N1) viruses still circulate today after being introduced again into the human population in the 1970s.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-slovenia-energy-water",

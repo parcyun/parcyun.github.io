@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 235,
+  "replacementsReviewed": 238,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 100,
+  "remainingReplacementTargets": 97,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2376,29 +2376,59 @@
     {
       "articleId": "am-sy-safe-return",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 모스크 놀이 또는 요르단·레바논의 피란 생활로 시리아 귀환 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1518/24122536093_f3afb1bfc0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24122536093"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24122536093",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_%288815784%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_(8815784).jpg",
+        "author": "Staff Sgt. Fred Brown / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 12월 시리아 루크반의 샴 진료소에서 미군 의료팀과 현지 관계자들이 의료 장비와 필요한 지원을 살펴보고 있어요. 시리아 안의 실제 의료 시설 기록이며 사진 속 사람들이 2025년 귀환 주민이라는 뜻은 아니에요.",
+        "sourceDescription": "U.S. Army medical Soldiers with 1st Battalion, 32nd Infantry Regiment, 1st Brigade Combat Team, 10th Mountain Division, attached to Task Force Armadillo, discuss medical equipment capabilities and needs with providers at the Shaam Clinic in Rukban, Syria, Dec. 18, 2024. These partner force development efforts and engagements between the Coalition and the Syrian Free Army help ensure a future without ISIS and its radical extremist ideologies. (U.S. Army photo by Staff Sgt. Fred Brown)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-safe-return",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 모스크 놀이 또는 요르단·레바논의 피란 생활로 시리아 귀환 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1717/24150663659_36d54140ce_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24150663659"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24150663659",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_%288815783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_(8815783).jpg",
+        "author": "Staff Sgt. Fred Brown / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 12월 시리아 루크반의 샴 진료소로 의료·영유아 물품을 옮기는 모습이에요. 주민이 생활을 이어 가려면 필요한 의료 지원의 실제 현장 자료이며 2026년 귀환 지원 사업의 성과 사진은 아니에요.",
+        "sourceDescription": "U.S. Army medical Soldiers with 1st Battalion, 32nd Infantry Regiment, 1st Brigade Combat Team, 10th Mountain Division, attached to Task Force Armadillo, bring medical and infant supplies to the Shaam Clinic in Rukban, Syria, on Dec. 18, 2024. Medical and Civil Affairs teams met with providers, Syrian Free Army members, and local leaders to assess the current capabilities of the medical facility and identify issues within the camp. These partner force development efforts and engagements between the Coalition and the Syrian Free Army help ensure a future free from ISIS and its extremist ideologies. (U.S. Army photo by Staff Sgt. Fred Brown)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-safe-return",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 모스크 놀이 또는 요르단·레바논의 피란 생활로 시리아 귀환 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2880/9712014008_746aaea719_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/9712014008"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/9712014008",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_%288815782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coalition_and_Syrian_Free_Army_Members_Visit_Rukban_Medical_Clinic_(8815782).jpg",
+        "author": "Staff Sgt. Fred Brown / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 12월 시리아 루크반에서 진료소에 전달할 의료·영유아 물품을 차량에서 내리고 있어요. 요르단 캠프가 아닌 시리아 국내의 실제 전달 현장이며 이번 기사에 나온 귀환 인원이나 현재 물품 지원량을 보여 주지는 않아요.",
+        "sourceDescription": "U.S. Army medical Soldiers with 1st Battalion, 32nd Infantry Regiment, 1st Brigade Combat Team, 10th Mountain Division, attached to Task Force Armadillo, unload medical and infant supplies from a Mine-Resistant Ambush Protected vehicle in Rukban, Syria, Dec. 18, 2024. Medical and Civil Affairs teams met with providers, Syrian Free Army members, and local leaders to assess the current capabilities of the medical facility and identify issues within the camp. The Coalition advises, assists, and enables partner forces to ensure the enduring defeat of ISIS and its radical and extremist ideologies. (U.S. Army photo by Staff Sgt. Fred Brown)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-food-recovery",

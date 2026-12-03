@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 178,
+  "replacementsReviewed": 182,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 157,
+  "remainingReplacementTargets": 153,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2440,38 +2440,78 @@
     {
       "articleId": "am-jo-water-security",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스페인·호주·미국 담수화 설비로 요르단 사업 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7012/6816041887_230c74309b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42215050@N05/6816041887"
+      "sourceUrl": "https://www.flickr.com/photos/42215050@N05/6816041887",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Wadi_Al-Arab_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Al-Arab_Dam.jpg",
+        "author": "Mohammad hajeer",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 6월 요르단 북부 와디 알아라브 댐의 벽을 촬영했어요. 물을 모아 두는 실제 기존 시설을 살펴보는 자료이며 기사에 나온 아카바 담수화 시설은 아니에요.",
+        "sourceDescription": "سد وادي العرب في شمال الأردن",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-jo-water-security",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스페인·호주·미국 담수화 설비로 요르단 사업 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4009/4189432581_669df01695_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/28713775@N02/4189432581"
+      "sourceUrl": "https://www.flickr.com/photos/28713775@N02/4189432581",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kufranjah_Dam_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kufranjah_Dam_01.jpg",
+        "author": "Mohammad hajeer",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 6월 요르단 쿠프란자 댐과 저수지를 촬영했어요. 물을 저장하는 현지 시설과 주변 땅이 보여요. 저수량이나 물 부족의 정도를 이 사진만으로 판단하지는 않으며 새 담수화 사업 현장은 아니에요.",
+        "sourceDescription": "سد كفرنجة والأودية والجبال المحيطة به",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-jo-water-security",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스페인·호주·미국 담수화 설비로 요르단 사업 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7725/16990281360_2e8381d398_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990281360"
+      "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990281360",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/King_Talal_Dam%2C_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Talal_Dam,_Jordan.jpg",
+        "author": "Anark75",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2013년 9월 요르단 킹 탈랄 댐의 저수지를 촬영했어요. 요르단에 있는 기존 물 저장 시설을 보여 주는 과거 자료사진이며 아카바의 새 담수화 설비나 현재 저수량을 보여 주지는 않아요.",
+        "sourceDescription": "This is a photo of a monument in Jordan identified by the ID",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-jo-water-security",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스페인·호주·미국 담수화 설비로 요르단 사업 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7694/16990049418_d587777e7b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990049418"
+      "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990049418",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dusty_journey_-_water_tank_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dusty_journey_-_water_tank_truck.jpg",
+        "author": "Xavi Talleda",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2010년 4월 요르단에서 물탱크를 실은 트럭이 이동하는 모습이에요. 물을 필요한 곳까지 운반하는 현지 자료사진이며 기사에 나온 새 송수관 공사나 현재 물 공급량을 보여 주지는 않아요.",
+        "sourceDescription": "A water tank truck in Jordan.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-bh-water-protection",

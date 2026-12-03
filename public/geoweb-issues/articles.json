@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:13:43.451Z",
+  "updatedAt": "2026-12-03T04:20:46.626Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -6214,56 +6214,56 @@
           "height": 683
         },
         {
-          "imageUrl": "/geoweb-issues/photos/12eeea1baae38f09.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/12eeea1baae38f09.webp",
-          "sourceUrl": "https://www.flickr.com/photos/42215050@N05/6816041887",
-          "author": "David Martínez Vicente",
+          "imageUrl": "/geoweb-issues/photos/f43496ad3f4a9454.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/f43496ad3f4a9454.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wadi_Al-Arab_Dam.jpg",
+          "author": "Mohammad hajeer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2026년 6월 요르단 북부 와디 알아라브 댐의 벽을 촬영했어요. 물을 모아 두는 실제 기존 시설을 살펴보는 자료이며 기사에 나온 아카바 담수화 시설은 아니에요.",
+          "usable": true,
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Wadi_Al-Arab_Dam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "imageUrl": "/geoweb-issues/photos/f1f010841598f51a.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/f1f010841598f51a.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kufranjah_Dam_01.jpg",
+          "author": "Mohammad hajeer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2026년 6월 요르단 쿠프란자 댐과 저수지를 촬영했어요. 물을 저장하는 현지 시설과 주변 땅이 보여요. 저수량이나 물 부족의 정도를 이 사진만으로 판단하지는 않으며 새 담수화 사업 현장은 아니에요.",
+          "usable": true,
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kufranjah_Dam_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "imageUrl": "/geoweb-issues/photos/08fa736f231eefaa.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/08fa736f231eefaa.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Talal_Dam,_Jordan.jpg",
+          "author": "Anark75",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "2013년 9월 요르단 킹 탈랄 댐의 저수지를 촬영했어요. 요르단에 있는 기존 물 저장 시설을 보여 주는 과거 자료사진이며 아카바의 새 담수화 설비나 현재 저수량을 보여 주지는 않아요.",
+          "usable": true,
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/King_Talal_Dam%2C_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 641
+        },
+        {
+          "imageUrl": "/geoweb-issues/photos/7477eb3c45ea0e34.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/7477eb3c45ea0e34.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dusty_journey_-_water_tank_truck.jpg",
+          "author": "Xavi Talleda",
           "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "스페인 알메리아 람블라모랄레스 담수화 시설의 역삼투 장치예요. 요르단의 계획 시설이 이미 완공됐다는 사진은 아니에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2010년 4월 요르단에서 물탱크를 실은 트럭이 이동하는 모습이에요. 물을 필요한 곳까지 운반하는 현지 자료사진이며 기사에 나온 새 송수관 공사나 현재 물 공급량을 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7012/6816041887_230c74309b_b.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "imageUrl": "/geoweb-issues/photos/5238d9b438ae1d3d.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/5238d9b438ae1d3d.webp",
-          "sourceUrl": "https://www.flickr.com/photos/28713775@N02/4189432581",
-          "author": "Newtown grafitti",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "호주 시드니 담수화 시설의 관로 부품이에요. 요르단 관로가 아닌 물 수송 설비의 비교 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
-          "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4009/4189432581_669df01695_b.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "imageUrl": "/geoweb-issues/photos/347dcb5814e908c5.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/347dcb5814e908c5.webp",
-          "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990281360",
-          "author": "Bureau of Reclamation",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "caption": "미국 뉴멕시코주 앨러모고도의 담수화 기술 행사에서 장비를 보여 줘요. 요르단 현장이 아닌 기술 연구 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
-          "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7725/16990281360_2e8381d398_b.jpg",
-          "width": 1024,
-          "height": 683
-        },
-        {
-          "imageUrl": "/geoweb-issues/photos/dd1b58178517c737.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/dd1b58178517c737.webp",
-          "sourceUrl": "https://www.flickr.com/photos/47026734@N08/16990049418",
-          "author": "Bureau of Reclamation",
-          "license": "CC BY-SA 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "caption": "미국 앨러모고도의 담수화 기술 행사에서 공개한 장치예요. 물을 만드는 여러 설비를 살펴보는 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
-          "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7694/16990049418_d587777e7b_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dusty_journey_-_water_tank_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 638
         }
       ],
       "infographics": [

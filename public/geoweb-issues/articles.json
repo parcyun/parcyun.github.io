@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:54:53.344Z",
+  "updatedAt": "2026-12-03T11:04:13.374Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -18395,17 +18395,17 @@
       "curriculumAlignment": "2022 사회과 [6사12-02]: 지구촌의 평화·발전 위협과 지속 가능한 미래를 위한 개인·국가·국제기구·시민사회의 대응을 살펴봐요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/358af4dd61dfbdd8.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/358af4dd61dfbdd8.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacao_en_Honduras.jpg",
-          "author": "Luis Alfredo Romero",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "온두라스 요호아호 인근의 카카오 열매를 담은 자료사진이에요. 이번 건조회랑 가뭄 피해를 찍은 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/4dff0a4e9a6ee3bd.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/4dff0a4e9a6ee3bd.webp",
+          "sourceUrl": "https://www.swisscontact.org/_Resources/Persistent/1/c/f/e/1cfeeafe1463ae5f56f120d2df23dcf158bd56b2/An%C3%A1lisis%20de%20rentabilidad%20de%20pr%C3%A1cticas%20resilientes%20al%20clima%20en%20la%20producci%C3%B3n%20de%20mara%C3%B1%C3%B3n%20en%20el%20Golfo%20de%20Fonseca.pdf",
+          "author": "Marco Vásquez / Swisscontact·Alianza Bioversity–CIAT, Obando 외 (2022), 표지 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "온두라스 퐁세카만의 캐슈넛 농업과 기후에 적응하는 농사 방법을 다룬 현지 사업 자료의 표지 사진이에요. 농촌 주민이 참여하는 활동을 담았어요. 2022년 공개 자료이며 이번 기사 속 흉작 현장은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cacao_en_Honduras.jpg",
-          "width": 500,
-          "height": 375
+          "originalImageUrl": "https://www.swisscontact.org/_Resources/Persistent/1/c/f/e/1cfeeafe1463ae5f56f120d2df23dcf158bd56b2/An%C3%A1lisis%20de%20rentabilidad%20de%20pr%C3%A1cticas%20resilientes%20al%20clima%20en%20la%20producci%C3%B3n%20de%20mara%C3%B1%C3%B3n%20en%20el%20Golfo%20de%20Fonseca.pdf#page=1",
+          "width": 838,
+          "height": 960
         },
         {
           "imageUrl": "/geoweb-issues/photos/5f54ce8a573579ec.webp",
@@ -19549,30 +19549,30 @@
           "height": 333
         },
         {
-          "imageUrl": "/geoweb-issues/photos/b83971d6f20e0b32.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/b83971d6f20e0b32.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_coral_coast_(Bonaire_2014)_(15073094553).jpg",
-          "author": "Paul Arps from The Netherlands",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "caption": "2014년 보네르 남서부 산호 해안의 자료사진이에요. 주민의 삶과 연결된 섬 해안의 배경을 보여 줘요.",
+          "imageUrl": "/geoweb-issues/photos/e2bda9ed5e0c46bf.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e2bda9ed5e0c46bf.webp",
+          "sourceUrl": "https://doi.org/10.1016/j.ecoleng.2025.107520",
+          "author": "Johan C. Winterwerp 외 / Ecological Engineering 212, 107520 (2025), Figure 3 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "보네르 라크만의 맹그로브 숲이 말라 죽은 현장이에요. 연구는 물길이 막히고 염분과 흙이 쌓인 문제를 설명해요. 해안을 지키는 숲의 관리가 왜 필요한지 보여 주는 자료이며, 기후변화만으로 생긴 피해라고 단정할 수는 없어요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Southwest_coral_coast_%28Bonaire_2014%29_%2815073094553%29.jpg",
-          "width": 500,
-          "height": 334
+          "originalImageUrl": "https://doi.org/10.1016/j.ecoleng.2025.107520#figure3",
+          "width": 960,
+          "height": 721
         },
         {
-          "imageUrl": "/geoweb-issues/photos/b11c0eb7491eb5a1.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/b11c0eb7491eb5a1.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_coral_coast_(Bonaire_2014)_(15507057578).jpg",
-          "author": "Paul Arps from The Netherlands",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-          "caption": "2014년 보네르 남서부의 해안과 바다 자료사진이에요. 2026년 판결 이후 복구 결과를 담은 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/fc6931a49e020da4.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/fc6931a49e020da4.webp",
+          "sourceUrl": "https://doi.org/10.1016/j.ecoleng.2025.107520",
+          "author": "Johan C. Winterwerp 외 / Ecological Engineering 212, 107520 (2025), Figure 4 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "보네르 라크만의 맹그로브 숲에서 사람들이 막힌 물길을 다시 여는 모습이에요. 바닷물이 드나들게 해 숲이 되살아나도록 돕는 실제 복원 작업이에요. 2025년 연구에 실린 과거 활동 자료이며 재판 현장 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Southwest_coral_coast_%28Bonaire_2014%29_%2815507057578%29.jpg",
-          "width": 500,
-          "height": 334
+          "originalImageUrl": "https://doi.org/10.1016/j.ecoleng.2025.107520#figure4",
+          "width": 960,
+          "height": 721
         }
       ],
       "infographics": [

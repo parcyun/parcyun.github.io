@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 189,
+  "replacementsReviewed": 194,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 146,
+  "remainingReplacementTargets": 141,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -7882,47 +7882,97 @@
     {
       "articleId": "ea-2026-cuba-energy-poverty",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "평상시 거리·농산물 시장으로 정전·에너지 부족·식량 보관 피해 현장이 아님",
       "visualSheet": "contact-23.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/2012-01-01-Havano_%28Foto_Dietrich_Michael_Weidmann%29_116.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-01-01-Havano_(Foto_Dietrich_Michael_Weidmann)_116.JPG"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-01-01-Havano_(Foto_Dietrich_Michael_Weidmann)_116.JPG",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Second_Nationwide_Blackout_in_Cuba_in_a_Week_%28CIRA_2026-03-22_-_202602190653_n21-snpp-n20_viirs_dnb_cubablackout3_nolabels0%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Nationwide_Blackout_in_Cuba_in_a_Week_(CIRA_2026-03-22_-_202602190653_n21-snpp-n20_viirs_dnb_cubablackout3_nolabels0).png",
+        "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 2월 19일 위성이 관측한 쿠바의 평소 야간 불빛이에요. 다음 사진의 3월 22일 정전 뒤 모습과 비교하는 기준 자료이며 이 사진 자체가 정전 장면은 아니에요.",
+        "sourceDescription": "Cuba experienced its second power outage across the country in a week, seen at night from JPSS.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-cuba-energy-poverty",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "평상시 거리·농산물 시장으로 정전·에너지 부족·식량 보관 피해 현장이 아님",
       "visualSheet": "contact-23.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Havana_Street_Near_Capital_Building_-_panoramio.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_Street_Near_Capital_Building_-_panoramio.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_Street_Near_Capital_Building_-_panoramio.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Second_Nationwide_Blackout_in_Cuba_in_a_Week_%28CIRA_2026-03-22_-_202603220711_n21-snpp-n20_viirs_dnb_cubablackout3_nolabels0%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Second_Nationwide_Blackout_in_Cuba_in_a_Week_(CIRA_2026-03-22_-_202603220711_n21-snpp-n20_viirs_dnb_cubablackout3_nolabels0).png",
+        "author": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 3월 22일 쿠바의 대규모 정전 뒤 도시 불빛이 줄어든 모습을 위성이 관측했어요. 2월 19일 자료와 비교할 수 있으며 불빛만으로 식량·건강 피해 규모를 계산하지는 않아요.",
+        "sourceDescription": "Cuba experienced its second power outage across the country in a week, seen at night from JPSS.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-cuba-energy-poverty",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "평상시 거리·농산물 시장으로 정전·에너지 부족·식량 보관 피해 현장이 아님",
       "visualSheet": "contact-23.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Havana_-_Cuba_-_1441.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1441.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1441.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Solar_panel_power_station_in_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_panel_power_station_in_Cuba.jpg",
+        "author": "UnifiedFunctionality",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 7월 쿠바 비냘레스의 집 앞에 설치된 태양광 패널과 전원 장치를 촬영했어요. 현지의 작은 전력 설비 자료이며 2026년 정전 당시 가동 여부나 전국 전력 공급량을 보여 주지는 않아요.",
+        "sourceDescription": "Solar panel, battery, house, and yard near a coffee plantation in Viñales, Cuba",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-cuba-energy-poverty",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "평상시 거리·농산물 시장으로 정전·에너지 부족·식량 보관 피해 현장이 아님",
       "visualSheet": "contact-23.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Havana_-_Cuba_-_1463.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1463.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1463.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Electricity_meters_in_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Electricity_meters_in_Havana,_Cuba.jpg",
+        "author": "Marc-Lautenbacher",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2010년 4월 쿠바 아바나 구시가지의 전력계량기와 전선을 촬영했어요. 가정에 연결되는 실제 현지 전력 설비이며 사진 속 장비가 최근 정전의 원인이었다는 뜻은 아니에요.",
+        "sourceDescription": "Electricity meters in the back-yard in the historic quarter of Havana / Cuba (2010)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-cuba-energy-poverty",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "평상시 거리·농산물 시장으로 정전·에너지 부족·식량 보관 피해 현장이 아님",
       "visualSheet": "contact-23.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Havana_-_Cuba_-_1511.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1511.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_-_Cuba_-_1511.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Old_barrel_pylon_in_Cuba.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.mapillary.com/app/?pKey=530680767923209",
+        "author": "davidcalas / Mapillary",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2016년 8월 쿠바 아바나의 송전탑과 전선을 촬영했어요. 전기를 옮기는 현지 시설의 과거 모습이며 최근 정전 당시의 고장 현장이나 현재 안전 상태를 보여 주지는 않아요.",
+        "sourceDescription": "Old american style electricity pylon from pre-revolutionary times in Havanna",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-ukraine-demining",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:10:20.471Z",
+  "updatedAt": "2026-12-03T08:16:38.012Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -5309,43 +5309,43 @@
           "height": 313
         },
         {
-          "imageUrl": "/geoweb-issues/photos/652334c40d698042.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/652334c40d698042.webp",
-          "sourceUrl": "https://www.flickr.com/photos/33398364@N08/6707320871",
-          "author": "Jeff Attaway",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "나이지리아의 태양광 설비예요. 이란 현장이 아닌 분산형 전력 공급의 비교 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/b38cff33ee8a19c3.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/b38cff33ee8a19c3.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tehran_Shahrak_Ekbatan_Distribution_Substation_G_(Distribution_Identification_Code_13968SB00003_(northwest_view).jpg",
+          "author": "Electricalwiki",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2019년 5월 15일 테헤란 에크바탄의 배전 시설을 촬영했어요. 집과 가게에 전기를 보내는 실제 현지 설비의 모습이며, 2026년 정전 당시의 피해 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7163/6707320871_44eee3d1f7_b.jpg",
-          "width": 720,
-          "height": 960
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tehran_Shahrak_Ekbatan_Distribution_Substation_G_%28Distribution_Identification_Code_13968SB00003_%28northwest_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         },
         {
-          "imageUrl": "/geoweb-issues/photos/66b4db8b3614f4a0.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/66b4db8b3614f4a0.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/22175905475",
-          "author": "Adewale Adebajo/FCO",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "나이지리아에서 태양광 전력 장치를 점검하는 모습이에요. 이란 현장이 아닌 전력 운영 관리의 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/47d4c4f2fee426b4.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/47d4c4f2fee426b4.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajaei_power_station.jpg",
+          "author": "Ayda",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "2010년 10월 30일 이란의 샤히드 라자이 발전소를 촬영했어요. 냉각탑과 전력 시설이 보이는 과거 현장 사진으로, 2026년 전쟁 피해나 현재 가동 상태를 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/5825/22175905475_c42f94c1e9_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rajaei_power_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 741
         },
         {
-          "imageUrl": "/geoweb-issues/photos/ebe3ac11a38a8881.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/ebe3ac11a38a8881.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/21544088293",
-          "author": "Michael Haig/DFID",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "나이지리아의 의료 공간을 이용하는 어머니와 아이들이에요. 이란 현장이 아닌 전력과 필수 진료의 연결을 살펴보는 참고사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/e4ad8988d0aae046.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e4ad8988d0aae046.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bushehr_Distribution_Substation_-_Distribution_Identification_Code_75138SB07008.jpg",
+          "author": "Electricalwiki",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2019년 3월 22일 이란 부셰르 시장의 배전 시설을 촬영한 자료예요. 붉은 표시와 확대 사진은 시설 식별 번호를 설명해요. 테헤란의 정전 피해 현장이 아닌, 이란 지역 전력 설비를 살펴보는 과거 사진이에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/5816/21544088293_3554f9b0e1.jpg",
-          "width": 499,
-          "height": 350
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bushehr_Distribution_Substation_-_Distribution_Identification_Code_75138SB07008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         }
       ],
       "infographics": [

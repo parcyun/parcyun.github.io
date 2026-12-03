@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 273,
+  "replacementsReviewed": 276,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 62,
+  "remainingReplacementTargets": 59,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2394,29 +2394,59 @@
     {
       "articleId": "am-ir-energy-infrastructure",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 시가지 또는 나이지리아 전력·의료 사진으로 이란 시설 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7163/6707320871_44eee3d1f7_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/33398364@N08/6707320871"
+      "sourceUrl": "https://www.flickr.com/photos/33398364@N08/6707320871",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tehran_Shahrak_Ekbatan_Distribution_Substation_G_%28Distribution_Identification_Code_13968SB00003_%28northwest_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tehran_Shahrak_Ekbatan_Distribution_Substation_G_(Distribution_Identification_Code_13968SB00003_(northwest_view).jpg",
+        "author": "Electricalwiki",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2019년 5월 15일 테헤란 에크바탄의 배전 시설을 촬영했어요. 집과 가게에 전기를 보내는 실제 현지 설비의 모습이며, 2026년 정전 당시의 피해 사진은 아니에요.",
+        "sourceDescription": "Northwest view of distribution substation G in Tehran, Shahrak Ekbatan, with Power Distribution Equipment Identification (PDEID) label 13968SB00003; Iran",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-energy-infrastructure",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 시가지 또는 나이지리아 전력·의료 사진으로 이란 시설 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5825/22175905475_c42f94c1e9_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/22175905475"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/22175905475",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Rajaei_power_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajaei_power_station.jpg",
+        "author": "Ayda",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2010년 10월 30일 이란의 샤히드 라자이 발전소를 촬영했어요. 냉각탑과 전력 시설이 보이는 과거 현장 사진으로, 2026년 전쟁 피해나 현재 가동 상태를 보여 주지는 않아요.",
+        "sourceDescription": "Shahid Raja(e)i Power Station, Iran",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-energy-infrastructure",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 시가지 또는 나이지리아 전력·의료 사진으로 이란 시설 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5816/21544088293_3554f9b0e1.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/21544088293"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/21544088293",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bushehr_Distribution_Substation_-_Distribution_Identification_Code_75138SB07008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bushehr_Distribution_Substation_-_Distribution_Identification_Code_75138SB07008.jpg",
+        "author": "Electricalwiki",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2019년 3월 22일 이란 부셰르 시장의 배전 시설을 촬영한 자료예요. 붉은 표시와 확대 사진은 시설 식별 번호를 설명해요. 테헤란의 정전 피해 현장이 아닌, 이란 지역 전력 설비를 살펴보는 과거 사진이에요.",
+        "sourceDescription": "An example of Power Distribution Equipment Identification label installed on distribution substation (75138SB07008) in Bushehr, Bazar",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ye-displaced-protection",

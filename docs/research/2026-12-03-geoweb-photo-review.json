@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 297,
+  "replacementsReviewed": 302,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 38,
+  "remainingReplacementTargets": 33,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -6640,47 +6640,97 @@
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "라오스 일반 강·칠레 구리·미국 금속·캐나다 석면 광산으로 미얀마 희토류·오염 현장이 아님",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3779/12250449864_059126e617_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26781577@N07/12250449864"
+      "sourceUrl": "https://www.flickr.com/photos/26781577@N07/12250449864",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/Q/NC/2026/3/S2A_47QNC_20260326_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_47QNC_20260326_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026) / 광산 위치: Stimson Center·Shan Human Rights Foundation·Planet Labs",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 3월 26일 미얀마 샨주의 콕강 유역을 관측했어요. 연구진이 희토류 광산으로 분류한 실제 좌표 주변에 숲이 걷힌 땅과 길이 보여요. 원본 Sentinel-2 관측자료에서 이 지역을 잘라 냈어요.",
+        "sourceDescription": "S2A_47QNC_20260326_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "라오스 일반 강·칠레 구리·미국 금속·캐나다 석면 광산으로 미얀마 희토류·오염 현장이 아님",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3778/12237386085_2ee043d391_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26781577@N07/12237386085"
+      "sourceUrl": "https://www.flickr.com/photos/26781577@N07/12237386085",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/Q/NC/2026/3/S2A_47QNC_20260326_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_47QNC_20260326_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026) / 광산 위치: Stimson Center·Shan Human Rights Foundation·Planet Labs",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "같은 날 콕강 유역의 또 다른 광산 좌표 주변을 관측했어요. Stimson 연구진의 공개 위치자료와 대조한 미얀마 현장이며, 다른 나라의 광산 사진은 아니에요. 위성사진만으로 폐수의 성분을 확인할 수는 없어요.",
+        "sourceDescription": "S2A_47QNC_20260326_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "라오스 일반 강·칠레 구리·미국 금속·캐나다 석면 광산으로 미얀마 희토류·오염 현장이 아님",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1937/31299918168_59b8d25403_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/72482589@N07/31299918168"
+      "sourceUrl": "https://www.flickr.com/photos/72482589@N07/31299918168",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/Q/NE/2026/2/S2B_47QNE_20260217_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_47QNE_20260217_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026) / 광산 위치: Stimson Center·Shan Human Rights Foundation·Planet Labs",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 2월 17일 미얀마 샨주의 남르웨강 유역을 관측했어요. 공개 조사자료가 희토류 광산으로 분류한 지점 주변의 땅 이용과 물길을 살펴볼 수 있어요. 주변에 보이는 모든 시설이 같은 종류의 광산이라는 뜻은 아니에요.",
+        "sourceDescription": "S2B_47QNE_20260217_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "라오스 일반 강·칠레 구리·미국 금속·캐나다 석면 광산으로 미얀마 희토류·오염 현장이 아님",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7564/15782393052_21e1ab20a7_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/7377398@N02/15782393052"
+      "sourceUrl": "https://www.flickr.com/photos/7377398@N02/15782393052",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/Q/NE/2026/2/S2B_47QNE_20260217_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_47QNE_20260217_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026) / 광산 위치: Stimson Center·Shan Human Rights Foundation·Planet Labs",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "같은 날 남르웨강 유역의 다른 광산 지점을 관측한 실제 위성영상이에요. 숲 사이에 드러난 땅과 이어지는 길을 살펴봐요. 이 위치는 연구진의 공개자료로 확인했으며, 물의 오염 정도는 별도의 검사가 필요해요.",
+        "sourceDescription": "S2B_47QNE_20260217_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "라오스 일반 강·칠레 구리·미국 금속·캐나다 석면 광산으로 미얀마 희토류·오염 현장이 아님",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/302/20009849580_74970ef1aa_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/51954575@N00/20009849580"
+      "sourceUrl": "https://www.flickr.com/photos/51954575@N00/20009849580",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/Q/NE/2026/2/S2B_47QNE_20260217_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_47QNE_20260217_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026) / 광산 위치: Stimson Center·Shan Human Rights Foundation·Planet Labs",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 2월 17일 남르웨강 유역에서 관측한 또 다른 희토류 광산 좌표 주변이에요. 서로 다른 다섯 장소의 실제 관측자료를 모았어요. 땅의 색이나 숲이 사라진 모습만으로 오염의 원인과 범위를 단정하지는 않아요.",
+        "sourceDescription": "S2B_47QNE_20260217_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-brazil-amazon-protection",

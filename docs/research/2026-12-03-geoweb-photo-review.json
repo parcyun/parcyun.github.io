@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 174,
+  "replacementsReviewed": 175,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 161,
+  "remainingReplacementTargets": 160,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -3126,11 +3126,21 @@
     {
       "articleId": "ao-2026-bd-nutrition",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 난민 캠프·어린이·학습 사진으로 식량 배급·영양 검사·치료와 직접 연결되지 않음",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4548/37930256914_2ff25fc8a0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37930256914"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37930256914",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Log_Sector%2C_Cox%27s_Bazar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Log_Sector,_Cox%27s_Bazar.jpg",
+        "author": "Masum-al-Hasan Rocky",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2020년 7월 방글라데시 콕스바자르 우키아에 있는 세계식량계획(WFP)의 물류 시설이에요. 구호 물품을 보관하고 옮기는 현지 시설을 보여 주며 2026년 영양 조사 장면은 아니에요.",
+        "sourceDescription": "Logistics Sector of WFP, Ukhiya, Cox's Bazar, Bangladesh",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-in-drought",

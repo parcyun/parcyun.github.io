@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:02:40.394Z",
+  "updatedAt": "2026-12-03T04:07:20.808Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -8027,17 +8027,17 @@
           "height": 640
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9363191b1f5818f9.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9363191b1f5818f9.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37930256914",
-          "author": "DFID - UK Department for International Development",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "방글라데시 콕스바자르 인근 쿠투팔롱 난민 캠프의 과거 자료사진이에요. 2026년 기사 사건의 현장사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/2a87634b12fb9219.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/2a87634b12fb9219.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Log_Sector,_Cox%27s_Bazar.jpg",
+          "author": "Masum-al-Hasan Rocky",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2020년 7월 방글라데시 콕스바자르 우키아에 있는 세계식량계획(WFP)의 물류 시설이에요. 구호 물품을 보관하고 옮기는 현지 시설을 보여 주며 2026년 영양 조사 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4548/37930256914_2ff25fc8a0_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Log_Sector%2C_Cox%27s_Bazar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         }
       ],
       "infographics": [

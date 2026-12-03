@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 229,
+  "replacementsReviewed": 233,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 106,
+  "remainingReplacementTargets": 102,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -4817,38 +4817,78 @@
     {
       "articleId": "ao-2026-kh-recovery",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "프레아비헤아르 사원의 전쟁 전 관광 사진으로 귀환·잔존 폭발물 피해 현장과 불일치",
       "visualSheet": "contact-13.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7152/6585429581_fdef0ce0b6_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429581"
+      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429581",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Demining_Excavation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demining_Excavation.jpg",
+        "author": "TheHeroAntagon1st",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2024년 3월 캄보디아 산지에서 헤일로 트러스트 작업자가 지뢰 제거를 위해 땅을 살피고 있어요. 위험 표지와 작업 구역을 표시한 실제 현장으로, 2026년 국경 교전 뒤 새로 발견된 폭발물을 제거하는 장면은 아니에요.",
+        "sourceDescription": "A Halo Trust deminer in Cambodia performs an excavation on a mountain mine clearance task",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kh-recovery",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "프레아비헤아르 사원의 전쟁 전 관광 사진으로 귀환·잔존 폭발물 피해 현장과 불일치",
       "visualSheet": "contact-13.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7167/6585429607_01394e58ca_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429607"
+      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429607",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sign_DangerMines.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sign_DangerMines.JPG",
+        "author": "(WT-en) Jpatokal at English Wikivoyage",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "캄보디아에서 촬영한 실제 지뢰 위험 표지예요. 땅에 남은 폭발물이 주민의 안전한 이동과 생활을 막을 수 있음을 보여 주는 과거 자료이며, 이번 국경 교전 지역의 현재 위험 구역을 표시한 사진은 아니에요.",
+        "sourceDescription": "Landmine warning sign, Cambodia.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kh-recovery",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "프레아비헤아르 사원의 전쟁 전 관광 사진으로 귀환·잔존 폭발물 피해 현장과 불일치",
       "visualSheet": "contact-13.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7033/6585429495_a13a72b293_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429495"
+      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429495",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Anti_personnel_mine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anti_personnel_mine.JPG",
+        "author": "Reedhawk",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2008년 캄보디아에서 촬영한 대인지뢰의 모습이에요. 촬영자가 현지에서 기록한 실물 자료이며, 이번 교전에서 설치한 지뢰나 현재 작동 중인 폭발물임을 확인한 사진은 아니에요.",
+        "sourceDescription": "Soviet-made PMN-2 anti personnel mine in Cambodia",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kh-recovery",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "프레아비헤아르 사원의 전쟁 전 관광 사진으로 귀환·잔존 폭발물 피해 현장과 불일치",
       "visualSheet": "contact-13.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7144/6585429641_d7cea2689b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429641"
+      "sourceUrl": "https://www.flickr.com/photos/26163384@N00/6585429641",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/03_Prasat_Preah_Vihear-nX-06579.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06579.jpg",
+        "author": "PsamatheM",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2019년 12월 캄보디아 프레아비헤아르 사원의 벽을 촬영했어요. 촬영자는 벽의 손상 흔적을 과거 국경 교전의 피해로 소개했어요. 문화유산에도 남는 분쟁의 흔적을 살펴보는 자료이며 2026년 교전 피해 사진은 아니에요.",
+        "sourceDescription": "Thai Forced Rocket Damage From \"Skirmish\"",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kh-recovery",

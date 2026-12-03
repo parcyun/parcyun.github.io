@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 302,
+  "replacementsReviewed": 305,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 33,
+  "remainingReplacementTargets": 30,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2846,29 +2846,59 @@
     {
       "articleId": "am-bh-water-protection",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 도시 야경 또는 스페인·호주·미국 담수화 설비로 바레인 시설 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2767/4279311762_f8873bfc67_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/24236150@N04/4279311762"
+      "sourceUrl": "https://www.flickr.com/photos/24236150@N04/4279311762",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/1/S2B_39RVK_20260108_0_L2A/B04.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_39RVK_20260108_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 1월 8일 바레인의 알히드 물·전기 생산 시설과 주변을 위성으로 관측했어요. 실제 물 생산 현장의 배치를 살펴보는 자료로, 이번 공격의 피해를 촬영한 사진은 아니에요.",
+        "sourceDescription": "S2B_39RVK_20260108_0_L2A Hidd actualwaterfacilityregion, naturalRGB",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-bh-water-protection",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 도시 야경 또는 스페인·호주·미국 담수화 설비로 바레인 시설 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7012/6816041887_230c74309b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42215050@N05/6816041887"
+      "sourceUrl": "https://www.flickr.com/photos/42215050@N05/6816041887",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VJ/2026/2/S2C_39RVJ_20260222_0_L2A/B04.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_39RVJ_20260222_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 2월 22일 바레인의 알두르 물·전기 생산 시설 일대를 관측했어요. 바다와 맞닿은 생산 시설과 주변 기반 시설이 보여요. 이번에 공격받은 시설이 이곳이라고 확인된 것은 아니에요.",
+        "sourceDescription": "S2C_39RVJ_20260222_0_L2A AlDur actualwaterfacilityregion, naturalRGB",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-bh-water-protection",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 도시 야경 또는 스페인·호주·미국 담수화 설비로 바레인 시설 현장이 아님",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4009/4189432581_669df01695_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/28713775@N02/4189432581"
+      "sourceUrl": "https://www.flickr.com/photos/28713775@N02/4189432581",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2019/4/S2B_39RVK_20190415_1_L2A/B04.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_39RVK_20190415_1_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2019)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2019년 4월 15일 바레인 시트라의 물·전기 생산 시설 일대를 관측한 과거 자료예요. 2026년의 운영 상태나 피해 현장을 보여 주는 사진은 아니에요. 실제 위성 관측값을 보기 편한 밝기로 표현했어요.",
+        "sourceDescription": "S2B_39RVK_20190415_1_L2A Sitra actualwaterfacilityregion, naturalRGB",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-bh-water-protection",

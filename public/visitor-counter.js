@@ -76,6 +76,13 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
     document.head.appendChild(s);
   }
 
+  function measureFloatingCounter() {
+    var counter = document.querySelector(".ps-visits-float");
+    document.documentElement.style.setProperty("--ps-visits-h", counter && !counter.hidden ? counter.getBoundingClientRect().height + "px" : "0px");
+  }
+  listen(window, "resize", measureFloatingCounter);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measureFloatingCounter);
+
   function render(today, total) {
     injectStyle();
     var host = document.getElementById('visitor-stats');
@@ -89,6 +96,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
       '<span class="ps-visits-item">오늘 <b>' + fmt(today) + '</b></span>'
       + '<span class="ps-visits-item">전체 <b>' + fmt(total) + '</b></span>';
     host.hidden = false;
+    measureFloatingCounter();
   }
 
   function renderScopeTotals(fallback) {

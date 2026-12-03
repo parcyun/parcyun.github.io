@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 107,
+  "replacementsReviewed": 116,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 228,
+  "remainingReplacementTargets": 219,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -206,11 +206,21 @@
     {
       "articleId": "am-ng-solar-access",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "원본 제목 Solar만 보고 태양광 발전으로 분류됐으나 작가 설명은 온수 생산 장치. 전력 공급 기사와 직접 일치하지 않아 교체 필요",
       "visualSheet": "contact-0.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7163/6707320871_44eee3d1f7_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/33398364@N08/6707320871"
+      "sourceUrl": "https://www.flickr.com/photos/33398364@N08/6707320871",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_photovoltaic_panels_in_Irawo%2C_Atisbo%2C_Oyo_State%2C_Nigeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_photovoltaic_panels_in_Irawo,_Atisbo,_Oyo_State,_Nigeria.jpg",
+        "author": "NigerianScribe",
+        "license": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "caption": "2026년 6월 나이지리아 오요주 아티스보의 이라워에 설치된 실제 태양광 발전 패널이에요. 햇빛으로 전기를 만드는 현지 설비를 촬영했어요.",
+        "sourceDescription": "Solar photovoltaic panels installed in Irawo, Atisbo Local Government Area, Oyo State, Nigeria. Solar energy systems generate electricity from sunlight and contribute to the use of renewable energy while reducing dependence on fossil fuels.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-solar-access",
@@ -924,11 +934,21 @@
     {
       "articleId": "am-ke-urban-flood",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 거리·주거·쓰레기 수거로 홍수 피해·배수 대응과 직접 연관 부족",
       "visualSheet": "contact-2.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5461/17853128111_c4d441f803_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/37583176@N00/17853128111"
+      "sourceUrl": "https://www.flickr.com/photos/37583176@N00/17853128111",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/The_Puddle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Puddle.jpg",
+        "author": "NoahNairobi",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2024년 4월 케냐 나이로비에서 홍수로 물이 찬 곳을 촬영했어요. 물 위에 나뭇잎과 여러 물건이 함께 떠 있는 모습을 살펴볼 수 있어요.",
+        "sourceDescription": "Otu ọdọ mmiri, akụkụ nke nnukwu idei mmiri, ga-ewere ihe ọ bụla na ya; ma ya bụrụ ihe okike ọ bụla ma ọ bụ nke mmadụ mere.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ke-urban-flood",
@@ -2337,47 +2357,97 @@
     {
       "articleId": "am-ss-women-protection",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "피란 거처·식량·생활 물품 사진으로 여성·어린이 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-8.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7373/12986797295_076143169e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986797295"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986797295",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/A_mother_feeding_a_child_as_she_waits_for_treatment_at_a_health_facility_in_South_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_mother_feeding_a_child_as_she_waits_for_treatment_at_a_health_facility_in_South_Sudan.jpg",
+        "author": "Lomoraronald",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 5월 남수단의 보건 시설에서 아이를 돌보며 진료를 기다리는 여성을 촬영했어요. 당시 현지 의료 서비스의 실제 모습이에요.",
+        "sourceDescription": "A mother feeding a child as she waits for treatment at a health facility in South Sudan",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-women-protection",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "피란 거처·식량·생활 물품 사진으로 여성·어린이 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-8.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7305/12986825985_eace29c16c_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986825985"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986825985",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Women_attend_a_village_health_briefing_4_in_South_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_attend_a_village_health_briefing_4_in_South_Sudan.jpg",
+        "author": "Lomoraronald",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 5월 남수단 마을의 보건 설명 모임에 여성과 어린이들이 참여해요. 주민에게 건강 정보를 전하는 실제 현장 자료예요.",
+        "sourceDescription": "Women attend a village health briefing 4 in South Sudan",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-women-protection",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "피란 거처·식량·생활 물품 사진으로 여성·어린이 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-8.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7366/12986816835_1fa4cdc0e0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986816835"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986816835",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Women_attend_a_village_heath_briefing_in_South_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_attend_a_village_heath_briefing_in_South_Sudan.jpg",
+        "author": "Lomoraronald",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 5월 남수단에서 마을 주민들이 보건 설명 모임에 모였어요. 가족 가까이에서 건강 정보를 나누는 실제 활동을 보여 줘요.",
+        "sourceDescription": "Women attend a village health briefing in South Sudan",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-women-protection",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "피란 거처·식량·생활 물품 사진으로 여성·어린이 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-8.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7455/12986824135_bf6176e5aa_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986824135"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986824135",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Women_sit_as_they_wait_for_treatment_in_the_health_facility_in_South_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_sit_as_they_wait_for_treatment_in_the_health_facility_in_South_Sudan.jpg",
+        "author": "Lomoraronald",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 5월 남수단의 보건 시설에서 여성들이 진료를 기다리는 모습이에요. 주민이 의료 서비스를 이용하는 실제 과거 현장이에요.",
+        "sourceDescription": "Women sit as they wait for treatment in the health facility in South Sudan",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-women-protection",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "피란 거처·식량·생활 물품 사진으로 여성·어린이 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-8.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2496/12986956753_f9d2293c21_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986956753"
+      "sourceUrl": "https://www.flickr.com/photos/46434833@N05/12986956753",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Women_attend_a_village_health_briefing_3_in_South_Sudan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_attend_a_village_health_briefing_3_in_South_Sudan.jpg",
+        "author": "Lomoraronald",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2023년 5월 남수단 마을의 보건 설명 모임에 여성과 어린이들이 함께했어요. 지역 주민의 건강을 돌보는 실제 과거 활동이에요.",
+        "sourceDescription": "Women attend a village health briefing 3 in South Sudan",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ss-food-access",
@@ -6468,20 +6538,40 @@
     {
       "articleId": "ea-2026-peru-glacier-lakes",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "빙하호·위험 지역과 직접 연결이 약한 일반 거리 시점·다른 설산",
       "visualSheet": "contact-21.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Cordillera_blanca_%28Huaraz_-_Per%C3%BA%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordillera_blanca_(Huaraz_-_Per%C3%BA).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordillera_blanca_(Huaraz_-_Per%C3%BA).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lago_Palcacocha_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_Palcacocha_2002.jpg",
+        "author": "Georg Kaser / Universität Innsbruck (편집: Meister)",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "caption": "2002년 페루 안카시 지역의 팔카코차 호수를 촬영했어요. 빙하 아래 모인 물과 호수 주변 비탈을 보여 주는 실제 과거 현장 사진이에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-peru-glacier-lakes",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "빙하호·위험 지역과 직접 연결이 약한 일반 거리 시점·다른 설산",
       "visualSheet": "contact-21.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Southern_Cordillera_Blanca%2C_Peru._%2825014849239%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Cordillera_Blanca,_Peru._(25014849239).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Cordillera_Blanca,_Peru._(25014849239).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Huaraz%2C_Peru_%28ASTER%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huaraz,_Peru_(ASTER).jpg",
+        "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "NASA의 ASTER 관측 자료에서 페루 우아라스와 그 위쪽 팔카코차 호수를 함께 살펴봐요. 2001년 넓은 지역 사진에 2001년·2003년 호수 주변 확대 관측을 덧붙인 실제 자료예요.",
+        "sourceDescription": "A chunk of glacier was threatening to fall into an Andean lake and cause major flooding in a Peruvian city of 60,000. A fissure has appeared in the glacier that feeds the Lake Palcacocha near the city of Huaraz, 270 km north of Lima. If the piece breaks off, ensuing floods would take 15 minutes to reach the city. In 1941, the lake overflowed and caused massive destruction, killing 7,000 people. The city can be seen in the left-center part of the image. Lake Palcacocha is in the upper right corner of the image at the head of a valley, below the snow and glacier cap. The large image was acquired on November 5, 2001, and covers an area of 32 x 32 km. The 2 enlargements cover 6 x 6 km and were obtained November 5, 2001 and April 8, 2003. The recent image shows the glacier still threatening to collapse into Lake Palcacocha. This image is located at 9.5 degrees south latitude and 77.5 degrees west longitude.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-brazil-rainfall",

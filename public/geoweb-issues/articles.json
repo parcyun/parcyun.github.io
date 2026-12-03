@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:17:24.270Z",
+  "updatedAt": "2026-12-03T05:24:10.087Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -13118,17 +13118,17 @@
           "height": 820
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9a307c903d0d853d.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9a307c903d0d853d.webp",
-          "sourceUrl": "https://www.flickr.com/photos/57989987@N00/29616421",
-          "author": "John Pannell",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "몽골에서 가축을 돌보는 유목민의 자료사진이에요. 토지 황폐화의 피해 정도를 직접 비교하는 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/c4ce167acb7450c9.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/c4ce167acb7450c9.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dust_storm_in_the_Gobi_Desert_(MODIS_2016-03-26).jpg",
+          "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2016년 3월 17일 NASA 아쿠아 위성이 몽골과 중국의 고비사막을 가로지르는 먼지폭풍을 관측했어요. 바람에 실린 먼지가 국경을 넘어 퍼지는 실제 기록이며 현재 황사 예보나 대응 사업의 성과를 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/21/29616421_0c4417b5ff_b.jpg",
-          "width": 1024,
-          "height": 681
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dust_storm_in_the_Gobi_Desert_%28MODIS_2016-03-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 739
         }
       ],
       "infographics": [
@@ -13298,17 +13298,17 @@
           "height": 467
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9a307c903d0d853d.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9a307c903d0d853d.webp",
-          "sourceUrl": "https://www.flickr.com/photos/57989987@N00/29616421",
-          "author": "John Pannell",
+          "imageUrl": "/geoweb-issues/photos/299b12272c2232d7.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/299b12272c2232d7.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mongolian_Gazelle_dead_of_drought.jpg",
+          "author": "Mark Heard from Calgary, Alberta, Canada",
           "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "몽골에서 양을 돌보는 유목민의 자료사진이에요. 가축이 가족의 생계를 이어 주는 모습을 보여 줘요.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2001년 몽골 고비사막에서 촬영한 몽골가젤이에요. 사진가는 가뭄과 혹독한 겨울이 이어진 뒤 죽은 야생동물로 설명했어요. 가축이 아닌 야생동물의 과거 피해 기록이며 현재 가축 피해 규모를 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/21/29616421_0c4417b5ff_b.jpg",
-          "width": 1024,
-          "height": 681
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mongolian_Gazelle_dead_of_drought.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 475,
+          "height": 672
         },
         {
           "imageUrl": "/geoweb-issues/photos/01317d8afd963749.webp",

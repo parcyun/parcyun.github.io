@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:07:20.808Z",
+  "updatedAt": "2026-12-03T04:13:43.451Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -13739,17 +13739,17 @@
       },
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/11bec38ef46fd495.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/11bec38ef46fd495.webp",
-          "sourceUrl": "https://www.flickr.com/photos/137650623@N04/25276845615",
-          "author": "midnight_frock",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "스리랑카 학생들의 과거 학교생활 자료사진이에요. 이번 기후재난의 피해 학생들을 촬영한 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/e514993e7bc733ae.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e514993e7bc733ae.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Navy_flood_relief_operations_in_the_aftermath_of_floods_and_landslides_in_Sri_Lanka,_May_2017_(07).jpg",
+          "author": "Indian Navy",
+          "license": "CC BY 2.5 in",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5/in/deed.en",
+          "caption": "2017년 5월 스리랑카 홍수 구호 활동 중 인도 해군 구조대가 물에 잠긴 집 앞에서 배로 이동해요. 실제 현지 재난 대응 장면이며 2026년 어린이 지원 사업 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/1559/25276845615_1548286ea5_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Indian_Navy_flood_relief_operations_in_the_aftermath_of_floods_and_landslides_in_Sri_Lanka%2C_May_2017_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 692,
+          "height": 518
         },
         {
           "imageUrl": "/geoweb-issues/photos/949f7ff52dca2a5c.webp",
@@ -13765,30 +13765,30 @@
           "height": 735
         },
         {
-          "imageUrl": "/geoweb-issues/photos/f55a338222bb5289.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/f55a338222bb5289.webp",
-          "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2800067970",
-          "author": "trokilinochchi",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "스리랑카의 과거 분쟁 피란 캠프에서 이어 간 수업이에요. 교육을 지키는 자료사진이며 이번 기후재난 교실은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/69480528dd452960.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/69480528dd452960.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navy_Sailors_work_with_Sri_Lankan_marines_in_Matara,_Sri_Lanka_during_humanitarian_assistance_operations_(34916517810).jpg",
+          "author": "U.S. Navy",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2017년 6월 스리랑카 마타라에서 홍수와 산사태 뒤 구호 활동에 나선 대원들이 나무 잔해를 옮겨요. 실제 현지 복구 작업이며 2026년 피해 현장은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3097/2800067970_6fa13a0508_m.jpg",
-          "width": 239,
-          "height": 158
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Navy_Sailors_work_with_Sri_Lankan_marines_in_Matara%2C_Sri_Lanka_during_humanitarian_assistance_operations_%2834916517810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
-          "imageUrl": "/geoweb-issues/photos/462b9d8b15d7914c.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/462b9d8b15d7914c.webp",
-          "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2759852414",
-          "author": "trokilinochchi",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "스리랑카의 과거 분쟁 피란 캠프에서 공부하는 어린이들이에요. 기후재난 당사자로 확인된 어린이는 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/f92f70d9a86cf461.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/f92f70d9a86cf461.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sailors_interact_with_students_during_humanitarian_assistance_operations._(35343424715).jpg",
+          "author": "Mass Communication Specialist 2nd Class Joshua Fulton / U.S. Navy",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2017년 6월 스리랑카 칼루타라 몰카와 학교에서 홍수·산사태 구호 활동에 참여한 대원들이 학생들과 함께해요. 재난 뒤 현지 학교를 찾은 지원 기록이며 2026년 사업 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3094/2759852414_5a05efcc09_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sailors_interact_with_students_during_humanitarian_assistance_operations._%2835343424715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 554
         },
         {
           "imageUrl": "/geoweb-issues/photos/7d805c4dd31aa10d.webp",

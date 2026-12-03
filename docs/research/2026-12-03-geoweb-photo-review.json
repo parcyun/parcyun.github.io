@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 175,
+  "replacementsReviewed": 178,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 160,
+  "remainingReplacementTargets": 157,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -5182,11 +5182,21 @@
     {
       "articleId": "ao-2026-lk-children",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 학교 또는 과거 전쟁 피란 교육으로 기후재난의 피해·대응과 원인이 다름",
       "visualSheet": "contact-15.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1559/25276845615_1548286ea5_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/137650623@N04/25276845615"
+      "sourceUrl": "https://www.flickr.com/photos/137650623@N04/25276845615",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Indian_Navy_flood_relief_operations_in_the_aftermath_of_floods_and_landslides_in_Sri_Lanka%2C_May_2017_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Navy_flood_relief_operations_in_the_aftermath_of_floods_and_landslides_in_Sri_Lanka,_May_2017_(07).jpg",
+        "author": "Indian Navy",
+        "license": "by 2.5 in",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5/in/deed.en",
+        "caption": "2017년 5월 스리랑카 홍수 구호 활동 중 인도 해군 구조대가 물에 잠긴 집 앞에서 배로 이동해요. 실제 현지 재난 대응 장면이며 2026년 어린이 지원 사업 사진은 아니에요.",
+        "sourceDescription": "Indian Naval Ship Kirch has been diverted to Colombo, Sri Lanka to render immediate assistance in flood relief operations. The ship will enter Colombo in the morning of 27 May 2017. In addition, Indian Naval Ships Jalashwa and Shardul are being despatched with Humanitarian Assistance and Disaster Relief stores along with medical and diving teams to assist in the relief operations, based on a request received from the Sri Lankan government.\nIndian Naval Ship Kirch arrived Colombo in the morning of 27 May 2017 and handed over relief material to the Sri Lankan delegation headed by the Foreign Minister of Sri Lanka in the presence of the Indian High Commissioner to Sri Lanka. On arrival at Colombo Team Kirch spanned out to the interiors of Kalatura district and distributed medicines, food and relief material. In addition, Indian Naval Ships Jalashwa and Shardul will reach with additional Humanitarian Assistance and Disaster Relief stores including medicines and water along with medical and diving teams to assist in the relief operations.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-lk-children",
@@ -5210,20 +5220,40 @@
     {
       "articleId": "ao-2026-lk-children",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 학교 또는 과거 전쟁 피란 교육으로 기후재난의 피해·대응과 원인이 다름",
       "visualSheet": "contact-15.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3097/2800067970_6fa13a0508_m.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2800067970"
+      "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2800067970",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Navy_Sailors_work_with_Sri_Lankan_marines_in_Matara%2C_Sri_Lanka_during_humanitarian_assistance_operations_%2834916517810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navy_Sailors_work_with_Sri_Lankan_marines_in_Matara,_Sri_Lanka_during_humanitarian_assistance_operations_(34916517810).jpg",
+        "author": "U.S. Navy",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2017년 6월 스리랑카 마타라에서 홍수와 산사태 뒤 구호 활동에 나선 대원들이 나무 잔해를 옮겨요. 실제 현지 복구 작업이며 2026년 피해 현장은 아니에요.",
+        "sourceDescription": "MATARA, Sri Lanka (June 13, 2017) U.S. Navy Sailors assigned to the Ticonderoga-class guided-missile cruiser USS Lake Erie (CG 70) work with Sri Lankan marines and International Committee of the Red Cross in Matara, Sri Lanka during humanitarian assistance operations in the wake of severe flooding and landslides that devastated many regions of the country. (U.S. Navy photo by Ensign Nicholas Ransom/Released)170613-N-OU129-318 \nJoin the conversation:\nwww.navy.mil/viewGallery.asp\nwww.facebook.com/USNavy\nwww.twitter.com/USNavy\nnavylive.dodlive.mil\npinterest.com\n\nplus.google.com",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-lk-children",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 학교 또는 과거 전쟁 피란 교육으로 기후재난의 피해·대응과 원인이 다름",
       "visualSheet": "contact-15.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3094/2759852414_5a05efcc09_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2759852414"
+      "sourceUrl": "https://www.flickr.com/photos/29593080@N08/2759852414",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sailors_interact_with_students_during_humanitarian_assistance_operations._%2835343424715%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sailors_interact_with_students_during_humanitarian_assistance_operations._(35343424715).jpg",
+        "author": "Mass Communication Specialist 2nd Class Joshua Fulton / U.S. Navy",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2017년 6월 스리랑카 칼루타라 몰카와 학교에서 홍수·산사태 구호 활동에 참여한 대원들이 학생들과 함께해요. 재난 뒤 현지 학교를 찾은 지원 기록이며 2026년 사업 장면은 아니에요.",
+        "sourceDescription": "KALUTARA, Sri Lanka (June 15, 2017) Lt. Mark Rittenhouse, right, and Ensign Natalie Miller, both assigned to the Ticonderoga-class guided-missile cruiser USS Lake Erie (CG 70), interact with students at the Kalutara-Molkawa School in Kalutara, Sri Lanka, during humanitarian assistance operations in response to severe flooding and landslides that devastated many regions of the country. (U.S. Navy photo by Mass Communication Specialist 2nd Class Joshua Fulton/Released)170615-N-OU129-251 \nJoin the conversation:\nwww.navy.mil/viewGallery.asp\nwww.facebook.com/USNavy\nwww.twitter.com/USNavy\nnavylive.dodlive.mil\npinterest.com\n\nplus.google.com",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-lk-children",

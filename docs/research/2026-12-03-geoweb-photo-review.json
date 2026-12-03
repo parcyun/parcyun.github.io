@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 242,
+  "replacementsReviewed": 244,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 93,
+  "remainingReplacementTargets": 91,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -8878,20 +8878,40 @@
     {
       "articleId": "ea-2026-usa-who-cooperation",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 행정기관 건물 또는 영국·아프리카·캐나다의 다른 의료 연구·구호로 미국 WHO 협력 정책 현장과 차이",
       "visualSheet": "contact-24.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8652/15836582012_4646187793_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/15836582012"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/15836582012",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ebola_sign_in_Atlanta_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebola_sign_in_Atlanta_Airport.jpg",
+        "author": "CDC Global Health",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2014년 8월 미국 애틀랜타 공항에 에볼라 감염병 안내판이 놓여 있어요. 서아프리카로 가는 여행객에게 CDC의 건강 정보를 안내하는 실제 미국 공항 현장이며, 2026년 현재의 여행 경보는 아니에요.",
+        "sourceDescription": "Sign in Atlanta airport warning travelers about Ebola.\n\nFor more information on Ebola and what CDC is doing, please visit: www.cdc.gov/vhf/ebola/",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-usa-who-cooperation",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 행정기관 건물 또는 영국·아프리카·캐나다의 다른 의료 연구·구호로 미국 WHO 협력 정책 현장과 차이",
       "visualSheet": "contact-24.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3954/15583419401_3a610739e9_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/15583419401"
+      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/15583419401",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Barack_Obama_and_Sylvia_Mathews_Burwell_listen_via_speaker_phone_to_Dr._Tom_Frieden%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Sylvia_Mathews_Burwell_listen_via_speaker_phone_to_Dr._Tom_Frieden,_2014.jpg",
+        "author": "Pete Souza / The White House",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2014년 10월 13일 미국 백악관에서 오바마 대통령과 보건복지부 장관 버웰이 CDC 소장 프리든의 에볼라 대응 설명을 전화로 듣고 있어요. 미국의 실제 감염병 대응 회의이며, WHO 탈퇴를 결정하거나 발표하는 장면은 아니에요.",
+        "sourceDescription": "Oct. 13, 2014\n\"During a meeting on Ebola, the President and Health and Human Services Secretary Sylvia Mathews Burwell listen via speaker phone to Dr. Tom Frieden, Director of the Centers for Disease Control and Prevention (CDC). The President was dressed somewhat casually because it was Columbus Day, a federal holiday.\"  \n\n(Official White House Photo by Pete Souza)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-usa-who-cooperation",

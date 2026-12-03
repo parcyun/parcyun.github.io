@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:41:43.185Z",
+  "updatedAt": "2026-12-03T06:45:49.009Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -21821,30 +21821,30 @@
           "height": 270
         },
         {
-          "imageUrl": "/geoweb-issues/photos/f6e737d6fbf8f49a.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/f6e737d6fbf8f49a.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/15836582012",
-          "author": "DFID - UK Department for International Development",
+          "imageUrl": "/geoweb-issues/photos/e39fa054d1d35003.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e39fa054d1d35003.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ebola_sign_in_Atlanta_Airport.jpg",
+          "author": "CDC Global Health",
           "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "시에라리온의 에볼라 대응을 준비하며 보호장비를 착용한 영국 의료진의 과거 자료사진이에요. 나라를 넘는 보건 협력 사례이며 WHO 소속·사업 장면으로 단정하지 않아요.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2014년 8월 미국 애틀랜타 공항에 에볼라 감염병 안내판이 놓여 있어요. 서아프리카로 가는 여행객에게 CDC의 건강 정보를 안내하는 실제 미국 공항 현장이며, 2026년 현재의 여행 경보는 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/8652/15836582012_4646187793_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ebola_sign_in_Atlanta_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 717,
+          "height": 960
         },
         {
-          "imageUrl": "/geoweb-issues/photos/d8afec5832655698.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/d8afec5832655698.webp",
-          "sourceUrl": "https://www.flickr.com/photos/28650594@N03/15583419401",
-          "author": "DVIDSHUB",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "라이베리아의 에볼라 치료시설을 건설하는 과거 자료사진이에요. 국제 감염병 대응의 배경이며 미국의 2026년 탈퇴 효과를 찍은 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/e17c0e53222ecc5d.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e17c0e53222ecc5d.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barack_Obama_and_Sylvia_Mathews_Burwell_listen_via_speaker_phone_to_Dr._Tom_Frieden,_2014.jpg",
+          "author": "Pete Souza / The White House",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2014년 10월 13일 미국 백악관에서 오바마 대통령과 보건복지부 장관 버웰이 CDC 소장 프리든의 에볼라 대응 설명을 전화로 듣고 있어요. 미국의 실제 감염병 대응 회의이며, WHO 탈퇴를 결정하거나 발표하는 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3954/15583419401_3a610739e9_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Barack_Obama_and_Sylvia_Mathews_Burwell_listen_via_speaker_phone_to_Dr._Tom_Frieden%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/9280932913bd6ddc.webp",

@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 312,
+  "replacementsReviewed": 317,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 23,
+  "remainingReplacementTargets": 18,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -4537,47 +4537,97 @@
     {
       "articleId": "ao-2026-kz-sturgeon",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "외국 양식장·촬영지 불명 수족관·일반 해안·이란 어업으로 카자흐스탄 철갑상어 보호·방류 현장이 아님",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Hausen_%28Huso_huso_L.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausen_(Huso_huso_L.).JPG"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hausen_(Huso_huso_L.).JPG",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Heads_of_state_attended_ceremony_to_release_young_sturgeons_into_Caspian_Sea_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heads_of_state_attended_ceremony_to_release_young_sturgeons_into_Caspian_Sea_3.jpg",
+        "author": "President.az / 아제르바이잔 대통령 공보실 / 크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "2018년 8월 카자흐스탄 악타우에서 열린 어린 철갑상어 방류 행사예요. 수조 속 물고기와 카스피해 주변 다섯 나라의 당시 정상들이 보여요. 과거 국제협력 사례이며 이번 기사 속 방류 장면은 아니에요.",
+        "sourceDescription": "2018년 8월 카자흐스탄 악타우에서 열린 어린 철갑상어 방류 행사예요. 수조 속 물고기와 카스피해 주변 다섯 나라의 당시 정상들이 보여요. 과거 국제협력 사례이며 이번 기사 속 방류 장면은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kz-sturgeon",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "외국 양식장·촬영지 불명 수족관·일반 해안·이란 어업으로 카자흐스탄 철갑상어 보호·방류 현장이 아님",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/VOA_-_Caviar_farm_in_South_Korea_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VOA_-_Caviar_farm_in_South_Korea_-_2.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VOA_-_Caviar_farm_in_South_Korea_-_2.jpg",
+      "replacement": {
+        "originalImageUrl": "https://thescipub.com/ojbs/ojbsci.2023.361.371.pdf#page=2",
+        "sourceUrl": "https://doi.org/10.3844/ojbsci.2023.361.371",
+        "author": "Guldana Maratkyzy Maratova 외 연구진 / OnLine Journal of Biological Sciences 23(3), 361–371, Figure 1 (2023) / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "카자흐스탄 서부의 철갑상어 번식 연구에서 물고기를 구별하는 표지를 달고 읽는 과정이에요. 어떤 개체가 자라고 번식하는지 관리하는 모습을 보여 줘요. 2023년 연구에 실린 원본 사진 묶음이에요.",
+        "sourceDescription": "카자흐스탄 서부의 철갑상어 번식 연구에서 물고기를 구별하는 표지를 달고 읽는 과정이에요. 어떤 개체가 자라고 번식하는지 관리하는 모습을 보여 줘요. 2023년 연구에 실린 원본 사진 묶음이에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kz-sturgeon",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "외국 양식장·촬영지 불명 수족관·일반 해안·이란 어업으로 카자흐스탄 철갑상어 보호·방류 현장이 아님",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/%D0%91%D1%96%D0%BB%D1%83%D0%B3%D0%B0_%28Huso_huso%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%96%D0%BB%D1%83%D0%B3%D0%B0_(Huso_huso).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%96%D0%BB%D1%83%D0%B3%D0%B0_(Huso_huso).jpg",
+      "replacement": {
+        "originalImageUrl": "https://mdpi-res.com/water/water-14-01409/article_deploy/html/images/water-14-01409-g008.png",
+        "sourceUrl": "https://www.mdpi.com/2073-4441/14/9/1409#fig_body_display_water-14-01409-f008",
+        "author": "Talgarbay Konysbayev·Turesh Murzashev / Graham 외, Water 14(9), 1409, Figure 8 (2022) / 크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "왼쪽은 2016년 카자흐스탄 남부의 철갑상어 사육 연못, 오른쪽은 우랄스크에서 어린 철갑상어 생산을 연구하며 측정하는 모습이에요. 현지 양식·연구 시설을 담은 원본 두 장 묶음이며 이번 기사 속 시설로 확인된 것은 아니에요.",
+        "sourceDescription": "왼쪽은 2016년 카자흐스탄 남부의 철갑상어 사육 연못, 오른쪽은 우랄스크에서 어린 철갑상어 생산을 연구하며 측정하는 모습이에요. 현지 양식·연구 시설을 담은 원본 두 장 묶음이며 이번 기사 속 시설로 확인된 것은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kz-sturgeon",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "외국 양식장·촬영지 불명 수족관·일반 해안·이란 어업으로 카자흐스탄 철갑상어 보호·방류 현장이 아님",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3266/2555960619_cc18bba20c_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/62479575@N00/2555960619"
+      "sourceUrl": "https://www.flickr.com/photos/62479575@N00/2555960619",
+      "replacement": {
+        "originalImageUrl": "https://mdpi-res.com/water/water-15-03399/article_deploy/html/images/water-15-03399-g004.png",
+        "sourceUrl": "https://www.mdpi.com/2073-4441/15/19/3399#fig_body_display_water-15-03399-f004",
+        "author": "카자흐스탄 경찰 / Pueppke 외, Water 15(19), 3399, Figure 4 (2023) / 크기 조정",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2022년 카자흐스탄 악타우 지역에서 불법으로 잡힌 뒤 압수된 철갑상어예요. 어린 물고기를 놓아주는 일과 함께 불법 어획을 막는 노력이 필요한 이유를 보여 주는 과거 현장 자료예요.",
+        "sourceDescription": "2022년 카자흐스탄 악타우 지역에서 불법으로 잡힌 뒤 압수된 철갑상어예요. 어린 물고기를 놓아주는 일과 함께 불법 어획을 막는 노력이 필요한 이유를 보여 주는 과거 현장 자료예요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-kz-sturgeon",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "외국 양식장·촬영지 불명 수족관·일반 해안·이란 어업으로 카자흐스탄 철갑상어 보호·방류 현장이 아님",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/243/453872089_f470d85adb_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/44124425616@N01/453872089"
+      "sourceUrl": "https://www.flickr.com/photos/44124425616@N01/453872089",
+      "replacement": {
+        "originalImageUrl": "https://mdpi-res.com/biology/biology-11-01240/article_deploy/html/images/biology-11-01240-g001.png",
+        "sourceUrl": "https://www.mdpi.com/2079-7737/11/8/1240#fig_body_display_biology-11-01240-f001",
+        "author": "Saule Zh. Assylbekova 외 연구진 / Biology 11(8), 1240, Figure 1 (2022) / 크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "카자흐스탄 우랄·아티라우 부화장의 어린 철갑상어를 살펴보는 연구 사진이에요. A는 보통 형태, B는 주둥이가 다친 사례예요. 놓아준 물고기 수뿐 아니라 건강하게 살아남을 수 있는지도 살펴야 해요. 2022년 연구 자료예요.",
+        "sourceDescription": "카자흐스탄 우랄·아티라우 부화장의 어린 철갑상어를 살펴보는 연구 사진이에요. A는 보통 형태, B는 주둥이가 다친 사례예요. 놓아준 물고기 수뿐 아니라 건강하게 살아남을 수 있는지도 살펴야 해요. 2022년 연구 자료예요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-women",

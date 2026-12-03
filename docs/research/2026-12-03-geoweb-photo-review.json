@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 151,
+  "replacementsReviewed": 171,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 184,
+  "remainingReplacementTargets": 164,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -618,47 +618,97 @@
     {
       "articleId": "am-sd-children",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "모두 중앙아프리카공화국·차드 촬영",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1048/787732907_43fdd4fca1_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787732907"
+      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787732907",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sudan_Envoy_-_School_Address.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudan_Envoy_-_School_Address.jpg",
+        "author": "Sudan Envoy",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2009년 9월 수단 다르푸르 아인시로의 학교에 학생들이 모여 있어요. 아이들이 배울 공간을 보여 주는 실제 과거 사진이며, 2026년 공격 피해 학생을 촬영한 것은 아니에요.",
+        "sourceDescription": "Schoolchildren in Ain Siro listen to SE Gration.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sd-children",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "모두 중앙아프리카공화국·차드 촬영",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1162/787726959_9f9f53f753_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787726959"
+      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787726959",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Darfur_report_-_Page_9_Image_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darfur_report_-_Page_9_Image_1.jpg",
+        "author": "Sean Woo·John Scandling / U.S. Congress",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2004년 6월 수단 북다르푸르 아부슈크 피란민 캠프의 임시 교실에서 아이들이 공부해요. 전쟁을 피해 온 아이들의 배움터를 기록한 실제 현지 사진이에요.",
+        "sourceDescription": "Original caption states, \"Two boys go to school in a makeshift classroom in Abu Shouk.\" In North Darfur, Sudan.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sd-children",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "모두 중앙아프리카공화국·차드 촬영",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1140/788611610_b4478736bd_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/788611610"
+      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/788611610",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Darfur_report_-_Page_1_Image_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darfur_report_-_Page_1_Image_2.jpg",
+        "author": "Sean Woo·John Scandling / U.S. Congress",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2004년 6월 수단 다르푸르에서 피란민들이 지내던 임시 거처예요. 가족이 안전하게 머물 공간의 중요성을 살펴보는 실제 과거 자료사진이며, 2026년 피해 현장은 아니에요.",
+        "sourceDescription": "Displaced persons' shelter in Darfur",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sd-children",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "모두 중앙아프리카공화국·차드 촬영",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1379/787716275_4a5ee5a28c_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787716275"
+      "sourceUrl": "https://www.flickr.com/photos/8788342@N08/787716275",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/DSC_0596%D9%85%D9%8A%D8%A7%D9%87_%D8%A7%D9%84%D8%B4%D8%B1%D8%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0596%D9%85%D9%8A%D8%A7%D9%87_%D8%A7%D9%84%D8%B4%D8%B1%D8%A8.jpg",
+        "author": "Ramah alziber",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2020년 3월 수단 남다르푸르 니알라의 물 운반 수레 주변 모습을 촬영했어요. 아이들의 생활과 물 이용이 이어지는 실제 지역 현장이며, 2026년의 수도 시설 피해 사진은 아니에요.",
+        "sourceDescription": "#WLASudan2020\nالسودان ولاية جنوب دارفور . نيالا وادي نيالا",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sd-children",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "모두 중앙아프리카공화국·차드 촬영",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/801/41462115482_f5cae0b51e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/139065770@N08/41462115482"
+      "sourceUrl": "https://www.flickr.com/photos/139065770@N08/41462115482",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Sudan_Envoy_-_Children_with_UN_Tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sudan_Envoy_-_Children_with_UN_Tank.jpg",
+        "author": "Sudan Envoy",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2009년 11월 수단 서다르푸르 엘제네이나의 피란민 캠프에 있는 아이들이에요. 뒤로 유엔 평화유지군 차량이 보이는 실제 현장 사진이며, 사진 속 아이를 2026년 공격 피해자로 확인한 것은 아니에요.",
+        "sourceDescription": "Children at an IDP camp in El Geneina, West Darfur, stand with a UNAMID tank in the background.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ng-hunger-warning",
@@ -2273,47 +2323,97 @@
     {
       "articleId": "am-sy-food-recovery",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해당 농업 회복 사업과 다른 과거 일반 농경·목축 또는 타국 생계·주거 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2001/2177472389_79aa0bf3ea_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/78368745@N00/2177472389"
+      "sourceUrl": "https://www.flickr.com/photos/78368745@N00/2177472389",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Water_valves_of_Al-Muzaynah_Dam_in_the_Bukeia_plain%2C_Umm_Haratayn_al-Gharbiyah%2C_Syria_-_July_2026_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_valves_of_Al-Muzaynah_Dam_in_the_Bukeia_plain,_Umm_Haratayn_al-Gharbiyah,_Syria_-_July_2026_(1).jpg",
+        "author": "Hayan Alhasan",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 7월 시리아 홈스주 농경지에 물을 보내는 알무자이나 댐 연결 밸브를 촬영했어요. 실제 지역의 농업용 물 공급 시설이며, 기사 속 구호 사업의 성과 사진은 아니에요.",
+        "sourceDescription": "A photograph taken on July 5, 2026, in the western area of Umm Haratayn al-Gharbiyah town, near the fish farm in the Bukeia plain, western countryside of Homs, Syria. The image shows water valves connected to massive underground pipelines originating from Al-Muzaynah Dam. These valves are utilized to provide irrigation water for summer and autumn crops in the plain, such as yellow corn, sorghum, peppers, soybeans, and eggplant, for which the town is widely renowned across the western Homs region.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-food-recovery",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해당 농업 회복 사업과 다른 과거 일반 농경·목축 또는 타국 생계·주거 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5139/5456285991_f9cac48d0f_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42345348@N00/5456285991"
+      "sourceUrl": "https://www.flickr.com/photos/42345348@N00/5456285991",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D8%B9%D9%84%D9%89_%D8%B3%D8%B7%D8%AD_%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84_%D8%8C_%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%85_%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A%D9%86_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%8C_%D8%AD%D9%85%D8%B5_%D8%8C_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9_%D8%B9%D9%84%D9%89_%D8%B3%D8%B7%D8%AD_%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84_%D8%8C_%D8%A8%D9%84%D8%AF%D8%A9_%D8%A7%D9%85_%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A%D9%86_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9_%D8%8C_%D8%AD%D9%85%D8%B5_%D8%8C_%D8%B3%D9%88%D8%B1%D9%8A%D8%A7.jpg",
+        "author": "Hayan Alhasan",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2025년 6월 시리아 홈스주에서 집 옥상에 작물을 기르는 모습이에요. 주민 생활과 먹을거리 생산을 함께 살펴보는 실제 현지 사진이에요.",
+        "sourceDescription": "Rooftop farming in the town of \"Umm Hartein\" in the \"Hadida\" area, western Homs countryside",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-food-recovery",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해당 농업 회복 사업과 다른 과거 일반 농경·목축 또는 타국 생계·주거 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1525/23835601203_ba066a0f25_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/23835601203"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/23835601203",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Strawberry_field_using_black_mulch_in_Umm_Haratayn_al-Gharbiyah%2C_Homs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberry_field_using_black_mulch_in_Umm_Haratayn_al-Gharbiyah,_Homs.jpg",
+        "author": "Hayan Alhasan",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 3월 시리아 홈스주의 딸기밭에 검은 덮개를 깔고 작물을 기르는 모습이에요. 실제 시리아 농업 현장이며, 기사 속 식량 지원 대상자를 촬영한 사진은 아니에요.",
+        "sourceDescription": "A photograph documenting ground cultivation of strawberries in the town of Umm Haratayn al-Gharbiyah, located in the western countryside of Homs, one of the pioneering towns in the Talkalakh region for this agriculture. The image shows a rectangular plot of land of about one dunam, where strawberry seedlings are planted in organized rows at specific intervals. The rows are covered with black plastic film (black mulch), which serves vital agricultural purposes: preventing the strawberries from touching the soil to protect them from rotting and soil-borne pests (such as nematodes, insects, rodents, and fungal diseases), and absorbing solar heat to provide warmth for the roots during winter in this open-field cultivation.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-food-recovery",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해당 농업 회복 사업과 다른 과거 일반 농경·목축 또는 타국 생계·주거 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2860/9634933319_a43cb135f5_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/9634933319"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/9634933319",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Interior_view_of_strawberry_high_tunnel_greenhouse_with_garlic_intercropping_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_view_of_strawberry_high_tunnel_greenhouse_with_garlic_intercropping_in_Umm_Haratayn_al-Gharbiyah,_Syria.jpg",
+        "author": "Hayan Alhasan",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2024년 4월 시리아 홈스주의 온실 안에서 딸기와 마늘 등을 함께 기르는 모습이에요. 물 공급과 재배 시설이 농사에 필요한 이유를 살펴보는 실제 현지 사진이에요.",
+        "sourceDescription": "An interior perspective of a high tunnel polyethylene greenhouse dedicated to strawberry cultivation in Al-Bukeia plain, Umm Haratayn al-Gharbiyah, Homs, Syria. The image displays six raised agricultural beds covered with black plastic mulch for weed control and moisture management, featuring a subsurface drip irrigation layout. It documents intercropping practices with garlic and onions planted in empty gaps to maximize space utility and support natural pest management. The structure uses translucent plastic film over metal arches to retain solar heat and microclimate stability.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-food-recovery",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "해당 농업 회복 사업과 다른 과거 일반 농경·목축 또는 타국 생계·주거 사진",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1518/24122536093_f3afb1bfc0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24122536093"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24122536093",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%D8%AD%D9%82%D9%84_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%AA%D9%81%D8%A7%D8%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AD%D9%82%D9%84_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%AA%D9%81%D8%A7%D8%AD.jpg",
+        "author": "Mossab92",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2019년 5월 시리아 하마주의 한 마을에 있는 사과나무 밭이에요. 주민의 먹을거리와 농업 생산이 이어지는 실제 지역의 과거 모습을 보여 줘요.",
+        "sourceDescription": "حقل أشجار تفاح في قرية دير ناطر بمحافظة حماة ,سوريا",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-jo-water-security",
@@ -3752,83 +3852,173 @@
     {
       "articleId": "ao-2026-af-women",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "미군의 과거 학용품·군 관계자 방문·일반 모임으로 현재 여성단체 지원 활동과 직접 연결되지 않음",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7121/7556383236_0763677566_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/7556383236"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/7556383236",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-016.jpg",
+        "author": "Sgt. Ken Scar / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2012년 6월 아프가니스탄 바미얀 근교 아르주 스튜디오 호프에서 여성들이 글을 배우는 수업이에요. 현지에서 여성의 일과 배움을 돕던 단체의 실제 과거 활동 모습이에요.",
+        "sourceDescription": "Razia Jan (left), the in-country director of Arzu Studio Hope, a non-governmental organization based out of Chicago, sits in on a first grade class for women at their school, located in a fortified compound west of the town of Bamyan. Women and children enrolled in the program receive higher-than average compensation for their work as carpet weavers and they, their children, and any female in their household are required to attend literacy classes. They also have access to day care for their children, hot water to wash clothes, a kitchen, and a garden where they can grow their own vegetables and herbs.\nUnit: 7th Mobile Public Affairs Detachment\nDVIDS Tags: soldier; agriculture; Global War on Terror; Afghan children; farmers; Afghan farmers; battlefield; photojournalist; PAO; district; NGO; soldiers; Afghanistan; provincial reconstruction team; U.S. Army; Regional Command East; province; mission; Afghan women; womens rights; Army; ISAF; RC East; Operation Enduring Freedom; Bamyan; Army photographer; ARZU; Arzu Studio Hope; Bamyan PRT; 7th MPAD; New Zealand army; Army photo; military photography; CJTF-1; Ken Scar; front lines; war photography; cover photo; Army photograph; Army picture; war photograph; military photograph; Afghan potatoes; Task Unit Crib; Razia Jan; carpet making; Bamyan carpet making; carpet weaving; Afghan women working; non-governmental organization",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-women",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "미군의 과거 학용품·군 관계자 방문·일반 모임으로 현재 여성단체 지원 활동과 직접 연결되지 않음",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7129/7556380880_6f01448263_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/7556380880"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/7556380880",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-002.jpg",
+        "author": "Sgt. Ken Scar / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2012년 6월 아프가니스탄 바미얀 근교 아르주 스튜디오 호프에서 한 여성이 카펫을 짜고 있어요. 여성의 일자리와 교육을 함께 지원하던 실제 현장이며, 2026년 사업 참가자를 촬영한 사진은 아니에요.",
+        "sourceDescription": "A young woman weaves a rug at the Arzu Studio Hope compound in the Dragon Valley west of the town of Bamyan. The red markings on her hand are henna, decorations for a wedding she had attended earlier in the day. Women enrolled in the organization’s program receive higher than average compensation for their work and they, their children, and any female in their household are required to attend literacy classes. They also have access to day care for their children, hot water to wash clothes, a kitchen, and a garden where they can grow their own vegetables and herbs.\nUnit: 7th Mobile Public Affairs Detachment\nDVIDS Tags: soldier; agriculture; Global War on Terror; Afghan children; farmers; Afghan farmers; battlefield; photojournalist; PAO; district; NGO; soldiers; Afghanistan; provincial reconstruction team; U.S. Army; Regional Command East; province; mission; Afghan women; womens rights; Army; ISAF; RC East; Operation Enduring Freedom; Bamyan; Army photographer; ARZU; Arzu Studio Hope; Bamyan PRT; 7th MPAD; New Zealand army; Army photo; military photography; CJTF-1; Ken Scar; front lines; war photography; cover photo; Army photograph; Army picture; war photograph; military photograph; Afghan potatoes; Task Unit Crib; Razia Jan; carpet making; Bamyan carpet making; carpet weaving; Afghan women working; non-governmental organization",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-women",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "미군의 과거 학용품·군 관계자 방문·일반 모임으로 현재 여성단체 지원 활동과 직접 연결되지 않음",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7228/7348237818_1c3017095d_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/7348237818"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/7348237818",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-015.jpg",
+        "author": "Sgt. Ken Scar / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2012년 6월 아프가니스탄 아르주 스튜디오 호프의 카펫 짜는 도구예요. 여성의 직업교육과 일터에 쓰이던 실제 물품을 촬영한 과거 자료사진이에요.",
+        "sourceDescription": "A rug-weaving tool hangs were a student left it at the Arzu Studio Hope compound in the Dragon Valley west of the town of Bamyan.  Women enrolled in the program receive higher-than average compensation for their work as weavers and they, their children, and any female in the household are required to attend literacy classes. The women also have access to day care for their children, a laundry, a kitchen, and a garden where they can grow their own vegetables and herbs. Older children can also learn the skills to weave rugs.\nUnit: 7th Mobile Public Affairs Detachment\nDVIDS Tags: soldier; agriculture; Global War on Terror; Afghan children; farmers; Afghan farmers; battlefield; tool; photojournalist; PAO; district; NGO; soldiers; Afghanistan; provincial reconstruction team; U.S. Army; Regional Command East; province; mission; Afghan women; womens rights; Army; ISAF; RC East; Operation Enduring Freedom; Bamyan; Army photographer; ARZU; Arzu Studio Hope; Bamyan PRT; 7th MPAD; New Zealand army; Army photo; military photography; CJTF-1; Ken Scar; front lines; war photography; cover photo; Army photograph; Army picture; war photograph; military photograph; Afghan potatoes; Task Unit Crib; Razia Jan; carpet making; Bamyan carpet making; carpet weaving; Afghan women working; non-governmental organization; rug making tool",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-women",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "미군의 과거 학용품·군 관계자 방문·일반 모임으로 현재 여성단체 지원 활동과 직접 연결되지 않음",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5146/5687308680_947d4d97f3_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/5687308680"
+      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/5687308680",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arzu_Studio_Hope_creates_oasis_of_opportunity_for_Afghan_women_120620-A-ZU930-042.jpg",
+        "author": "Sgt. Ken Scar / U.S. Army",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2012년 6월 아프가니스탄 바미얀 근교 아르주 스튜디오 호프의 교실에서 아이들이 노래해요. 여성 노동자와 가족의 배움을 함께 도왔던 실제 현지 교육 공간이에요.",
+        "sourceDescription": "Children sing the Afghanistan national anthem in a class at the Arzu Studio Hope compound in the Dragon Valley, west of the town of Bamyan June 20, 2012. Women enrolled in the program receive higher-than-average compensation for their work, and they, their children, and any female in the household are required to attend literacy classes. They also have access to day care for their children, hot water to wash clothes, a kitchen, and a garden where they can grow their own vegetables and herbs. Kids over 15 can learn the skills of rug weaving when not attending classes.\nUnit: 7th Mobile Public Affairs Detachment\nDVIDS Tags: soldier; agriculture; Global War on Terror; Afghan children; farmers; Afghan farmers; student; battlefield; photojournalist; PAO; district; NGO; soldiers; Afghanistan; provincial reconstruction team; U.S. Army; Regional Command East; province; mission; Afghan women; womens rights; Army; ISAF; RC East; Operation Enduring Freedom; Afghan school; Bamyan; Army photographer; ARZU; Arzu Studio Hope; Bamiyan; Bamyan PRT; 7th MPAD; New Zealand army; Army photo; military photography; CJTF-1; Ken Scar; front lines; war photography; cover photo; Army photograph; Army picture; war photograph; military photograph; Afghan potatoes; Task Unit Crib; Razia Jan; carpet making; Bamyan carpet making; carpet weaving; Afghan women working; Afghan student; non-governmental organization",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-women",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "미군의 과거 학용품·군 관계자 방문·일반 모임으로 현재 여성단체 지원 활동과 직접 연결되지 않음",
       "visualSheet": "contact-11.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5021/5687952890_8063235014_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/5687952890"
+      "sourceUrl": "https://www.flickr.com/photos/28650594@N03/5687952890",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Afghan_Women_Sewing_School_Uniforms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Women_Sewing_School_Uniforms.jpg",
+        "author": "U.S. Embassy Kabul",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2003년 1월 아프가니스탄 카불에서 여성들이 여학생의 교복을 만들고 있어요. 비정부단체 바이털 보이시스가 진행한 실제 사업의 과거 사진이며, 2026년 여성의 취업 상황을 보여 주는 사진은 아니에요.",
+        "sourceDescription": "Afghan women in Kabul sew school uniforms for girls on January 8, 2003, using materials donated by U.S companies in a project funded by the U.S. Government and implemented by US NGO Vital Voices. Photo courtesy of Embassy Kabul.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-hunger",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "식량 지원으로 확인되지 않은 과거 군 구호물품·일반 인물·수송 차량",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3394/3311592054_8e1091e4f1_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311592054"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311592054",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Afghan_Local_Police_distribute_humanitarian_aid_in_Sar-e_Pul_DVIDS510266.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afghan_Local_Police_distribute_humanitarian_aid_in_Sar-e_Pul_DVIDS510266.jpg",
+        "author": "U.S. Army / DVIDS",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2012년 1월 아프가니스탄 사르에풀주 사야드 지역에서 주민이 식량과 생활용품 지원을 받는 모습이에요. 콩·쌀·식용유 등을 전달한 실제 과거 현장이며, 2026년 지원 실적은 아니에요.",
+        "sourceDescription": "An Afghan man gathers humanitarian aid supplies delivered by the Afghan Local Police in Sayad district, Jan. 11. The ALP distributed beans, rice, cooking oil, and clothing to more than 80 families in three different villages. This is the first delivery of more than 100,000 pounds of aid designated for Sayad.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-hunger",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "식량 지원으로 확인되지 않은 과거 군 구호물품·일반 인물·수송 차량",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3513/3311590354_98996f4842_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311590354"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311590354",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Samangan_Province_food_aid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samangan_Province_food_aid.jpg",
+        "author": "USAID",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "아프가니스탄 사망간주에서 식량 지원 물품을 당나귀에 실어 옮기는 실제 모습이에요. 과거 USAID가 공개한 현지 사진이며, 2026년 현재의 배급 현장은 아니에요.",
+        "sourceDescription": "Samangan Province receiving food aid",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-hunger",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "식량 지원으로 확인되지 않은 과거 군 구호물품·일반 인물·수송 차량",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3457/3254589895_d357ac54cb_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3254589895"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3254589895",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Responding_to_UN_appeals_for_drought_and_conflict_relief%2C_which_last_year_included_food_supply_to_32%2C000_affected_students_in_Oruzgan._Mazar%2C_Afghanistan_2002._Photo-_Stephen_Dupont_%2810716989663%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Responding_to_UN_appeals_for_drought_and_conflict_relief,_which_last_year_included_food_supply_to_32,000_affected_students_in_Oruzgan._Mazar,_Afghanistan_2002._Photo-_Stephen_Dupont_(10716989663).jpg",
+        "author": "Stephen Dupont / AusAID / DFAT",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2002년 아프가니스탄 마자르에서 촬영한 말라 갈라진 땅이에요. 당시 가뭄과 분쟁에 대한 지원을 소개한 호주 원조 자료에 실린 실제 현장 사진이에요.",
+        "sourceDescription": "Responding to UN appeals for drought and conflict relief, which last year included food supply to 32,000 affected students in Oruzgan. Mazar, Afghanistan 2002. Photo: Stephen Dupont",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-hunger",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "식량 지원으로 확인되지 않은 과거 군 구호물품·일반 인물·수송 차량",
       "visualSheet": "contact-12.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3308/3311588326_85aa773311_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311588326"
+      "sourceUrl": "https://www.flickr.com/photos/29456680@N06/3311588326",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dam_in_Khost_Province_of_Afghanistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dam_in_Khost_Province_of_Afghanistan.jpg",
+        "author": "Staff Sgt. Julianne Showalter (U.S. Armed Forces)",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2010년 5월 아프가니스탄 호스트주의 투르 케일 댐을 살펴보는 모습이에요. 가뭄 때 마을과 농사에 필요한 물을 저장하도록 만든 실제 현지 시설의 과거 사진이에요.",
+        "sourceDescription": "Members of the Khost Provincial Reconstruction Team walk along the top of the Turr Kheyl dam, May 8. During times of extreme drought the dam will sustain the villagers and supply water to crops. (Photo ID: 314205)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-af-hunger",
@@ -6767,11 +6957,21 @@
     {
       "articleId": "ea-2026-honduras-food",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "건조회랑과 다른 농업 지역·일반 열매 또는 볼리비아·민주콩고 촬영",
       "visualSheet": "contact-20.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/El_lago_Poop%C3%B3_se_seca_III.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_lago_Poop%C3%B3_se_seca_III.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_lago_Poop%C3%B3_se_seca_III.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Figure_20-_Irrigation_on_Farmer_Training_and_Development_Activity_Participant_Farm%2C_Honduras_Rural_Development_Project_%286005609980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figure_20-_Irrigation_on_Farmer_Training_and_Development_Activity_Participant_Farm,_Honduras_Rural_Development_Project_(6005609980).jpg",
+        "author": "U.S. Government Accountability Office from Washington, DC, United States",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "온두라스 농촌 개발 사업에 참여한 농가의 밭에 물을 보내는 관이 놓여 있어요. 미국 GAO가 2011년 공개한 실제 현장 사진으로, 2026년 가뭄 피해나 지원 실적을 촬영한 것은 아니에요.",
+        "sourceDescription": "This image is excerpted from a U.S. GAO report: www.gao.gov/products/GAO-11-728",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-honduras-food",

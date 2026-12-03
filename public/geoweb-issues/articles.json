@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:57:01.546Z",
+  "updatedAt": "2026-12-03T08:10:20.471Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -5296,17 +5296,17 @@
           "height": 683
         },
         {
-          "imageUrl": "/geoweb-issues/photos/6840dc549043ca36.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/6840dc549043ca36.webp",
-          "sourceUrl": "https://www.flickr.com/photos/44093058@N06/14377768237",
-          "author": "blondinrikard",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "이란 테헤란 거리의 생활 환경과 선로를 살펴보는 사진이에요. 특정 시설의 피해나 복구 정도를 보여 주지 않아요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/bc5138c1fa30b0d9.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/bc5138c1fa30b0d9.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160413I%D9%80GTC_95_01_25.jpg",
+          "author": "Ali Shakarami",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2016년 4월 13일 이란 일람의 가스 처리 시설을 촬영한 사진이에요. 배관과 가스를 태우는 높은 시설이 보이는 실제 이란 현장이며, 2026년 전쟁 피해나 복구 작업을 촬영한 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3923/14377768237_002c79fdbd_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/20160413I%D9%80GTC_95_01_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 313
         },
         {
           "imageUrl": "/geoweb-issues/photos/652334c40d698042.webp",

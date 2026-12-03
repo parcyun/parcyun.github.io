@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 272,
+  "replacementsReviewed": 273,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 63,
+  "remainingReplacementTargets": 62,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2375,11 +2375,21 @@
     {
       "articleId": "am-ir-energy-infrastructure",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 시가지 또는 나이지리아 전력·의료 사진으로 이란 시설 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3923/14377768237_002c79fdbd_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/44093058@N06/14377768237"
+      "sourceUrl": "https://www.flickr.com/photos/44093058@N06/14377768237",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/20160413I%D9%80GTC_95_01_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160413I%D9%80GTC_95_01_25.jpg",
+        "author": "Ali Shakarami",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2016년 4월 13일 이란 일람의 가스 처리 시설을 촬영한 사진이에요. 배관과 가스를 태우는 높은 시설이 보이는 실제 이란 현장이며, 2026년 전쟁 피해나 복구 작업을 촬영한 사진은 아니에요.",
+        "sourceDescription": "نمایی از پالایشگاه گاز ایلام که در تاریخ ۲۵ فروردین ۱۳۹۵ توسط علی شاکرمی گرفته شده است.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-energy-infrastructure",

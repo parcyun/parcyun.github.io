@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:09:59.533Z",
+  "updatedAt": "2026-12-03T05:17:24.270Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -1844,17 +1844,17 @@
           "height": 768
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9a20a2d1780b740b.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9a20a2d1780b740b.webp",
-          "sourceUrl": "https://www.flickr.com/photos/42244964@N03/4023073540",
-          "author": "Frank.Vassen",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "마다가스카르 마소알라 국립공원의 숲속 새예요. 생물의 서식지를 함께 생각해 봐요. 2026년 해당 기사 현장을 촬영한 사진이 아니라 사진 출처에서 확인한 과거 자료사진이에요.",
+          "imageUrl": "/geoweb-issues/photos/77609aa236b6e518.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/77609aa236b6e518.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_p%C3%A9pini%C3%A8re_Hazo_ala_de_la_r%C3%A9serve_de_Vohimana,_juillet_2026.jpg",
+          "author": "Miarantsoa",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2026년 7월 마다가스카르 보히마나 보호구역의 하조알라 묘목장에서 숲 복원에 쓸 어린나무를 길러요. 실제 현지 복원 준비 활동이며 이 묘목들이 이미 저장한 탄소량이나 기사에 소개된 연구의 조사 현장을 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2472/4023073540_171330d206_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/La_p%C3%A9pini%C3%A8re_Hazo_ala_de_la_r%C3%A9serve_de_Vohimana%2C_juillet_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         }
       ],
       "infographics": [
@@ -8708,17 +8708,17 @@
           "height": 371
         },
         {
-          "imageUrl": "/geoweb-issues/photos/8058917b79be9714.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/8058917b79be9714.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg",
-          "author": "Vardhanjp",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "백화된 가지산호의 자료사진이에요. 호주 대보초의 이번 평가 현장을 촬영한 사진으로 확인되지는 않았어요.",
+          "imageUrl": "/geoweb-issues/photos/3e8e5fe3f2f45530.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/3e8e5fe3f2f45530.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_Staghorn_Coral.jpg",
+          "author": "Matt Kieffer",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "2009년 9월 호주 대보초에서 촬영한 백화된 가지산호예요. 사진가가 공개한 촬영 위치와 원본 기록을 확인한 실제 현지 자료이며 2026년 평가 당시의 현장 사진이나 현재 산호 상태를 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bleached_colony_of_Acropora_coral.jpg",
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bleached_Staghorn_Coral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
           "width": 960,
-          "height": 561
+          "height": 720
         }
       ],
       "infographics": [

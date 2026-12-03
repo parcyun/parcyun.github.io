@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 211,
+  "replacementsReviewed": 213,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 124,
+  "remainingReplacementTargets": 122,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -903,11 +903,21 @@
     {
       "articleId": "am-mg-forest-carbon",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "산림 탄소·벌채 주제와 직접 관련 없는 동물 단독 사진",
       "visualSheet": "contact-2.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2472/4023073540_171330d206_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42244964@N03/4023073540"
+      "sourceUrl": "https://www.flickr.com/photos/42244964@N03/4023073540",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/La_p%C3%A9pini%C3%A8re_Hazo_ala_de_la_r%C3%A9serve_de_Vohimana%2C_juillet_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_p%C3%A9pini%C3%A8re_Hazo_ala_de_la_r%C3%A9serve_de_Vohimana,_juillet_2026.jpg",
+        "author": "Miarantsoa",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 7월 마다가스카르 보히마나 보호구역의 하조알라 묘목장에서 숲 복원에 쓸 어린나무를 길러요. 실제 현지 복원 준비 활동이며 이 묘목들이 이미 저장한 탄소량이나 기사에 소개된 연구의 조사 현장을 뜻하지는 않아요.",
+        "sourceDescription": "Des jeunes plants mis en pots sous une ombrière traditionnelle en paille, prêts pour les futurs projets de reforestation.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-mz-flood-access",
@@ -3508,11 +3518,21 @@
     {
       "articleId": "ao-2026-au-coral",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "대보초 현지 촬영으로 확인되지 않은 백화 산호",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bleached_colony_of_Acropora_coral.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_colony_of_Acropora_coral.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bleached_Staghorn_Coral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bleached_Staghorn_Coral.jpg",
+        "author": "Matt Kieffer",
+        "license": "by-sa 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "caption": "2009년 9월 호주 대보초에서 촬영한 백화된 가지산호예요. 사진가가 공개한 촬영 위치와 원본 기록을 확인한 실제 현지 자료이며 2026년 평가 당시의 현장 사진이나 현재 산호 상태를 뜻하지는 않아요.",
+        "sourceDescription": "Bleached staghorn coral in the Great Barrier Reef",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-coast",

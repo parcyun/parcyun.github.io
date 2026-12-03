@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 233,
+  "replacementsReviewed": 235,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 102,
+  "remainingReplacementTargets": 100,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2338,20 +2338,40 @@
     {
       "articleId": "am-sy-safe-return",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 모스크 놀이 또는 요르단·레바논의 피란 생활로 시리아 귀환 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/6047/6368650459_8664151d57_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/67769030@N07/6368650459"
+      "sourceUrl": "https://www.flickr.com/photos/67769030@N07/6368650459",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Syrian_Civil_Defense%2C_clearing_rubble%2C_Maaret_Nouman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrian_Civil_Defense,_clearing_rubble,_Maaret_Nouman.jpg",
+        "author": "United States Agency for International Development",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2014년 11월 시리아 이들리브주의 마아라트누만에서 구조대가 중장비로 건물 잔해를 치우고 있어요. 주민이 생활을 다시 시작하려면 복구가 필요함을 보여 주는 실제 시리아 현장 자료이며 2025년에 귀환한 주민이나 2026년 복구 사업을 촬영한 사진은 아니에요.",
+        "sourceDescription": "Emergency responders clear rubble with Syria Regional Program-provided heavy machinery following a regime attack in Maaret Nouman, Idleb, in November 2014. USAID",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-safe-return",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 모스크 놀이 또는 요르단·레바논의 피란 생활로 시리아 귀환 현장이 아님",
       "visualSheet": "contact-6.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1525/23835601203_ba066a0f25_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/23835601203"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/23835601203",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Destroyed_neighborhood_in_Raqqa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destroyed_neighborhood_in_Raqqa.png",
+        "author": "Mahmoud Bali (VOA)",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2017년 VOA가 공개한 시리아 라카의 전투로 부서진 주거 지역이에요. 돌아갈 집과 생활 기반을 복구하는 일이 왜 필요한지 살펴보는 실제 시리아 자료사진이며, 2025년 귀환 주민의 집이나 2026년 현재 상태를 촬영한 것은 아니에요.",
+        "sourceDescription": "A destroyed part of Raqqa (Syria), during the 2017 military offensive launched against the Islamic State.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-sy-safe-return",

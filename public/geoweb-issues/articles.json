@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:07:42.032Z",
+  "updatedAt": "2026-12-03T06:14:07.153Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -5768,30 +5768,30 @@
       "curriculumAlignment": "2022 개정 사회과 [6사12-02]: 지구촌의 평화·발전과 지속 가능한 미래를 위한 국가·국제기구·시민의 공동 대응을 탐구해요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/ff10d40708d9a737.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/ff10d40708d9a737.webp",
-          "sourceUrl": "https://www.flickr.com/photos/67769030@N07/6368650459",
-          "author": "Arian Zwegers",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "시리아 다마스쿠스의 우마이야 모스크에서 어린이들이 놀아요. 귀환 뒤 되찾으려는 일상 모습을 생각해 보는 사진이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/ac02497825322fb9.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/ac02497825322fb9.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Syrian_Civil_Defense,_clearing_rubble,_Maaret_Nouman.jpg",
+          "author": "United States Agency for International Development",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2014년 11월 시리아 이들리브주의 마아라트누만에서 구조대가 중장비로 건물 잔해를 치우고 있어요. 주민이 생활을 다시 시작하려면 복구가 필요함을 보여 주는 실제 시리아 현장 자료이며 2025년에 귀환한 주민이나 2026년 복구 사업을 촬영한 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/6047/6368650459_8664151d57_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Syrian_Civil_Defense%2C_clearing_rubble%2C_Maaret_Nouman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 540
         },
         {
-          "imageUrl": "/geoweb-issues/photos/cce123e6631d99a7.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/cce123e6631d99a7.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/23835601203",
-          "author": "Beatrice Arscott/DFID",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "시리아에서 피란한 여성이 요르단에서 일을 해요. 시리아 안의 귀환 현장이 아닌 인접국의 생계 회복 사례예요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/d1a8b6e6d3157b7c.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/d1a8b6e6d3157b7c.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destroyed_neighborhood_in_Raqqa.png",
+          "author": "Mahmoud Bali (VOA)",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "caption": "2017년 VOA가 공개한 시리아 라카의 전투로 부서진 주거 지역이에요. 돌아갈 집과 생활 기반을 복구하는 일이 왜 필요한지 살펴보는 실제 시리아 자료사진이며, 2025년 귀환 주민의 집이나 2026년 현재 상태를 촬영한 것은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/1525/23835601203_ba066a0f25_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Destroyed_neighborhood_in_Raqqa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 461
         },
         {
           "imageUrl": "/geoweb-issues/photos/db5dbde50113dfac.webp",

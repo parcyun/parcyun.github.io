@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 308,
+  "replacementsReviewed": 312,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 27,
+  "remainingReplacementTargets": 23,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -3957,38 +3957,78 @@
     {
       "articleId": "ao-2026-fj-coast",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 수바 항구·야경·교통·다른 피지 해안으로 해수면 상승·침수 현장 또는 대응 시설이 아님",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/39/102993549_898fe7eee0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/40988322@N00/102993549"
+      "sourceUrl": "https://www.flickr.com/photos/40988322@N00/102993549",
+      "replacement": {
+        "originalImageUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/1",
+        "sourceUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/1",
+        "author": "수바 지역 참여 주민 / Hannah Turner 외, Sustainability Science 20, 877–902 (2025), Figure 1 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "수바 도시권의 집 주변이 홍수로 잠긴 모습이에요. 2020년 10~12월 주민 참여 조사에서 모은 현장 사진이며, 2026년 기사 속 침수 장면이나 바닷물 유입을 따로 증명하는 사진은 아니에요.",
+        "sourceDescription": "Turner et al.2025 Figure 1: community flood protection in Greater Suva",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-coast",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 수바 항구·야경·교통·다른 피지 해안으로 해수면 상승·침수 현장 또는 대응 시설이 아님",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5465/7161930642_6329648963_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/46244456@N02/7161930642"
+      "sourceUrl": "https://www.flickr.com/photos/46244456@N02/7161930642",
+      "replacement": {
+        "originalImageUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/5",
+        "sourceUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/5",
+        "author": "수바 지역 참여 주민 / Hannah Turner 외, Sustainability Science 20, 877–902 (2025), Figure 5 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "수바 도시권 주민이 배수로의 진흙과 쓰레기를 치우고 있어요. 물이 잘 빠지게 하려는 생활 속 홍수 대비 활동이에요. 2020년 10~12월 주민 참여 조사 자료예요.",
+        "sourceDescription": "Turner et al.2025 Figure 5: community flood protection in Greater Suva",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-coast",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 수바 항구·야경·교통·다른 피지 해안으로 해수면 상승·침수 현장 또는 대응 시설이 아님",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3676/19079689595_e924333f42_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/49988540@N04/19079689595"
+      "sourceUrl": "https://www.flickr.com/photos/49988540@N04/19079689595",
+      "replacement": {
+        "originalImageUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/7",
+        "sourceUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/7",
+        "author": "수바 지역 참여 주민 / Hannah Turner 외, Sustainability Science 20, 877–902 (2025), Figure 7 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "수바 도시권의 집 입구에 철판을 세워 물길을 돌리려 한 모습이에요. 주민들이 홍수 피해를 줄이려고 마련한 방법을 보여 줘요. 2020년 10~12월 주민 참여 조사 자료예요.",
+        "sourceDescription": "Turner et al.2025 Figure 7: community flood protection in Greater Suva",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-coast",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 수바 항구·야경·교통·다른 피지 해안으로 해수면 상승·침수 현장 또는 대응 시설이 아님",
       "visualSheet": "contact-10.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2919/14063107887_68bf8441d4_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/14063107887"
+      "sourceUrl": "https://www.flickr.com/photos/89165847@N00/14063107887",
+      "replacement": {
+        "originalImageUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/11",
+        "sourceUrl": "https://link.springer.com/article/10.1007/s11625-025-01638-2/figures/11",
+        "author": "수바 지역 참여 주민 / Hannah Turner 외, Sustainability Science 20, 877–902 (2025), Figure 11 / 원본 추출·크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "수바 도시권 주민이 집 아래와 주변에 흙을 쌓아 높인 모습이에요. 낡은 타이어 등을 이용해 흙을 받쳐 홍수 피해를 줄이려 한 현장 사례예요. 2020년 10~12월 주민 참여 조사 자료예요.",
+        "sourceDescription": "Turner et al.2025 Figure 11: community flood protection in Greater Suva",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-fj-coast",

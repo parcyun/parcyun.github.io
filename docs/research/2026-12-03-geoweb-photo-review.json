@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 292,
+  "replacementsReviewed": 297,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 43,
+  "remainingReplacementTargets": 38,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2891,47 +2891,97 @@
     {
       "articleId": "am-om-marine-oil",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 알키블리야 기름 유출·방제 현장과 다른 오만 관광 해변·무산담 수중 또는 미국 방제 훈련",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2743/4413531808_cd096357c3_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/27636029@N05/4413531808"
+      "sourceUrl": "https://www.flickr.com/photos/27636029@N05/4413531808",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/Q/DE/2026/7/S2C_40QDE_20260713_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_40QDE_20260713_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 7월 13일 Sentinel-2 위성이 오만 알키블리야섬과 주변 바다를 관측했어요. 유조선 Caroline Bezengi의 기름 유출이 보고된 실제 해역이며, 원본 관측자료에서 이 지역을 잘라 낸 영상이에요.",
+        "sourceDescription": "S2C_40QDE_20260713_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-om-marine-oil",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 알키블리야 기름 유출·방제 현장과 다른 오만 관광 해변·무산담 수중 또는 미국 방제 훈련",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/5038/5911167776_e62e70af82.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/64798412@N05/5911167776"
+      "sourceUrl": "https://www.flickr.com/photos/64798412@N05/5911167776",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/Q/DE/2026/8/S2B_40QDE_20260807_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_40QDE_20260807_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 8월 7일 같은 사고 해역을 관측한 위성영상이에요. 섬 주변 바다의 무늬를 살펴볼 수 있어요. 바다의 어두운 부분을 모두 기름으로 판단하거나 이 사진만으로 유출량을 계산하지는 않아요.",
+        "sourceDescription": "S2B_40QDE_20260807_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-om-marine-oil",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 알키블리야 기름 유출·방제 현장과 다른 오만 관광 해변·무산담 수중 또는 미국 방제 훈련",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8294/7717932738_e2ba707897_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/77742560@N06/7717932738"
+      "sourceUrl": "https://www.flickr.com/photos/77742560@N06/7717932738",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/Q/DE/2026/8/S2C_40QDE_20260812_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_40QDE_20260812_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 8월 12일 오만 알키블리야섬 주변을 관측했어요. 기사에서 다룬 유조선 사고 지역의 실제 위성자료로, 흘러나온 기름과 해안의 변화를 살피는 데 이런 관측을 활용해요.",
+        "sourceDescription": "S2C_40QDE_20260812_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-om-marine-oil",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 알키블리야 기름 유출·방제 현장과 다른 오만 관광 해변·무산담 수중 또는 미국 방제 훈련",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/8422/7717928854_62d7fce99f_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/77742560@N06/7717928854"
+      "sourceUrl": "https://www.flickr.com/photos/77742560@N06/7717928854",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/Q/DE/2026/8/S2B_40QDE_20260817_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_40QDE_20260817_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 8월 17일 사고 해역을 다시 관측한 후속 위성영상이에요. 기사 작성 뒤의 자료이며, 구름과 햇빛이 바다에 비치는 모습도 함께 담겨 있어요. 검게 보이는 곳 전체가 오염 지역이라는 뜻은 아니에요.",
+        "sourceDescription": "S2B_40QDE_20260817_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-om-marine-oil",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 알키블리야 기름 유출·방제 현장과 다른 오만 관광 해변·무산담 수중 또는 미국 방제 훈련",
       "visualSheet": "contact-7.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7230/7176830358_ccab543894.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42921580@N06/7176830358"
+      "sourceUrl": "https://www.flickr.com/photos/42921580@N06/7176830358",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/Q/DE/2026/8/S2C_40QDE_20260822_0_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_40QDE_20260822_0_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2026)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2026년 8월 22일 알키블리야섬과 주변 해역의 후속 관측자료예요. 다른 나라의 기름 유출 사진이 아닌 해당 사고 지역의 실제 영상이에요. 피해 넓이와 기름의 양은 별도의 분석과 현장 조사가 필요해요.",
+        "sourceDescription": "S2C_40QDE_20260822_0_L2A",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-eg-nile-cooperation",

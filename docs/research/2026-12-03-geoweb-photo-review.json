@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 218,
+  "replacementsReviewed": 223,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 117,
+  "remainingReplacementTargets": 112,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -7822,47 +7822,97 @@
     {
       "articleId": "ea-2026-norway-arctic-energy",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스발바르 동물·피오르·빙하 관광 경관으로 기사 속 북극 에너지 개발·감시 현장과 직접 연결 부족",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Harbor_seal_%28Phoca_vitulina%29_at_Magdalen_fjord%2C_Svalbard_%281%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbor_seal_(Phoca_vitulina)_at_Magdalen_fjord,_Svalbard_(1).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbor_seal_(Phoca_vitulina)_at_Magdalen_fjord,_Svalbard_(1).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/00919_NOR_Hammerfest_Melkoya_LNG_Terminal_day_V-P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:00919_NOR_Hammerfest_Melkoya_LNG_Terminal_day_V-P.jpg",
+        "author": "Virtual-Pano",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2022년 8월 노르웨이 북부 함메르페스트 인근 멜쾨위아의 액화천연가스 시설이에요. 바렌츠해 스뇌비트 가스전에서 온 가스를 처리하는 실제 현장으로, 사진만으로 현재 생산량이나 오염 정도를 알 수는 없어요.",
+        "sourceDescription": "Liquefied natural gas LNG terminal Melkoya close to Hammerfest",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-norway-arctic-energy",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스발바르 동물·피오르·빙하 관광 경관으로 기사 속 북극 에너지 개발·감시 현장과 직접 연결 부족",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Nathorst_Land_IMG_4027_Van_Mijenfjorden.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nathorst_Land_IMG_4027_Van_Mijenfjorden.JPG"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nathorst_Land_IMG_4027_Van_Mijenfjorden.JPG",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/LNG_Tanker_%22Gaslog_Saratoga%22%2C_Melk%C3%B8ya%2C_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LNG_Tanker_%22Gaslog_Saratoga%22,_Melk%C3%B8ya,_Norway.jpg",
+        "author": "JoachimKohlerBremen",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2015년 6월 노르웨이 멜쾨위아 터미널에 정박한 액화천연가스 운반선 가스로그 새러토가예요. 북부의 가스 생산과 수송이 연결되는 실제 현장이며 올해 수출량을 보여 주는 사진은 아니에요.",
+        "sourceDescription": "LNG carrier \"Gaslog Saratoga\" (built 2014) at Melkøya terminal near Hammerfest, Norway.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-norway-arctic-energy",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스발바르 동물·피오르·빙하 관광 경관으로 기사 속 북극 에너지 개발·감시 현장과 직접 연결 부족",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Sassenfjorden.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassenfjorden.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassenfjorden.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg",
+        "author": "Virtual-Pano",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2022년 8월 해 질 무렵의 멜쾨위아 가스 처리 시설과 운반선 아크틱 디스커버러예요. 노르웨이 북부의 실제 에너지 시설을 촬영한 과거 사진이며 특정 사고나 환경 피해 장면은 아니에요.",
+        "sourceDescription": "Liquefied natural gas (LNG) terminal Melkoya in twilight with gas tanker Arctic Discoverer alongside for loading",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-norway-arctic-energy",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스발바르 동물·피오르·빙하 관광 경관으로 기사 속 북극 에너지 개발·감시 현장과 직접 연결 부족",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Svalbard_Panoramic_View_buiobuione.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svalbard_Panoramic_View_buiobuione.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svalbard_Panoramic_View_buiobuione.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Wind_turbines_near_Hav%C3%B8ysund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_turbines_near_Hav%C3%B8ysund.jpg",
+        "author": "Larry Lamsa",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2015년 10월 노르웨이 북부 핀마르크 하뵈위가블렌의 풍력발전 시설이에요. 화석연료와 다른 전력 공급 방법을 살펴보는 실제 지역 자료사진이며 현재의 풍력터빈 수나 발전량을 뜻하지는 않아요.",
+        "sourceDescription": "Hurtigruten Ferry / Cruise",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-norway-arctic-energy",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "스발바르 동물·피오르·빙하 관광 경관으로 기사 속 북극 에너지 개발·감시 현장과 직접 연결 부족",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Svitjordbreen_on_Svalbard_calving.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svitjordbreen_on_Svalbard_calving.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svitjordbreen_on_Svalbard_calving.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Hammerfest_kraftverk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hammerfest_kraftverk.jpg",
+        "author": "PeltonMan",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2018년 7월 노르웨이 북부 함메르페스트의 수력발전 시설과 에너지 체험관 건물이에요. 지역에서 물의 힘을 이용해 온 실제 시설로, 이 사진만으로 가스 시설에 공급되는 전기의 출처를 단정하지는 않아요.",
+        "sourceDescription": "Hammerfest kraftverk",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-iceland-ice-future",

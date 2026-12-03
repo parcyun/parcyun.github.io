@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:34:16.882Z",
+  "updatedAt": "2026-12-03T05:40:33.737Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -19750,69 +19750,69 @@
       "curriculumAlignment": "2022 사회과 [6사12-02]: 지구촌의 평화·발전 위협과 지속 가능한 미래를 위한 개인·국가·국제기구·시민사회의 대응을 살펴봐요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/bf75948b79ccc785.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/bf75948b79ccc785.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harbor_seal_(Phoca_vitulina)_at_Magdalen_fjord,_Svalbard_(1).jpg",
-          "author": "AWeith",
+          "imageUrl": "/geoweb-issues/photos/e123e02eab67dc9b.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e123e02eab67dc9b.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:00919_NOR_Hammerfest_Melkoya_LNG_Terminal_day_V-P.jpg",
+          "author": "Virtual-Pano",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "2015년 노르웨이 스발바르 마그달렌 피오르의 점박이물범 자료사진이에요. 북극 해양 생태계의 배경을 보여 줘요.",
+          "caption": "2022년 8월 노르웨이 북부 함메르페스트 인근 멜쾨위아의 액화천연가스 시설이에요. 바렌츠해 스뇌비트 가스전에서 온 가스를 처리하는 실제 현장으로, 사진만으로 현재 생산량이나 오염 정도를 알 수는 없어요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Harbor_seal_%28Phoca_vitulina%29_at_Magdalen_fjord%2C_Svalbard_%281%29.jpg",
-          "width": 500,
-          "height": 281
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/00919_NOR_Hammerfest_Melkoya_LNG_Terminal_day_V-P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 540
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9e401da16e67ac20.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9e401da16e67ac20.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nathorst_Land_IMG_4027_Van_Mijenfjorden.JPG",
-          "author": "Bjoertvedt",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "caption": "2012년 스발바르 반마이엔피오르와 주변 산지를 촬영한 자료사진이에요.",
-          "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Nathorst_Land_IMG_4027_Van_Mijenfjorden.JPG",
-          "width": 500,
-          "height": 215
-        },
-        {
-          "imageUrl": "/geoweb-issues/photos/83c5180647cc4462.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/83c5180647cc4462.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassenfjorden.jpg",
-          "author": "M.Buschmann",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "caption": "2008년 스발바르 사센피오르의 얼음과 산지를 담은 자료사진이에요.",
-          "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Sassenfjorden.jpg",
-          "width": 500,
-          "height": 307
-        },
-        {
-          "imageUrl": "/geoweb-issues/photos/437a6277ed4e9c5f.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/437a6277ed4e9c5f.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svalbard_Panoramic_View_buiobuione.jpg",
-          "author": "Buiobuione",
+          "imageUrl": "/geoweb-issues/photos/fc688917429ad607.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/fc688917429ad607.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LNG_Tanker_%22Gaslog_Saratoga%22,_Melk%C3%B8ya,_Norway.jpg",
+          "author": "JoachimKohlerBremen",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "2014년 노르웨이 스발바르의 피오르 산지를 담은 자료사진이에요. 시추 현장 사진은 아니에요.",
+          "caption": "2015년 6월 노르웨이 멜쾨위아 터미널에 정박한 액화천연가스 운반선 가스로그 새러토가예요. 북부의 가스 생산과 수송이 연결되는 실제 현장이며 올해 수출량을 보여 주는 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Svalbard_Panoramic_View_buiobuione.jpg",
-          "width": 500,
-          "height": 333
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/LNG_Tanker_%22Gaslog_Saratoga%22%2C_Melk%C3%B8ya%2C_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 540
         },
         {
-          "imageUrl": "/geoweb-issues/photos/bd45d5c4612b6a28.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/bd45d5c4612b6a28.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Svitjordbreen_on_Svalbard_calving.jpg",
-          "author": "AWeith",
+          "imageUrl": "/geoweb-issues/photos/a7d186d9cc473cd8.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/a7d186d9cc473cd8.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg",
+          "author": "Virtual-Pano",
           "license": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "2015년 스발바르 스비트요르드브렌 빙하 전면의 얼음이 떨어지는 장면이에요. 개별 사건을 특정 시추 사업의 결과로 설명하지 않아요.",
+          "caption": "2022년 8월 해 질 무렵의 멜쾨위아 가스 처리 시설과 운반선 아크틱 디스커버러예요. 노르웨이 북부의 실제 에너지 시설을 촬영한 과거 사진이며 특정 사고나 환경 피해 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Svitjordbreen_on_Svalbard_calving.jpg",
-          "width": 500,
-          "height": 281
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/07647_NOR_Hammerfest_Melkoya_LNG_Terminal_V-P.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "imageUrl": "/geoweb-issues/photos/15ee39a2c7c66e5e.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/15ee39a2c7c66e5e.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wind_turbines_near_Hav%C3%B8ysund.jpg",
+          "author": "Larry Lamsa",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2015년 10월 노르웨이 북부 핀마르크 하뵈위가블렌의 풍력발전 시설이에요. 화석연료와 다른 전력 공급 방법을 살펴보는 실제 지역 자료사진이며 현재의 풍력터빈 수나 발전량을 뜻하지는 않아요.",
+          "usable": true,
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Wind_turbines_near_Hav%C3%B8ysund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 540
+        },
+        {
+          "imageUrl": "/geoweb-issues/photos/d47e293af3e8a399.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/d47e293af3e8a399.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hammerfest_kraftverk.jpg",
+          "author": "PeltonMan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2018년 7월 노르웨이 북부 함메르페스트의 수력발전 시설과 에너지 체험관 건물이에요. 지역에서 물의 힘을 이용해 온 실제 시설로, 이 사진만으로 가스 시설에 공급되는 전기의 출처를 단정하지는 않아요.",
+          "usable": true,
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Hammerfest_kraftverk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         }
       ],
       "infographics": [

@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 317,
+  "replacementsReviewed": 320,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 18,
+  "remainingReplacementTargets": 15,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -8892,20 +8892,40 @@
     {
       "articleId": "ea-2026-colombia-migrant-rights",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "반대 방향으로 이동한 콜롬비아 귀환민 또는 방글라데시 캠프로 기사 당사자·지역과 불일치",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/2015_Venezuela%E2%80%93Colombia_migrant_crisis_1.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Venezuela%E2%80%93Colombia_migrant_crisis_1.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Venezuela%E2%80%93Colombia_migrant_crisis_1.jpg",
+      "replacement": {
+        "originalImageUrl": "https://live.staticflickr.com/7807/32279598477_7d8a248891_o.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vice_President_Pence%27s_Trip_to_Colombia_(32279598477).jpg",
+        "author": "D. Myles Cullen / The White House / 크기 조정",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2019년 2월 25일 콜롬비아 보고타에서 베네수엘라 이주민들이 당시 미국 부통령 일행과 만나는 모습이에요. 이주민의 상황을 살피던 과거 방문 사진이며, 이번 기사 속 단속·추방 현장은 아니에요.",
+        "sourceDescription": "2019년 2월 25일 콜롬비아 보고타에서 베네수엘라 이주민들이 당시 미국 부통령 일행과 만나는 모습이에요. 이주민의 상황을 살피던 과거 방문 사진이며, 이번 기사 속 단속·추방 현장은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-colombia-migrant-rights",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "반대 방향으로 이동한 콜롬비아 귀환민 또는 방글라데시 캠프로 기사 당사자·지역과 불일치",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/2015_Venezuela%E2%80%93Colombia_migrant_crisis_2.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Venezuela%E2%80%93Colombia_migrant_crisis_2.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Venezuela%E2%80%93Colombia_migrant_crisis_2.jpg",
+      "replacement": {
+        "originalImageUrl": "https://civil-protection-humanitarian-aid.ec.europa.eu/sites/default/files/styles/embed_large/public/2022-10/Love%20in%20the%20time%20of%20the%20Venezuelan%20migration%20crisis%2002.jpg?itok=rHd6LfKs",
+        "sourceUrl": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/stories/love-time-venezuelan-migration-crisis_en",
+        "author": "© European Union, 2021 / Nadége Mazars / 크기 조정",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "caption": "콜롬비아의 베네수엘라 이주민 문제를 설명하며 EU가 공개한 임시 거처 사진이에요. 지붕 아래 여러 텐트가 놓인 생활 공간을 보여 줘요. 2021년 자료이며 이번 기사 속 단속 현장은 아니에요.",
+        "sourceDescription": "콜롬비아의 베네수엘라 이주민 문제를 설명하며 EU가 공개한 임시 거처 사진이에요. 지붕 아래 여러 텐트가 놓인 생활 공간을 보여 줘요. 2021년 자료이며 이번 기사 속 단속 현장은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-colombia-migrant-rights",
@@ -8952,11 +8972,21 @@
     {
       "articleId": "ea-2026-colombia-migrant-rights",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "반대 방향으로 이동한 콜롬비아 귀환민 또는 방글라데시 캠프로 기사 당사자·지역과 불일치",
       "visualSheet": "contact-22.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4575/24442132598_1f9e11a8fe_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24442132598"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24442132598",
+      "replacement": {
+        "originalImageUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1908/5701147/1000w_q95.jpg",
+        "sourceUrl": "https://www.dvidshub.net/image/5701147/comfort-visits-colombia",
+        "author": "Jordan R. Bair / U.S. Navy, DVIDS 5701147 / 크기 조정. The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2019년 8월 24일 콜롬비아 산타마르타 임시 진료소에서 의료진이 환자를 살피고 있어요. 베네수엘라 이주민 증가로 커진 의료 수요를 돕던 활동이에요. 사진 속 환자의 국적은 확인되지 않았으며 이번 기사 속 진료 장면은 아니에요.",
+        "sourceDescription": "2019년 8월 24일 콜롬비아 산타마르타 임시 진료소에서 의료진이 환자를 살피고 있어요. 베네수엘라 이주민 증가로 커진 의료 수요를 돕던 활동이에요. 사진 속 환자의 국적은 확인되지 않았으며 이번 기사 속 진료 장면은 아니에요.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-mexico-coast",

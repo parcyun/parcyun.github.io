@@ -15,3 +15,5 @@ export const listIssueComments=(issue,sort,cursor,signal)=>request(`/api/issues/
 export async function postIssueComment(issue,text,requestId){const identity=await window.psGameCommentCredentials?.();if(!identity?.idToken)throw Error('로그인하거나 브라우저 프로필을 만들어 주세요.');return request(`/api/issues/${issue}/comments`,{body:{text,requestId,identity},idToken:identity.idToken});}
 export async function likeIssueComment(issue,id,active){await ensureCommentVisitor();return request(`/api/issues/${issue}/comments/${id}/like`,{body:{active}});}
 export const sortIssueComments=(rows,sort)=>[...rows].sort((a,b)=>(sort==='popular'?b.likes-a.likes:0)||b.createdAt-a.createdAt||b.id.localeCompare(a.id));
+
+export async function deleteIssueComment(issue,id){const identity=await window.psGameCommentCredentials?.();if(!identity?.idToken)throw Error('계정 상태를 확인해 주세요.');return request(`/api/issues/${issue}/comments/${id}/delete`,{body:{},idToken:identity.idToken});}

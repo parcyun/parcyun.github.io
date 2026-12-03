@@ -4,7 +4,7 @@ body.geoweb-page .gl-app{--geo-glass:var(--geoweb-surface);--geo-glass-border:va
 body.geoweb-page :is(
  dialog,.floaty,.legend,.geo-issue-key,.geo-issue-mode-pill,.geo-issue-reader,.info-card,.country-search-panel,.system-popover,
  .geo-issue-card,.geo-issue-material,.geo-issue-material figcaption,
- .geo-issue-carousel>article,.geo-issue-account-required,.geo-comment-list>li,
+ .geo-issue-carousel>article,.geo-issue-account-required,
  .daynight-ctl,.projseg,.info,.sat-busy,.guide-card,.ts-popup-card,.update-story-card,
  .geo-mobile-dock,.geo-mobile-surface,.gg-menu,.gg-hud,.gg-country,.gg-formula,
  .gg-media-error,.gg-ranking-scroll th,.gg-summary>div,.gg-answer form,
@@ -29,3 +29,6 @@ body.geoweb-page .geo-issue-photo-track img{background:transparent}
 
 /* Keep dismissal above nested backdrop-filter stacking contexts. */
 body.geoweb-page .geo-issue-reader>.geo-issue-close{z-index:2}
+
+body.geoweb-page .geo-comment-list>li{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.geo-comment-delete{display:flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border:1px solid #ff62665c;border-radius:18px;background:#ef444416;color:#ff6c72;cursor:pointer}.geo-comment-delete:disabled{opacity:.5}

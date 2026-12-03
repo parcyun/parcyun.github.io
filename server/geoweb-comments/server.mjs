@@ -4,7 +4,7 @@ import {initializeApp,applicationDefault} from 'firebase-admin/app';
 import {getFirestore} from 'firebase-admin/firestore';
 import {getAuth} from 'firebase-admin/auth';
 import {validateIssueComment} from './moderation.mjs';
-import {commentIdentity} from './identity.mjs';
+import {commentIdentity,canDeleteIssueComment} from './identity.mjs';
 import {createCommentStore} from './store.mjs';
 const app=initializeApp({credential:applicationDefault(),projectId:process.env.GOOGLE_CLOUD_PROJECT||'parcyun'}),db=getFirestore(app),auth=getAuth(app),store=createCommentStore(db);
 const ids=new Set(JSON.parse(await readFile(new URL('./article-ids.json',import.meta.url))));
@@ -16,9 +16,10 @@ http.createServer(async(req,res)=>{try{
  const url=new URL(req.url,'http://local');if(url.pathname==='/health')return json(res,200,{ok:true,storage:'firestore'});
  const address=String(req.headers['x-forwarded-for']||req.socket.remoteAddress).slice(-100),now=Date.now();let rate=rates.get(address);if(!rate||now-rate.start>60000){rate={start:now,n:0};rates.set(address,rate);}if(req.method==='POST'&&++rate.n>600)return json(res,429,{error:'잠시 뒤 다시 이용해 주세요.'});if(rates.size>5000)for(const [key,value]of rates)if(now-value.start>60000)rates.delete(key);
  if(url.pathname==='/api/visitors'&&req.method==='POST')return json(res,201,{token:await store.visitor()});
- const match=url.pathname.match(/^\/api\/issues\/([a-z0-9-]+)\/comments(?:\/([a-f0-9-]{36})\/like)?$/);if(!match||!ids.has(match[1]))return json(res,404,{error:'문제를 찾지 못했어요.'});const issue=match[1];
+ const match=url.pathname.match(/^\/api\/issues\/([a-z0-9-]+)\/comments(?:\/([a-f0-9-]{36})\/(like|delete))?$/);if(!match||!ids.has(match[1]))return json(res,404,{error:'문제를 찾지 못했어요.'});const issue=match[1];
  if(req.method==='GET'&&!match[2]){const sort=url.searchParams.get('sort')==='newest'?'newest':'popular',cursor=url.searchParams.get('cursor');if(cursor&&!/^[a-f0-9-]{36}$/.test(cursor))return json(res,400,{error:'목록을 다시 불러와 주세요.'});return json(res,200,await store.list(issue,{sort,cursor,visitor:req.headers['x-visitor-token']}));}
  if(req.method!=='POST')return json(res,405,{error:'지원하지 않는 요청이에요.'});const input=await body(req);
+ if(match[2]&&match[3]==='delete'){const token=req.headers.authorization?.replace(/^Bearer /,'');let decoded;try{decoded=await auth.verifyIdToken(token||'');}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}if(!canDeleteIssueComment(decoded))return json(res,403,{error:'댓글 삭제 권한이 없어요.'});await store.remove(issue,match[2]);return json(res,200,{deleted:true});}
  if(match[2]){if(typeof input.active!=='boolean')return json(res,400,{error:'좋아요 상태를 확인해 주세요.'});return json(res,200,await store.like(issue,match[2],req.headers['x-visitor-token'],input.active));}
  const token=req.headers.authorization?.replace(/^Bearer /,'');if(!token)return json(res,401,{error:'로그인하거나 브라우저 프로필을 만들어 주세요.'});let decoded;try{decoded=await auth.verifyIdToken(token);}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
  if(typeof input.text!=='string')return json(res,400,{error:'댓글을 확인해 주세요.'});const text=String(input.text||'').normalize('NFKC').trim(),error=validateIssueComment(text);if(error)return json(res,400,{error});if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))return json(res,400,{error:'등록 요청을 다시 보내 주세요.'});let profile={};if(decoded.firebase?.sign_in_provider==='google.com'){const snap=await db.doc('profiles/'+decoded.uid).get();profile=snap.data()||{};}const identity=commentIdentity(decoded,input.identity||{},profile);return json(res,201,{comment:await store.add(issue,identity,text,input.requestId)});

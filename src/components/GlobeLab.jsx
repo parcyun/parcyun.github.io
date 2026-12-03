@@ -1216,7 +1216,7 @@ export default function GlobeLab(){
         <button className={view==='globe'?'on':''} onClick={()=>setView('globe')}>{T.globe}</button>
       </div>
       <div className={'controls'+(guide?' guide-lift':'')}>
-        {view==='globe' && <button className={'ctrl northup'+(issuesEnabled||northUp?' on':'')} disabled={issuesEnabled} aria-label={T.northUp} title={T.northUp} onClick={()=>setNorthUp(v=>!v)}><span key={issuesEnabled||northUp?'on':'off'} className="nu-glyph">N</span></button>}
+        {<button className={'ctrl northup'+(issuesEnabled||northUp?' on':'')} disabled={issuesEnabled} aria-label={T.northUp} title={T.northUp} onClick={()=>{if(view!=='globe'){setView('globe');setNorthUp(true);}else setNorthUp(v=>!v);}}><span key={issuesEnabled||northUp?'on':'off'} className="nu-glyph">N</span></button>}
         <button className="ctrl game-entry" disabled={!gamePools||gameWipe} onClick={enterGame}>게임 모드</button>
         <button className="ctrl geo-sound" data-music-toggle aria-pressed={musicEnabled} onClick={toggleMusic}>SOUND {musicEnabled?"ON":"OFF"}</button>
         <button className="ctrl" aria-label={T.zoomIn} onClick={()=>api.current.dolly&&api.current.dolly(0.8)}>+</button>

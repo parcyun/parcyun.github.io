@@ -16,3 +16,5 @@ export function commentIdentity(decoded,input,profile={}){
 }
 export const rankKey=(likes,createdAt)=>String(likes).padStart(10,'0')+':'+String(createdAt).padStart(13,'0');
 export const publicComment=(id,data,liked=false)=>({id,text:data.text,author:data.author,createdAt:data.createdAt,likes:data.likes,liked});
+
+export const canDeleteIssueComment=decoded=>decoded?.uid==='HfR0sV3bsBQ98I71IkNlxJ2R70z2'&&decoded.firebase?.sign_in_provider==='google.com';

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:16:38.012Z",
+  "updatedAt": "2026-12-03T08:26:25.213Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -21808,17 +21808,17 @@
           "height": 640
         },
         {
-          "imageUrl": "/geoweb-issues/photos/47e3678ee18da8b5.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/47e3678ee18da8b5.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubert-H-Humphrey-Building-Marcel-Breuer-and-Herbert-Beckhard-Independence-Avenue-Washington-DC-Apr-2014.jpg",
-          "author": "Gunnar Klack",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "2014년 미국 워싱턴 보건복지부 험프리 청사의 자료사진이에요. 이번 탈퇴 발표 장면을 담은 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/780935d4403787c0.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/780935d4403787c0.webp",
+          "sourceUrl": "https://www.flickr.com/photos/41916075@N06/5726674769",
+          "author": "Eric Bridiers / United States Mission Geneva",
+          "license": "CC BY-ND 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nd/2.0/",
+          "caption": "2011년 5월 16일 스위스 제네바 세계보건총회에서 미국 보건복지부 장관 캐슬린 시벨리어스가 발언해요. 미국이 국제 보건 협의에 참여한 실제 과거 기록이며, 2026년 WHO 탈퇴 발표 장면은 아니에요. 원제: Secretary Sebelius Addresses WHA.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Hubert-H-Humphrey-Building-Marcel-Breuer-and-Herbert-Beckhard-Independence-Avenue-Washington-DC-Apr-2014.jpg",
-          "width": 500,
-          "height": 270
+          "originalImageUrl": "https://live.staticflickr.com/5107/5726674769_37c7813caa_b.jpg",
+          "width": 1024,
+          "height": 683
         },
         {
           "imageUrl": "/geoweb-issues/photos/e39fa054d1d35003.webp",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:17:05.145Z",
+  "updatedAt": "2026-12-03T11:23:03.756Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -9140,17 +9140,17 @@
           "height": 640
         },
         {
-          "imageUrl": "/geoweb-issues/photos/e586df0a760f39d0.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/e586df0a760f39d0.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beach_plastic_pollution.jpg",
-          "author": "David Abrahams",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "caption": "해변의 플라스틱 쓰레기를 보여 주는 자료사진이에요. 이번 피지·인도양 연구에서 직접 채집한 플라스틱 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/7ad256895c62db10.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/7ad256895c62db10.webp",
+          "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0215829",
+          "author": "Won-Kyung Lee 외 / PLOS ONE 14(4), e0215829 (2019), Figure 1 / 원본 추출·크기 조정",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "caption": "북피지분지의 열수분출공 주변에 고둥·홍합·게 등이 모여 있는 실제 조사 사진이에요. 왼쪽 위에는 여러 조사 해역을 나타낸 지도가 있어요. 2019년 논문의 자료이며, 사진만으로 미세플라스틱을 확인할 수 있는 것은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Beach_plastic_pollution.jpg",
-          "width": 720,
-          "height": 960
+          "originalImageUrl": "https://doi.org/10.1371/journal.pone.0215829.g001",
+          "width": 960,
+          "height": 613
         },
         {
           "imageUrl": "/geoweb-issues/photos/23e8185155bc6ef5.webp",

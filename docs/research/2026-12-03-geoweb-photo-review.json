@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 267,
+  "replacementsReviewed": 272,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 68,
+  "remainingReplacementTargets": 63,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2258,47 +2258,97 @@
     {
       "articleId": "am-ir-peace-talks",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 전쟁 중단 협상과 다른 과거 핵 협상·미중 회동·유엔 연설·일반 시가지",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/EU_ministers_in_Iran_for_nuclear_talks%2C_21_October_2003.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=26425416"
+      "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=26425416",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Shehbaz_Sharif_met_with_the_head_of_the_Iranian_delegation_%22Minab_168%22_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shehbaz_Sharif_met_with_the_head_of_the_Iranian_delegation_%22Minab_168%22_1.jpg",
+        "author": "Hamed Malekpour / Mehr News Agency",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 4월 11일 파키스탄 이슬라마바드에서 이란 대표단과 셰바즈 샤리프 파키스탄 총리가 만나고 있어요. 해당 협상과 연결된 실제 회담 사진이며, 미국과 이란의 최종 합의나 휴전 실천을 증명하는 장면은 아니에요.",
+        "sourceDescription": "Translation of original description: Pakistani Prime Minister Shehbaz Sharif and Speaker of the Islamic Consultative Assembly Mohammad Baqir Qalibaf met on Saturday evening, April 11. The meeting took place on the sidelines of the presence of the Iranian delegation of \"Minab 168\" in Islamabad.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-peace-talks",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 전쟁 중단 협상과 다른 과거 핵 협상·미중 회동·유엔 연설·일반 시가지",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7576/15750905579_937bb7a11e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/37229024@N08/15750905579"
+      "sourceUrl": "https://www.flickr.com/photos/37229024@N08/15750905579",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sidelines_of_Islamabad_Talks_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidelines_of_Islamabad_Talks_10.jpg",
+        "author": "Hamed Malekpour / Mehr News Agency",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 4월 11일 공개된 이슬라마바드 협상 현장의 건물이에요. 미국·파키스탄·이란 국기와 2026년 4월 협상 안내판이 보이는 실제 현장 자료예요.",
+        "sourceDescription": "Translation of original description: The Iran-US talks will be held in Islamabad, Pakistan, in the presence of the Iranian delegation of MINAB 168 headed by Dr. Mohammad Baqer Qalibaf, the Speaker of the Islamic Consultative Assembly, and the US delegation led by US Vice President J.D. Vance in Islamabad, Pakistan.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-peace-talks",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 전쟁 중단 협상과 다른 과거 핵 협상·미중 회동·유엔 연설·일반 시가지",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7507/15935087991_fd4da39639_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/37229024@N08/15935087991"
+      "sourceUrl": "https://www.flickr.com/photos/37229024@N08/15935087991",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Shehbaz_Sharif_met_with_the_head_of_the_Iranian_delegation_%22Minab_168%22_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shehbaz_Sharif_met_with_the_head_of_the_Iranian_delegation_%22Minab_168%22_5.jpg",
+        "author": "Hamed Malekpour / Mehr News Agency",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 4월 11일 이슬라마바드에서 이란 의회 의장 모하마드바게르 갈리바프와 파키스탄 총리 셰바즈 샤리프가 대화해요. 파키스탄이 중재하는 과정에서 이뤄진 실제 양측 만남을 기록했어요.",
+        "sourceDescription": "Translation of original description: Pakistani Prime Minister Shehbaz Sharif and Speaker of the Islamic Consultative Assembly Mohammad Baqir Qalibaf met on Saturday evening, April 11. The meeting took place on the sidelines of the presence of the Iranian delegation of \"Minab 168\" in Islamabad.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-peace-talks",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 전쟁 중단 협상과 다른 과거 핵 협상·미중 회동·유엔 연설·일반 시가지",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1941/44912226041_ffb7412e0d_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/148748355@N05/44912226041"
+      "sourceUrl": "https://www.flickr.com/photos/148748355@N05/44912226041",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sidelines_of_Islamabad_Talks_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidelines_of_Islamabad_Talks_5.jpg",
+        "author": "Hamed Malekpour / Mehr News Agency",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 4월 11일 공개된 이슬라마바드 협상 주변의 취재 공간이에요. 협상 표지 앞에서 사람들이 오가며 소식을 기다리는 모습을 살펴봐요.",
+        "sourceDescription": "Translation of original description: The Iran-US talks will be held in Islamabad, Pakistan, in the presence of the Iranian delegation of MINAB 168 headed by Dr. Mohammad Baqer Qalibaf, the Speaker of the Islamic Consultative Assembly, and the US delegation led by US Vice President J.D. Vance in Islamabad, Pakistan.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-peace-talks",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "기사의 전쟁 중단 협상과 다른 과거 핵 협상·미중 회동·유엔 연설·일반 시가지",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3923/14377768237_002c79fdbd_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/44093058@N06/14377768237"
+      "sourceUrl": "https://www.flickr.com/photos/44093058@N06/14377768237",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sidelines_of_Islamabad_Talks_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sidelines_of_Islamabad_Talks_12.jpg",
+        "author": "Hamed Malekpour / Mehr News Agency",
+        "license": "by 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "caption": "2026년 4월 11일 공개된 이슬라마바드 협상 취재 공간이에요. 방송과 촬영에 쓰는 카메라·조명과 협상 표지를 함께 볼 수 있어요.",
+        "sourceDescription": "Translation of original description: The Iran-US talks will be held in Islamabad, Pakistan, in the presence of the Iranian delegation of MINAB 168 headed by Dr. Mohammad Baqer Qalibaf, the Speaker of the Islamic Consultative Assembly, and the US delegation led by US Vice President J.D. Vance in Islamabad, Pakistan.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-ir-energy-infrastructure",

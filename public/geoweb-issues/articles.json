@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:49:55.421Z",
+  "updatedAt": "2026-12-03T09:58:45.512Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -19106,17 +19106,17 @@
           "height": 720
         },
         {
-          "imageUrl": "/geoweb-issues/photos/7230e26ce5944df5.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/7230e26ce5944df5.webp",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_(Lyon),_mai_2019.jpg",
-          "author": "Benoît Prieur",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "caption": "2019년 프랑스 리옹 론강의 과거 자료사진이에요. 실제 PFAS 검사 결과나 처리시설을 보여 주는 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/50406c8baa2f01a1.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/50406c8baa2f01a1.webp",
+          "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_31TFL_20250811_1_L2A",
+          "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2025)",
+          "license": "Copernicus 출처 표시",
+          "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+          "caption": "2025년 8월 11일 프랑스 피에르베니트 아르케마 공장과 론강 주변을 관측했어요. 환경당국이 PFAS 관리를 조사한 실제 현장의 위치와 주변 물길을 살펴볼 수 있어요. 오염의 농도나 범위는 이 사진이 아니라 검사 자료로 확인해요.",
           "usable": true,
-          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_%28Lyon%29%2C_mai_2019.jpg",
-          "width": 500,
-          "height": 375
+          "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/31/T/FL/2025/8/S2A_31TFL_20250811_1_L2A/TCI.tif#review-region=50406c8baa2f01a1",
+          "width": 321,
+          "height": 407
         }
       ],
       "infographics": [

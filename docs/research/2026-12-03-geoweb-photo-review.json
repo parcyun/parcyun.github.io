@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 305,
+  "replacementsReviewed": 306,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 30,
+  "remainingReplacementTargets": 29,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -8417,11 +8417,21 @@
     {
       "articleId": "ea-2026-france-pfas",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "눈에 보이는 나무·쓰레기 오염 또는 일반 도시·강변으로 PFAS 검사·배출·처리 현장이 아님",
       "visualSheet": "contact-21.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_%28Lyon%29%2C_mai_2019.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_(Lyon),_mai_2019.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vue_du_Rh%C3%B4ne_depuis_le_Pont_Wilson_(Lyon),_mai_2019.jpg",
+      "replacement": {
+        "originalImageUrl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/31/T/FL/2025/8/S2A_31TFL_20250811_1_L2A/TCI.tif",
+        "sourceUrl": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_31TFL_20250811_1_L2A",
+        "author": "European Union / Copernicus Sentinel-2 / Contains modified Copernicus Sentinel data (2025)",
+        "license": "Copernicus 출처 표시",
+        "licenseUrl": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "caption": "2025년 8월 11일 프랑스 피에르베니트 아르케마 공장과 론강 주변을 관측했어요. 환경당국이 PFAS 관리를 조사한 실제 현장의 위치와 주변 물길을 살펴볼 수 있어요. 오염의 농도나 범위는 이 사진이 아니라 검사 자료로 확인해요.",
+        "sourceDescription": "S2A_31TFL_20250811_1_L2A Pierre-Benite actualfacilityandRhone",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-greece-sea-protection",

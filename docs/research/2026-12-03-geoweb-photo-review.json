@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 280,
+  "replacementsReviewed": 282,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 55,
+  "remainingReplacementTargets": 53,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -5519,20 +5519,40 @@
     {
       "articleId": "ao-2026-vn-rice",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "메콩강 기후적응 실증 지역으로 확인되지 않은 일반 논·북부 산지 논 사진",
       "visualSheet": "contact-14.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7025/6741295445_f383be7a10_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/66770481@N02/6741295445"
+      "sourceUrl": "https://www.flickr.com/photos/66770481@N02/6741295445",
+      "replacement": {
+        "originalImageUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+        "sourceUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+        "author": "World Bank Task Team / World Bank (KWPF 10-year Annual Report, 2024, p.60)",
+        "license": "CC BY 3.0 igo",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "caption": "세계은행의 2024년 보고서에 실린 물 절약 벼농사 시범사업의 논이에요. 통신 장비와 태양광판을 이용해 논의 정보를 주고받아요. 베트남 등에서 진행한 과거 시범사업의 자료로, 이번 새 사업의 성과를 보여 주는 사진은 아니에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-vn-rice",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "메콩강 기후적응 실증 지역으로 확인되지 않은 일반 논·북부 산지 논 사진",
       "visualSheet": "contact-14.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2821/13797660425_9650f716ae_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/57669526@N04/13797660425"
+      "sourceUrl": "https://www.flickr.com/photos/57669526@N04/13797660425",
+      "replacement": {
+        "originalImageUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+        "sourceUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+        "author": "World Bank Task Team / World Bank (KWPF 10-year Annual Report, 2024, p.60)",
+        "license": "CC BY 3.0 igo",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+        "caption": "세계은행의 2024년 보고서에 실린 베트남의 물 절약 벼농사 시험 구역이에요. 논에 시험 안내판과 장비가 놓여 있어요. 농민과 함께 물 관리 방법을 시험한 과거 사업 자료이며, 이번 새 사업에서 온실가스가 얼마나 줄었는지 증명하는 사진은 아니에요.",
+        "sourceDescription": "",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-mn-dust",

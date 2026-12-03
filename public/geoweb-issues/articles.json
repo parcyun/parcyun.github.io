@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:37:17.008Z",
+  "updatedAt": "2026-12-03T08:48:01.451Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -12884,30 +12884,30 @@
           "height": 679
         },
         {
-          "imageUrl": "/geoweb-issues/photos/c12c26da7b45c71b.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/c12c26da7b45c71b.webp",
-          "sourceUrl": "https://www.flickr.com/photos/66770481@N02/6741295445",
-          "author": "CECAR - Climate and Ecosystems Change Adaptation R",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "베트남의 물이 찬 논이에요. 자료사진이며 이번 사업의 관개 방식을 직접 비교한 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/67f8656913efb3ed.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/67f8656913efb3ed.webp",
+          "sourceUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+          "author": "World Bank Task Team / World Bank (KWPF 10-year Annual Report, 2024, p.60)",
+          "license": "CC BY 3.0 igo",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+          "caption": "세계은행의 2024년 보고서에 실린 물 절약 벼농사 시범사업의 논이에요. 통신 장비와 태양광판을 이용해 논의 정보를 주고받아요. 베트남 등에서 진행한 과거 시범사업의 자료로, 이번 새 사업의 성과를 보여 주는 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7025/6741295445_f383be7a10_b.jpg",
-          "width": 1023,
-          "height": 680
+          "originalImageUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page60-sensor",
+          "width": 322,
+          "height": 329
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9237dd00c3e18b86.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9237dd00c3e18b86.webp",
-          "sourceUrl": "https://www.flickr.com/photos/57669526@N04/13797660425",
-          "author": "Dai Luo",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "베트남의 푸른 벼가 자라는 논이에요. 자료사진이며 이번 사업의 성과를 입증하는 사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/76699b63822bbc3f.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/76699b63822bbc3f.webp",
+          "sourceUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page=60",
+          "author": "World Bank Task Team / World Bank (KWPF 10-year Annual Report, 2024, p.60)",
+          "license": "CC BY 3.0 igo",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/igo/",
+          "caption": "세계은행의 2024년 보고서에 실린 베트남의 물 절약 벼농사 시험 구역이에요. 논에 시험 안내판과 장비가 놓여 있어요. 농민과 함께 물 관리 방법을 시험한 과거 사업 자료이며, 이번 새 사업에서 온실가스가 얼마나 줄었는지 증명하는 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2821/13797660425_9650f716ae_b.jpg",
-          "width": 1023,
-          "height": 681
+          "originalImageUrl": "https://thedocs.worldbank.org/en/doc/acf5d8bcce6f4d80c6a47166404b2881-0060052024/original/KWPF-Annual-Report-FY24-Final-Digital.pdf#page60-plot",
+          "width": 324,
+          "height": 327
         }
       ],
       "infographics": [

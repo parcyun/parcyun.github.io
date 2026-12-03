@@ -453,6 +453,13 @@ export default function GlobeLab(){
   };
 
   useEffect(()=>{const node=toolsRef.current;if(!node)return;const observer=new ResizeObserver(()=>{const width=node.getBoundingClientRect().width;if(width>0)node.closest('.gl-app')?.style.setProperty('--geo-tools-width',`${width}px`);});observer.observe(node);return()=>observer.disconnect();},[]);
+  useEffect(()=>{
+    const root=toolsRef.current?.closest('.gl-app');if(!root)return;
+    const resize=new ResizeObserver(entries=>{for(const entry of entries)root.style.setProperty('--geo-footer-actions-h',`${entry.target.getBoundingClientRect().height}px`);});
+    const attach=()=>{const actions=document.querySelector('.ps-service-actions');if(!actions)return false;resize.observe(actions);return true;};
+    const pending=new MutationObserver(()=>{if(attach())pending.disconnect();});if(!attach())pending.observe(document.body,{childList:true,subtree:true});
+    return()=>{pending.disconnect();resize.disconnect();};
+  },[]);
   const [lang,setLang]=useState('ko'); // #10 언어 토글(한국어/영어)
   useLayoutEffect(()=>{
     const node=toolsRef.current;if(!node)return;
@@ -1284,7 +1291,7 @@ export default function GlobeLab(){
         .title{font-size:19px;font-weight:600;letter-spacing:-.01em;margin-top:3px}.title .en{font-family:var(--font-en);color:var(--text-2);font-weight:300;font-size:13px;margin-left:8px}
         .floaty{z-index:30}
         .tools-fixed{box-sizing:border-box;overflow:hidden;position:fixed;left:20px;top:64px;z-index:31}
-        .right-stack{position:fixed;right:20px;top:64px;z-index:30;display:flex;flex-direction:column;gap:10px;align-items:stretch;width:340px;max-width:calc(100vw - 40px)}
+        .right-stack{position:fixed;right:20px;top:64px;z-index:30;display:flex;flex-direction:column;gap:10px;align-items:stretch;width:340px;max-width:calc(100vw - 40px);max-height:max(0px,calc(100dvh - 64px - var(--ps-footer-h,0px) - var(--ps-brand-h,30px) - max(var(--ps-visits-h,32px),var(--geo-footer-actions-h,100px)) - 30px - env(safe-area-inset-bottom,0px)));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:none}.right-stack::-webkit-scrollbar{display:none}.right-stack>*{flex-shrink:0}
         .drag-grip{display:flex;flex-direction:column;align-items:center;gap:2px;opacity:.4;transition:opacity .2s;flex-shrink:0}
         .floaty:hover .drag-grip{opacity:.7}.drag-grip span{width:22px;height:2px;border-radius:2px;background:var(--text-2)}
         .floaty-head{display:flex;align-items:center;gap:8px;padding:2px 2px 8px;margin:-3px -4px 0;cursor:pointer;user-select:none}

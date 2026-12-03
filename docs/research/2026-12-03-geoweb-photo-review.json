@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 199,
+  "replacementsReviewed": 204,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 136,
+  "remainingReplacementTargets": 131,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -6473,47 +6473,97 @@
     {
       "articleId": "ea-2026-venezuela-health-recovery",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 병원 표지·건물·종양 진료 구역으로 재난 대응·응급 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Calle_Hospital_UCV_Caracas%2C_Venezuela_Septiembre_2023_%283%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_Hospital_UCV_Caracas,_Venezuela_Septiembre_2023_(3).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_Hospital_UCV_Caracas,_Venezuela_Septiembre_2023_(3).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Misi%C3%B3n_Humanitaria_de_el_Salvador_salvador_en_Catia_La_Mar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Misi%C3%B3n_Humanitaria_de_el_Salvador_salvador_en_Catia_La_Mar.jpg",
+        "author": "RatUnderground",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2026년 7월 베네수엘라 카티아라말 플라야그란데 거리에 설치된 엘살바도르의 야전병원이에요. 지진 뒤 의료 지원 현장을 촬영한 실제 사진으로, 일반 병원 건물 사진과 구분해요.",
+        "sourceDescription": "Hospital de campaña de el Salvador en Av Playa Grande, Catia la Mar, Edo Vargas",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-venezuela-health-recovery",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 병원 표지·건물·종양 진료 구역으로 재난 대응·응급 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Central_Hospital_of_Maracaibo.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Hospital_of_Maracaibo.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Hospital_of_Maracaibo.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/CRE_Continues_Venezuelan_Disaster_Relief_Operations_%289792555%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRE_Continues_Venezuelan_Disaster_Relief_Operations_(9792555).jpg",
+        "author": "Tech. Sgt. Devin M. Rumbaugh / U.S. Air Force",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 6월 29일 베네수엘라 시몬 볼리바르 국제공항에서 지진 피해자를 도울 야전병원 물품을 내려요. 구호단체의 의료 시설이 실제 현지에 도착한 장면이에요.",
+        "sourceDescription": "U.S. Air Force Contingency Response Element Airmen, assigned to the 621st Contingency Response Wing, help offload a Samaritan’s Purse Emergency Field Hospital for earthquake victims at Simón Bolívar International Airport, Venezuela, June 29, 2026. The CRE Airmen are assisting the Venezuelan government and aviation authorities managing tower and ground operations to help get critical supplies to the frontlines. At the direction of U.S. Southern Command, assigned U.S. military forces are supporting Department of State-led U.S. disaster assistance to the people of Venezuela in the aftermath of the June 24, 2026, earthquakes. (U.S. Air Force photo by Tech. Sgt. Devin M. Rumbaugh)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-venezuela-health-recovery",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 병원 표지·건물·종양 진료 구역으로 재난 대응·응급 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hospital_Cl%C3%ADnico_UCV_Caracas_Venezuela_julio_2024_F_%281%29.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_Cl%C3%ADnico_UCV_Caracas_Venezuela_julio_2024_F_(1).jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_Cl%C3%ADnico_UCV_Caracas_Venezuela_julio_2024_F_(1).jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/CRE_Continues_Venezuelan_Disaster_Relief_Operations_%289792557%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRE_Continues_Venezuelan_Disaster_Relief_Operations_(9792557).jpg",
+        "author": "Tech. Sgt. Devin M. Rumbaugh / U.S. Air Force",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 6월 29일 베네수엘라 시몬 볼리바르 국제공항에서 대원들이 지게차로 야전병원 물품을 트럭에 옮겨요. 의료 지원 물자를 다음 장소로 보내기 위해 준비하는 실제 구호 작업이에요.",
+        "sourceDescription": "U.S. Air Force Contingency Response Element Airmen, assigned to the 621st Contingency Response Wing, help offload a Samaritan’s Purse Emergency Field Hospital for earthquake victims at Simón Bolívar International Airport, Venezuela, June 29, 2026. The CRE Airmen are assisting the Venezuelan government and aviation authorities managing tower and ground operations to help get critical supplies to the frontlines. At the direction of U.S. Southern Command, assigned U.S. military forces are supporting Department of State-led U.S. disaster assistance to the people of Venezuela in the aftermath of the June 24, 2026, earthquakes. (U.S. Air Force photo by Tech. Sgt. Devin M. Rumbaugh)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-venezuela-health-recovery",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 병원 표지·건물·종양 진료 구역으로 재난 대응·응급 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hospital_General_Dr._Miguel_P%C3%A9rez_Carre%C3%B1o.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_General_Dr._Miguel_P%C3%A9rez_Carre%C3%B1o.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_General_Dr._Miguel_P%C3%A9rez_Carre%C3%B1o.jpg",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/CRE_Continues_Venezuelan_Disaster_Relief_Operations_%289792558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRE_Continues_Venezuelan_Disaster_Relief_Operations_(9792558).jpg",
+        "author": "Tech. Sgt. Devin M. Rumbaugh / U.S. Air Force",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 6월 29일 베네수엘라 시몬 볼리바르 국제공항에서 지진 구호 지원팀이 교대하며 업무를 확인해요. 공항 운영과 중요 물자 수송을 돕는 현지 지원팀의 실제 활동이에요.",
+        "sourceDescription": "U.S. Air Force Lt. Col. Jessica Foster, 621st Contingency Response Wing, Contingency Response Element commander, briefs the CRE during shift change at Simón Bolívar International Airport, Venezuela, June 29, 2026. The CRE Airmen are assisting the Venezuelan government and aviation authorities managing tower and ground operations to help get critical supplies to the frontlines. At the direction of U.S. Southern Command, assigned U.S. military forces are supporting Department of State-led U.S. disaster assistance to the people of Venezuela in the aftermath of the June 24, 2026, earthquakes. (U.S. Air Force photo by Tech. Sgt. Devin M. Rumbaugh)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-venezuela-health-recovery",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 병원 표지·건물·종양 진료 구역으로 재난 대응·응급 의료 현장과 직접 연결되지 않음",
       "visualSheet": "contact-19.jpg",
       "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Hospital_Periferico_de_Coche%2C_Libertador_Caracas_Venezuela.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_Periferico_de_Coche,_Libertador_Caracas_Venezuela.png"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hospital_Periferico_de_Coche,_Libertador_Caracas_Venezuela.png",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CRE_Continues_Venezuelan_Disaster_Relief_Operations_%289792561%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CRE_Continues_Venezuelan_Disaster_Relief_Operations_(9792561).jpg",
+        "author": "Tech. Sgt. Devin M. Rumbaugh / U.S. Air Force",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2026년 6월 29일 베네수엘라 시몬 볼리바르 국제공항에서 지진 구호 활동에 참여한 헬리콥터가 이륙해요. 실제 지원 작전 기록이며 사진에 환자 이송 장면이 보이는 것은 아니에요.",
+        "sourceDescription": "A U.S. Marine Corps UH-1Y Venom takes off next to an MV-22 Osprey, both with Marine Medium Tiltrotor Squadron (VMM) 365 (Reinforced), Littoral Combat Force-24, at Simón Bolívar International Airport, Venezuela, June 29, 2026. At the direction of U.S. Southern Command, assigned U.S. military forces are supporting Department of State-led U.S. disaster assistance to the people of Venezuela in the aftermath of the June 24, 2026, earthquakes. (U.S. Air Force photo by Tech. Sgt. Devin M. Rumbaugh)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ea-2026-france-water",

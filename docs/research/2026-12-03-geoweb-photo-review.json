@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 282,
+  "replacementsReviewed": 287,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 53,
+  "remainingReplacementTargets": 48,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -6445,47 +6445,97 @@
     {
       "articleId": "ao-2026-peace-2026-myanmar-asean",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "방글라데시 난민 캠프로 미얀마 국내·아세안 평화 대화 현장과 불일치",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4575/24442132598_1f9e11a8fe_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24442132598"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24442132598",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Secretary_Blinken_Participates_in_ASEAN_%2853883572637%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.flickr.com/photos/statephotos/53883572637/",
+        "author": "Freddie Everett / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 7월 27일 라오스 비엔티안의 아세안·미국 외교장관 회의 현장이에요. 미얀마를 포함한 지역 문제를 다룬 외교 활동의 과거 기록이며, 2026년 회의나 평화 협정 체결 장면은 아니에요.",
+        "sourceDescription": "Secretary Blinken participates in the ASEAN-U.S. Ministerial Meeting in Vientiane, Laos, July 27, 2024. (Official State Department photo by Freddie Everett)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-asean",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "방글라데시 난민 캠프로 미얀마 국내·아세안 평화 대화 현장과 불일치",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4551/38312149251_3279058217_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/38312149251"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/38312149251",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Secretary_Blinken_Meets_with_ASEAN_Secretary-General_%2853882747717%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.flickr.com/photos/statephotos/53882747717/",
+        "author": "Freddie Everett / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 7월 27일 비엔티안에서 아세안 사무총장과 당시 미국 국무장관이 만나요. 아세안 관련 회의 기간의 실제 만남이며, 사진만으로 미얀마의 폭력이 줄었다고 판단할 수는 없어요.",
+        "sourceDescription": "Secretary Antony J. Blinken meets with ASEAN Secretary-General Kao Kim Hourn during the ASEAN Foreign Ministers Meeting (AMM) in Vientiane, Laos, Saturday, July 27, 2024. (Official State Department photo by Freddit Everett)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-asean",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "방글라데시 난민 캠프로 미얀마 국내·아세안 평화 대화 현장과 불일치",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4578/26538638249_1bb1eab825_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/26538638249"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/26538638249",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Secretary_Blinken_Participates_in_ASEAN_%2853884896765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.flickr.com/photos/statephotos/53884896765/",
+        "author": "Freddie Everett / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2024년 7월 27일 비엔티안의 아세안·미국 외교장관 회의에서 미국 대표단이 자리하고 있어요. 미얀마 문제도 논의된 당시 지역 외교의 현장 자료이며, 올해 새 합의를 발표하는 사진은 아니에요.",
+        "sourceDescription": "Secretary Blinken participates in the ASEAN-U.S. Ministerial Meeting in Vientiane, Laos, July 27, 2024. (Official State Department photo by Freddie Everett)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-asean",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "방글라데시 난민 캠프로 미얀마 국내·아세안 평화 대화 현장과 불일치",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4562/37596387994_952622f953_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37596387994"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37596387994",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Secretary_Blinken_Attends_the_ASEAN-U.S._Ministerial_in_Cambodia_%2852262935546%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.flickr.com/photos/statephotos/52262935546/",
+        "author": "Freddie Everett / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2022년 8월 4일 캄보디아 프놈펜의 아세안·미국 외교장관 회의에 인도네시아 대표단이 참석했어요. 각국이 함께 대화하는 실제 과거 회의 모습이며, 미얀마 지원 물품을 전달하는 장면은 아니에요.",
+        "sourceDescription": "Secretary of State Antony J. Blinken attends the ASEAN-U.S. Ministerial in Phnom Penh, Cambodia, on August 4, 2022. [State Department Photo by Freddie Everett/ Public Domain]",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-asean",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "방글라데시 난민 캠프로 미얀마 국내·아세안 평화 대화 현장과 불일치",
       "visualSheet": "contact-17.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4548/37930256914_2ff25fc8a0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37930256914"
+      "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37930256914",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Secretary_Blinken_Attends_the_ASEAN-U.S._Ministerial_in_Cambodia_%2852263418110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://www.flickr.com/photos/statephotos/52263418110/",
+        "author": "Freddie Everett / U.S. Department of State",
+        "license": "pdm",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "caption": "2022년 8월 4일 프놈펜의 아세안·미국 외교장관 회의에서 당시 미국 국무장관이 발언해요. 미얀마의 위기를 논의하던 시기의 실제 외교 현장으로, 이번 회의의 성과나 평화 실현을 증명하지는 않아요.",
+        "sourceDescription": "Secretary of State Antony J. Blinken attends the ASEAN-U.S. Ministerial in Phnom Penh, Cambodia, on August 4, 2022. [State Department Photo by Freddie Everett/ Public Domain]",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-peace-2026-myanmar-resources",

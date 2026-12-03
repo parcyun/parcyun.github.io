@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:54:54.019Z",
+  "updatedAt": "2026-12-03T07:00:17.468Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -4624,30 +4624,30 @@
       "curriculumAlignment": "2022 개정 사회과 [6사12-02]: 지구촌의 평화·발전과 지속 가능한 미래를 위한 국가·국제기구·시민의 공동 대응을 탐구해요.",
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/a667638a530c2d53.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/a667638a530c2d53.webp",
-          "sourceUrl": "https://www.flickr.com/photos/42787928@N06/15407314333",
-          "author": "Óglaigh na hÉireann",
+          "imageUrl": "/geoweb-issues/photos/6146194374425315.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/6146194374425315.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare(3)_(6868975337).jpg",
+          "author": "Irish Defence Forces",
           "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "레바논에 파견된 아일랜드 UNIFIL 평화유지군 대원의 모습이에요.2026년 공격받은 진지 현장은 아니에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2012년 1월 레바논군과 UNIFIL의 아일랜드 대원들이 레바논 남부 블루라인 일대를 함께 순찰해요. 실제 평화유지 활동의 과거 기록이며, 2026년 휴전의 이행 상황이나 공격 현장을 찍은 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7532/15407314333_22edc00aa7_b.jpg",
-          "width": 1024,
-          "height": 592
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare%283%29_%286868975337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         },
         {
-          "imageUrl": "/geoweb-issues/photos/cd0f9df625272637.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/cd0f9df625272637.webp",
-          "sourceUrl": "https://www.flickr.com/photos/42787928@N06/25155140942",
-          "author": "Óglaigh na hÉireann",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "레바논 남부 블루라인의 유엔 초소에서 투표하는 아일랜드 UNIFIL 대원이에요. 사진 출처에서 확인한 과거 자료사진으로,2026년 기사 사건 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/231989ccd3fe1821.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/231989ccd3fe1821.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_Army_-_Mechanized_Brigade_%22Granatieri_di_Sardegna%22_patrol_in_Lebanon_May_2020_-_04.png",
+          "author": "Italian Army / www.esercito.difesa.it",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "caption": "2020년 5월 레바논 남부 블루라인에서 이탈리아군 UNIFIL 대원이 차량과 함께 순찰하고 있어요. 실제 현지 감시 활동의 과거 사진으로, 2026년 현재 배치 규모나 공격 여부를 보여 주는 사진은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/1475/25155140942_8f0e4139ec_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Italian_Army_-_Mechanized_Brigade_%22Granatieri_di_Sardegna%22_patrol_in_Lebanon_May_2020_-_04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/320f6b926918e79d.webp",

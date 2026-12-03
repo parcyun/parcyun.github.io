@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 252,
+  "replacementsReviewed": 254,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 83,
+  "remainingReplacementTargets": 81,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -2055,20 +2055,40 @@
     {
       "articleId": "am-lb-ceasefire-civilians",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "UNIFIL 소속 군인의 레바논 현지 사진이지만 원문은 크리스마스 인사 초상으로, 휴전·민간인 보호 활동 현장이 아니어서 교체",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7532/15407314333_22edc00aa7_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42787928@N06/15407314333"
+      "sourceUrl": "https://www.flickr.com/photos/42787928@N06/15407314333",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare%283%29_%286868975337%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare(3)_(6868975337).jpg",
+        "author": "Irish Defence Forces",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2012년 1월 레바논군과 UNIFIL의 아일랜드 대원들이 레바논 남부 블루라인 일대를 함께 순찰해요. 실제 평화유지 활동의 과거 기록이며, 2026년 휴전의 이행 상황이나 공격 현장을 찍은 사진은 아니에요.",
+        "sourceDescription": "LAF and UNIFIL Joint Patrol along the Blue Line with Pte Mark Slattery of Clare(3)",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-lb-ceasefire-civilians",
       "slot": 2,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "투표 행위·학습·놀이로 휴전 감시·주민 보호와 직접 연결되지 않음",
       "visualSheet": "contact-5.jpg",
       "originalImageUrl": "https://live.staticflickr.com/1475/25155140942_8f0e4139ec_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/42787928@N06/25155140942"
+      "sourceUrl": "https://www.flickr.com/photos/42787928@N06/25155140942",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Italian_Army_-_Mechanized_Brigade_%22Granatieri_di_Sardegna%22_patrol_in_Lebanon_May_2020_-_04.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_Army_-_Mechanized_Brigade_%22Granatieri_di_Sardegna%22_patrol_in_Lebanon_May_2020_-_04.png",
+        "author": "Italian Army / www.esercito.difesa.it",
+        "license": "by 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "caption": "2020년 5월 레바논 남부 블루라인에서 이탈리아군 UNIFIL 대원이 차량과 함께 순찰하고 있어요. 실제 현지 감시 활동의 과거 사진으로, 2026년 현재 배치 규모나 공격 여부를 보여 주는 사진은 아니에요.",
+        "sourceDescription": "Italian Army: a en:Mechanized Brigade \"Granatieri di Sardegna\" patrol along the en:United Nations Interim Force in Lebanon controlled Blue Line in Southern Lebanon May 2020",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-lb-ceasefire-civilians",

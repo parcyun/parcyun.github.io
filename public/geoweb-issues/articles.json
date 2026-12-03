@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:38:06.010Z",
+  "updatedAt": "2026-12-03T04:02:40.394Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -7975,17 +7975,17 @@
       },
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/cdc256e6680041b4.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/cdc256e6680041b4.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/24442132598",
-          "author": "Anna Dubuis / DFID",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "방글라데시의 로힝야 난민 캠프에서 어린이들이 지내는 과거 자료사진이에요. 2026년 기사 사건의 현장사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/7a10ccf32bc542f4.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/7a10ccf32bc542f4.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MSU_of_WFP.jpg",
+          "author": "Masum-al-Hasan Rocky",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2020년 1월 방글라데시 콕스바자르 발루칼리 로힝야 난민촌의 세계식량계획(WFP) 물품 보관 창고예요. 식량 지원을 준비하는 실제 현지 시설이며 2026년 영양 조사 장면은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4575/24442132598_1f9e11a8fe_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/MSU_of_WFP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         },
         {
           "imageUrl": "/geoweb-issues/photos/13cc44f038d7df5a.webp",
@@ -8001,30 +8001,30 @@
           "height": 640
         },
         {
-          "imageUrl": "/geoweb-issues/photos/9618ceb10b34ac8c.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/9618ceb10b34ac8c.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/26538638249",
-          "author": "Anna Dubuis / DFID",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "미얀마를 떠나 방글라데시 난민 캠프에 도착한 가족의 과거 자료사진이에요. 2026년 기사 사건의 현장사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/d241e8b588ff9478.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/d241e8b588ff9478.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramadan_Food_Distribution_By_Needy_Foundation_04.jpg",
+          "author": "Needy Foundation (NF)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2022년 4월 방글라데시의 로힝야 난민들에게 니디 재단이 식료품을 나눠 주는 모습이에요. 현지의 과거 식량 지원 사진이며 기사에 나온 2026년 사업은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4578/26538638249_1bb1eab825_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ramadan_Food_Distribution_By_Needy_Foundation_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         },
         {
-          "imageUrl": "/geoweb-issues/photos/041c21bca44052d2.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/041c21bca44052d2.webp",
-          "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37596387994",
-          "author": "Anna Dubuis / DFID",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "방글라데시 난민 캠프에서 지원을 받는 로힝야 어린이의 과거 자료사진이에요. 2026년 기사 사건의 현장사진은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/e6ff976370db8f34.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/e6ff976370db8f34.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SalahuddinAhmad_002.jpg",
+          "author": "Saahmadbulbul",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2017년 11월 방글라데시 쿠투팔롱 난민촌에서 어린이들이 식량과 생활용품을 받기 위해 기다려요. 실제 현지 지원 기록이며 사진 속 어린이의 현재 건강 상태를 뜻하지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4562/37596387994_952622f953_b.jpg",
-          "width": 600,
-          "height": 400
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/SalahuddinAhmad_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/9363191b1f5818f9.webp",

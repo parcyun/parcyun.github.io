@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:24:10.087Z",
+  "updatedAt": "2026-12-03T05:34:16.882Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -8185,17 +8185,17 @@
       },
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/4439f211d8f21de2.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/4439f211d8f21de2.webp",
-          "sourceUrl": "https://www.flickr.com/photos/31042566@N06/3328852914",
-          "author": "Find Your Feet",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "인도 우타르프라데시 알라하바드의 주민과 어린이예요. 국제지원단체가 소개한 과거 기후적응 자료사진이며 2026년 가뭄 피해 가구로 확인된 사람들은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/6df148f9a8bdccf8.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/6df148f9a8bdccf8.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drought_affected_area_in_Karnataka,_India,_2012.jpg",
+          "author": "Pushkarv",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "2012년 5월 6일 인도 카르나타카에서 농민이 가뭄으로 메마른 밭을 보여 주고 있어요. 실제 현지 가뭄 피해를 기록한 과거 사진이며 2026년 피해 농지는 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3357/3328852914_38b5909cb2_b.jpg",
-          "width": 640,
-          "height": 960
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Drought_affected_area_in_Karnataka%2C_India%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 800,
+          "height": 536
         },
         {
           "imageUrl": "/geoweb-issues/photos/4de284a6a5cc3cdb.webp",
@@ -8211,30 +8211,30 @@
           "height": 375
         },
         {
-          "imageUrl": "/geoweb-issues/photos/f9f7e222e68c0b88.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/f9f7e222e68c0b88.webp",
-          "sourceUrl": "https://www.flickr.com/photos/44345361@N06/4603292133",
-          "author": "VinothChandar",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "인도 케랄라의 물길과 농촌 풍경이에요. 물과 생계의 연결을 보여 주며 이번 가뭄 지역의 현재 수위는 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/a2b3250924b6c4e5.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/a2b3250924b6c4e5.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_in_Kerala.jpg",
+          "author": "Vis M",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "caption": "2022년 9월 인도 케랄라주 체르탈라의 점적관개 시설이에요. 밸브와 가는 관을 이용해 작물에 물을 공급하는 실제 농장 모습으로, 가뭄에 대비한 물 이용 방법을 살펴볼 수 있어요. 올해 정부 사업 현장은 아니에요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/4053/4603292133_03e352686e_b.jpg",
-          "width": 1024,
-          "height": 683
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Drip_irrigation_in_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 719
         },
         {
-          "imageUrl": "/geoweb-issues/photos/d98ee4b104477d66.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/d98ee4b104477d66.webp",
-          "sourceUrl": "https://www.flickr.com/photos/56796376@N00/2068840278",
-          "author": "mckaysavage",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "인도 케랄라의 논과 물길이에요. 농업의 물 이용을 이해하는 자료이며 2026년 정부 대응사업 현장은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/b96981111f153b96.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/b96981111f153b96.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_in_Chinawal_3.jpg",
+          "author": "abhiriksh",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "2015년 5월 인도 치나왈에서 바나나를 심을 밭에 점적관개용 관을 설치하는 모습이에요. 물을 공급할 시설을 준비하는 실제 현지 작업이며 2026년 가뭄 대응 사업의 성과를 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/2168/2068840278_23dbce381b_b.jpg",
-          "width": 1024,
-          "height": 768
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Drip_irrigation_in_Chinawal_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 762,
+          "height": 902
         },
         {
           "imageUrl": "/geoweb-issues/photos/1e10d3e23708501b.webp",

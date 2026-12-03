@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 215,
+  "replacementsReviewed": 218,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 120,
+  "remainingReplacementTargets": 117,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -3255,11 +3255,21 @@
     {
       "articleId": "ao-2026-in-drought",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 주민·수로·논 경관으로 가뭄 피해·대응과 직접 연결 부족",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3357/3328852914_38b5909cb2_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/31042566@N06/3328852914"
+      "sourceUrl": "https://www.flickr.com/photos/31042566@N06/3328852914",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Drought_affected_area_in_Karnataka%2C_India%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drought_affected_area_in_Karnataka,_India,_2012.jpg",
+        "author": "Pushkarv",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2012년 5월 6일 인도 카르나타카에서 농민이 가뭄으로 메마른 밭을 보여 주고 있어요. 실제 현지 가뭄 피해를 기록한 과거 사진이며 2026년 피해 농지는 아니에요.",
+        "sourceDescription": "A photograph of a farmer showing his affected plot due to drought in Karnataka, India, 2012.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-in-drought",
@@ -3286,20 +3296,40 @@
     {
       "articleId": "ao-2026-in-drought",
       "slot": 3,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 주민·수로·논 경관으로 가뭄 피해·대응과 직접 연결 부족",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/4053/4603292133_03e352686e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/44345361@N06/4603292133"
+      "sourceUrl": "https://www.flickr.com/photos/44345361@N06/4603292133",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Drip_irrigation_in_Kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_in_Kerala.jpg",
+        "author": "Vis M",
+        "license": "by-sa 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "caption": "2022년 9월 인도 케랄라주 체르탈라의 점적관개 시설이에요. 밸브와 가는 관을 이용해 작물에 물을 공급하는 실제 농장 모습으로, 가뭄에 대비한 물 이용 방법을 살펴볼 수 있어요. 올해 정부 사업 현장은 아니에요.",
+        "sourceDescription": "Drip irrigation in Cherthala, Kerala",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-in-drought",
       "slot": 4,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "일반 주민·수로·논 경관으로 가뭄 피해·대응과 직접 연결 부족",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/2168/2068840278_23dbce381b_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/56796376@N00/2068840278"
+      "sourceUrl": "https://www.flickr.com/photos/56796376@N00/2068840278",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Drip_irrigation_in_Chinawal_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_in_Chinawal_3.jpg",
+        "author": "abhiriksh",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2015년 5월 인도 치나왈에서 바나나를 심을 밭에 점적관개용 관을 설치하는 모습이에요. 물을 공급할 시설을 준비하는 실제 현지 작업이며 2026년 가뭄 대응 사업의 성과를 보여 주지는 않아요.",
+        "sourceDescription": "Drip irrigation work in ploughed fields for banana plantation at Chinawal village, India",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-in-drought",

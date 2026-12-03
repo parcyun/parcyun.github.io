@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:59:01.812Z",
+  "updatedAt": "2026-12-03T05:09:59.533Z",
   "status": "editorially-reviewed",
   "articles": [
     {
@@ -961,17 +961,17 @@
           "height": 720
         },
         {
-          "imageUrl": "/geoweb-issues/photos/a29fbfbcb8a903c6.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/a29fbfbcb8a903c6.webp",
-          "sourceUrl": "https://www.flickr.com/photos/139065770@N08/41462115482",
-          "author": "Frédéric Noy / UNHCR",
+          "imageUrl": "/geoweb-issues/photos/489dc5e8c311a3c3.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/489dc5e8c311a3c3.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_and_children_at_water_supply_place_-_Les_femmes_et_les_enfant_du_camp_venus_s%C2%B4approvisionner_en_eau_potable_(5354335228).jpg",
+          "author": "SuSanA Secretariat",
           "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "2011년 차드 우레카소니 캠프에서 수단 다르푸르 출신 난민들이 물을 길으러 가요. 피란과 식수 접근이 연결된 과거 사례예요. 사진 출처에서 확인한 과거 자료사진이며 2026년 기사 사건 현장은 아니에요.",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "caption": "2009년 5월 차드 동부 파르차나 난민 캠프의 급수 지점에 여성과 어린이들이 모여 있어요. 물통과 공동 급수 공간을 이용하던 실제 현지 기록이며 2026년의 물 공급량이나 현재 생활 상태를 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/801/41462115482_f5cae0b51e_b.jpg",
-          "width": 1024,
-          "height": 680
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Women_and_children_at_water_supply_place_-_Les_femmes_et_les_enfant_du_camp_venus_s%C2%B4approvisionner_en_eau_potable_%285354335228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 720
         }
       ],
       "infographics": [
@@ -8421,17 +8421,17 @@
       },
       "photos": [
         {
-          "imageUrl": "/geoweb-issues/photos/83769d69bbea26e2.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/83769d69bbea26e2.webp",
-          "sourceUrl": "https://www.flickr.com/photos/69965207@N03/6599176477",
-          "author": "Balmain & Glebe Heritage",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "호주 시드니 발메인 옛 탄광 부지예요. 석탄 산업의 역사를 보여 주는 자료사진이며 현재 수출 광산은 아니에요.",
+          "imageUrl": "/geoweb-issues/photos/a8991377f983f3f4.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/a8991377f983f3f4.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurizon_Class_5000_4,000hp_Co-Co_No.5010_-_45516916592.jpg",
+          "author": "hugh llewelyn",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "caption": "2018년 10월 호주 뉴사우스웨일스 샌드게이트에서 마운트아서 광산과 뉴캐슬 쿠라강 부두를 잇는 석탄열차를 촬영했어요. 수출항으로 연료를 옮기는 실제 운송 기록이며 현재 수출량을 보여 주지는 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/7158/6599176477_fc7a633d18_b.jpg",
-          "width": 1024,
-          "height": 771
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Aurizon_Class_5000_4%2C000hp_Co-Co_No.5010_-_45516916592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         },
         {
           "imageUrl": "/geoweb-issues/photos/06b42bbc8e6490c4.webp",
@@ -8473,17 +8473,17 @@
           "height": 353
         },
         {
-          "imageUrl": "/geoweb-issues/photos/5379dd337b572a2b.webp",
-          "thumbnailUrl": "/geoweb-issues/photos/5379dd337b572a2b.webp",
-          "sourceUrl": "https://www.flickr.com/photos/38029563@N07/3497647653",
-          "author": "mark i geo",
-          "license": "CC BY 2.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "caption": "카스피해의 해상 석유 시추설비 자료사진이에요. 호주 현장이 아니라 국제 화석연료 산업을 이해하는 참고사진이에요.",
+          "imageUrl": "/geoweb-issues/photos/ecbb282f60910e3e.webp",
+          "thumbnailUrl": "/geoweb-issues/photos/ecbb282f60910e3e.webp",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hays_Point_1.jpg",
+          "author": "Grahamec",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "caption": "2007년 8월 호주 퀸즐랜드 헤이포인트의 석탄 선적시설을 촬영했어요. 육지에서 배까지 석탄을 보내는 실제 항만 설비이며 다른 나라의 석유 시추설비 사진이 아니에요. 현재 가동 상태나 처리량은 이 사진만으로 판단하지 않아요.",
           "usable": true,
-          "originalImageUrl": "https://live.staticflickr.com/3607/3497647653_9e0c3300d0_b.jpg",
-          "width": 720,
-          "height": 960
+          "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hays_Point_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "width": 960,
+          "height": 640
         }
       ],
       "infographics": [

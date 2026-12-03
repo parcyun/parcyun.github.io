@@ -6,7 +6,7 @@
   "photoSlots": 500,
   "firstVisualPass": 500,
   "replacementTargets": 335,
-  "replacementsReviewed": 208,
+  "replacementsReviewed": 211,
   "keepsReviewed": 165,
   "photoMetadataCorrections": [
     {
@@ -18,7 +18,7 @@
       "reason": "원본 설명의 2000년과 EXIF 촬영일 2007년이 충돌해 정확한 촬영연도 단정을 삭제. 사진은 그대로 유지."
     }
   ],
-  "remainingReplacementTargets": 127,
+  "remainingReplacementTargets": 124,
   "keepCandidatesNeedingFinalSourceRecheck": 0,
   "articleTextAndInfographicsUnchanged": true,
   "scope": "사진·사진 캡션·저작자·출처·사용 조건만 교체. 해당 지역의 실제 문제·대응·시설을 확인하고 일반 관광·타국 비교·관련 없는 인물·다른 재난 사진을 배제한다. 과거 현장 사진은 촬영 시기를 명시한다.",
@@ -507,11 +507,21 @@
     {
       "articleId": "am-td-water-solidarity",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "실제 차드 취수 현장이지만 게시자는 별도 개인 계정이고 설명에는 UNHCR/F. Noy 저작권 표기. 게시자의 CC 변경 권한을 확인할 수 없어 공식 권리 근거가 확인된 사진으로 교체",
       "visualSheet": "contact-1.jpg",
       "originalImageUrl": "https://live.staticflickr.com/801/41462115482_f5cae0b51e_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/139065770@N08/41462115482"
+      "sourceUrl": "https://www.flickr.com/photos/139065770@N08/41462115482",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Women_and_children_at_water_supply_place_-_Les_femmes_et_les_enfant_du_camp_venus_s%C2%B4approvisionner_en_eau_potable_%285354335228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Women_and_children_at_water_supply_place_-_Les_femmes_et_les_enfant_du_camp_venus_s%C2%B4approvisionner_en_eau_potable_(5354335228).jpg",
+        "author": "SuSanA Secretariat",
+        "license": "by 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "caption": "2009년 5월 차드 동부 파르차나 난민 캠프의 급수 지점에 여성과 어린이들이 모여 있어요. 물통과 공동 급수 공간을 이용하던 실제 현지 기록이며 2026년의 물 공급량이나 현재 생활 상태를 보여 주지는 않아요.",
+        "sourceDescription": "Women and children of Farchana refugee camp at water collecting place.\nLes femmes et les enfants du camp de réfugiés venus s'approvisionner en eau potable.",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "am-so-nutrition",
@@ -3306,11 +3316,21 @@
     {
       "articleId": "ao-2026-au-fossil-exports",
       "slot": 1,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "현재 수출·산업을 보여 주지 않는 옛 부지 또는 카스피해 시추설비",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/7158/6599176477_fc7a633d18_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/69965207@N03/6599176477"
+      "sourceUrl": "https://www.flickr.com/photos/69965207@N03/6599176477",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Aurizon_Class_5000_4%2C000hp_Co-Co_No.5010_-_45516916592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aurizon_Class_5000_4,000hp_Co-Co_No.5010_-_45516916592.jpg",
+        "author": "hugh llewelyn",
+        "license": "by-sa 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "caption": "2018년 10월 호주 뉴사우스웨일스 샌드게이트에서 마운트아서 광산과 뉴캐슬 쿠라강 부두를 잇는 석탄열차를 촬영했어요. 수출항으로 연료를 옮기는 실제 운송 기록이며 현재 수출량을 보여 주지는 않아요.",
+        "sourceDescription": "Aurizon Class 5000 4,000hp Co-Co No.5010 in 'pineapple' livery on a Mount Arthur Mine, Muswellbrook, Hunter Valley - Kooragang Island Docks (Newcastle) coal train nearing Sandgate, NSW, 3 October 2018. These locos were UGL Rail Model C40aci, a general purpose version of National Rail NR Class (Goninan Model Cv40-9i). 12 Class 5000's were built at Broadmeadow, NSW in 2005-07 for QR National (later rebranded Aurizon).",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-au-fossil-exports",
@@ -3381,11 +3401,21 @@
     {
       "articleId": "ao-2026-au-fossil-exports",
       "slot": 5,
-      "status": "replacement-needed",
+      "status": "replacement-reviewed",
       "reason": "현재 수출·산업을 보여 주지 않는 옛 부지 또는 카스피해 시추설비",
       "visualSheet": "contact-9.jpg",
       "originalImageUrl": "https://live.staticflickr.com/3607/3497647653_9e0c3300d0_b.jpg",
-      "sourceUrl": "https://www.flickr.com/photos/38029563@N07/3497647653"
+      "sourceUrl": "https://www.flickr.com/photos/38029563@N07/3497647653",
+      "replacement": {
+        "originalImageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Hays_Point_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hays_Point_1.jpg",
+        "author": "Grahamec",
+        "license": "by-sa 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "caption": "2007년 8월 호주 퀸즐랜드 헤이포인트의 석탄 선적시설을 촬영했어요. 육지에서 배까지 석탄을 보내는 실제 항만 설비이며 다른 나라의 석유 시추설비 사진이 아니에요. 현재 가동 상태나 처리량은 이 사진만으로 판단하지 않아요.",
+        "sourceDescription": "Hay Point coal loaders",
+        "verification": "원출처·사용 조건·다운로드 사진 시각 대조 완료"
+      }
     },
     {
       "articleId": "ao-2026-au-coral",

@@ -107,6 +107,7 @@ function prime() {
 }
 function enabled() {
   try {
+    if(location.pathname.startsWith("/tentencross"))return document.querySelector("#sound-toggle")?.getAttribute("aria-pressed")!=="false";
     return location.pathname.startsWith("/spell-drill")
       ? localStorage.getItem("parcyunSpellGame_sound_v2") !== "false"
       : localStorage.getItem("ps-geoweb-battle-music") !== "off";

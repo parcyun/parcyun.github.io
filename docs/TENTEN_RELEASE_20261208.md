@@ -11,3 +11,6 @@ Validation: Playwright9 critical flows (both modes, full rounds, hints/wrong ans
 E2E: test/tenten-e2e/npm install then npm test against local room server. TENTEN_TEST_URL overrides origin. Screenshots: public/images/guides/tenten. Runtime deployment instructions: server/tenten-cross/README.md. Runtime files/test credentials/unrelated user work excluded.
 
 Official dictionary meanings verified for35 entries; grade/semester classifications and remaining examples remain editorial samples. Music credits: server/tenten-cross/audio/CREDITS.md.
+
+## Follow-up UI/data update
+Home fits320x568–desktop without page scrolling; home BGM honors sound preferences and browser gesture policy. Shared guide uses plain question mark. Words are2–5letters; placements favor internal crossings and branch hubs instead of diagonal chains. My best/recent local records are profile-scoped and share Spell Drill record-feedback layout, award animation and sound. Crossword pattern references: Stanford CS106B NYT Mini example https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1224/lectures/10-recursion-5/Slides.pdf and Columbia constraint model https://www.cs.columbia.edu/~evs/ais/finalprojs/steinthal/ . New word clues/grade assignments remain editorial examples.

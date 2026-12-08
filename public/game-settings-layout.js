@@ -1,5 +1,5 @@
 import './game-theme.js';
-import './game-footer.js';
+import './game-footer.js?v=20261208-polish';
 import {enhanceResult,enhanceRanking} from './game-panels.js';
 const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('./game-settings-layout.css?v=20261208-motion-1',import.meta.url);document.head.append(style);
 export function mountGameTools({host,ranking,language,sound,links}){host.classList.add('ps-game-tools');ranking.classList.add('ps-tools-ranking');language.classList.add('ps-tools-language');sound.classList.add('ps-tools-sound');const nav=document.createElement('nav');nav.className='ps-tools-links';nav.setAttribute('aria-label','다른 타자 게임');for(const item of links){const a=document.createElement('a');a.href=item.href;a.textContent=item.label;if(item.external){a.target='_blank';a.rel='noopener';}nav.append(a);}host.append(ranking,nav,language,sound);}

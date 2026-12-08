@@ -5,3 +5,5 @@
 
 /* Keep the shared guide independent of each service’s page heading/theme rules. */
 .ps-game-guide-dialog{margin:auto;overflow:auto;text-align:left}.ps-game-guide-dialog header{align-items:center;width:100%;margin:0}.ps-game-guide-dialog h2{font:700 23px/1.35 Pretendard,sans-serif}.ps-game-guide-dialog header button{flex:none}.ps-game-guide-dialog .ps-guide-body h3{margin:20px 0 10px}.ps-game-guide-dialog .ps-guide-body p{margin:0 0 14px}.ps-game-guide-dialog a{color:#ffb11a}html[data-theme=light] .ps-game-guide-dialog{background:#fafaf7;color:#222;border-color:#ccc}html[data-theme=light] .ps-game-guide-dialog button{color:#222;border-color:#bbb}html[data-theme=light] .ps-game-guide-dialog a{color:#a96600}
+
+.ps-service-row .ps-game-guide{font:600 22px/1 Pretendard,sans-serif}

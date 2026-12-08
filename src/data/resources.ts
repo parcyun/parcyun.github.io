@@ -168,6 +168,7 @@ export const resources: Resource[] = [
     date: '2026.12.08',
     meta: ['GAME ↗', '십자말풀이', '함께 풀기'],
     tags: ['국어', '영어', '교과', '십자말풀이', '게임'],
+    logo: '/images/service-logos/tentencross.svg',
   },
   {
     id: 'math-volume',

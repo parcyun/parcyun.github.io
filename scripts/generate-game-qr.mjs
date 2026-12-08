@@ -3,7 +3,10 @@ import sharp from 'sharp';
 import { writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-const pages = ['spell-drill', 'world-map', 'lecture-survey'];
+const pages = ['spell-drill', 'world-map', 'lecture-survey', 'tenten-cross'];
+const requested = process.argv.slice(2);
+if (requested.some(page => !pages.includes(page))) throw new Error('Unknown game QR page');
+const targets = requested.length ? pages.filter(page => requested.includes(page)) : pages;
 const margin = 4;
 const cutoutSize = 9;
 const mascot = await sharp(fileURLToPath(new URL('../public/images/dexter-base-character-01.png', import.meta.url)))
@@ -12,8 +15,8 @@ const mascot = await sharp(fileURLToPath(new URL('../public/images/dexter-base-c
   .toBuffer();
 const mascotData = mascot.toString('base64');
 
-for (const page of pages) {
-  const url=page==='lecture-survey'?'https://parcyun.notion.site/7e93f99a8223825ab6a801a866374d58?pvs=105':`https://parcyun.github.io/${page}/`;
+for (const page of targets) {
+  const url=page==='tenten-cross'?'https://parcyun.github.io/tentencross/':page==='lecture-survey'?'https://parcyun.notion.site/7e93f99a8223825ab6a801a866374d58?pvs=105':`https://parcyun.github.io/${page}/`;
   const qr = QRCode.create(url, { errorCorrectionLevel: 'H' });
   const size = qr.modules.size;
   const cutoutStart = Math.floor((size - cutoutSize) / 2);

@@ -1,0 +1,1 @@
+{"private": true, "devDependencies": {"@playwright/test": "^1.65.2"}, "scripts": {"test": "playwright test game.spec.cjs"}}

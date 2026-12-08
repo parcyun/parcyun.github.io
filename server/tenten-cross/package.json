@@ -1,0 +1,8 @@
+{
+  "name": "tenten-cross-live",
+  "version": "0.4.0",
+  "type": "module",
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.1"
+  }
+}

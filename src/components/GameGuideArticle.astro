@@ -1,6 +1,6 @@
 ---
 const {guide} = Astro.props;
-const profile = guide.id !== 'satury';
+const profile = !['satury','tenten-cross'].includes(guide.id);
 ---
 <article class="game-guide" data-guidebook-content>
   <header class="game-guide-heading"><p class="game-guide-kicker">GUIDEBOOK · {guide.english}</p><h1>{guide.title}</h1><p class="game-guide-summary">{guide.description}</p></header>

@@ -1,0 +1,1 @@
+module.exports={testDir:'.',testMatch:'*.spec.cjs',timeout:45000,workers:1,use:{viewport:{width:1280,height:1000},baseURL:process.env.TENTEN_TEST_URL||'http://127.0.0.1:4318',channel:'chrome',screenshot:'only-on-failure'},reporter:[['list'],['json',{outputFile:'results.json'}]]};

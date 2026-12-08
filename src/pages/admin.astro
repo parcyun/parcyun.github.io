@@ -27,11 +27,13 @@ import AdminLogin from '../components/AdminLogin.tsx';
   a.a-back{position:fixed;top:16px;left:18px;font-family:var(--ps-font-en);font-size:12px;color:var(--ps-text-cinematic-secondary);text-decoration:none}
   a.a-back:hover{color:var(--ps-primary)}
 </style>
+<link rel="stylesheet" href="/admin-ui.css?v=20261208-ios-1" />
 </head>
-<body>
+<body class="ps-admin-ui admin-entry">
   <a class="a-back" href="/">← parcyun studio</a>
   <div class="a-sig">parcyun studio</div>
   <div class="a-eyebrow">Admin</div>
   <AdminLogin client:load />
+<footer class="admin-brand-footer">Designed by <a href="https://www.instagram.com/parcyun" target="_blank" rel="noopener noreferrer">parcyun studio · @parcyun</a></footer>
 </body>
 </html>

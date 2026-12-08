@@ -77,6 +77,15 @@ export default function ContentStudio() {
     setAuthReady(true);
   }, []);
 
+  useEffect(() => {
+    const frameId = requestAnimationFrame(() => {
+      const nav = document.querySelector('.cs-pages');
+      const active = nav?.querySelector<HTMLButtonElement>('button.active');
+      if (nav && active && nav.scrollWidth > nav.clientWidth) active.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'auto' });
+    });
+    return () => cancelAnimationFrame(frameId);
+  }, [mode, authReady]);
+
   function preview(): any { return frame.current?.contentWindow?.psContentStudio; }
   function inspect(enabled = true) { frame.current?.contentWindow?.postMessage({ type: 'ps-content-studio-inspect', enabled }, location.origin); }
   async function refreshElements() {
@@ -182,7 +191,7 @@ export default function ContentStudio() {
   }
 
   return <main className="cs-shell">
-    <aside className="cs-pages">
+    <aside className="cs-pages" aria-label="관리자 메뉴">
       <a className="cs-back" href="/admin/">← 관리자</a><div className="cs-brand">DESIGN<br /><b>STUDIO</b></div>
       <p className="cs-caption">WORKSPACE</p>
       <button className={mode === 'page' ? 'active' : ''} onClick={() => changeMode('page')}><span>◈</span>페이지 디자인</button>

@@ -16,11 +16,27 @@
   var SERVICE_LABELS = {
     home: 'parcyun studio',
     'spell-drill': 'Spell Drill',
+    tentencross: 'TenTen Cross',
     'atlas-gears': 'ATLAS GEARS',
     geoweb: 'GeoWeb',
     works: 'Works',
     other: '기타'
   };
+  var serviceFilter = document.querySelector('[data-review-service-filter]');
+  if (serviceFilter) {
+    serviceFilter.value = serviceKey;
+    serviceFilter.addEventListener('change', function () {
+      var next = new URL(location.href);
+      next.searchParams.set('service', serviceFilter.value);
+      // Viewing another service never changes which service this submission came from.
+      next.searchParams.set('source', submissionServiceKey);
+      location.assign(next.href);
+    });
+  }
+  var composerTitle = document.querySelector('[data-review-composer-title]');
+  if (composerTitle && SERVICE_LABELS[submissionServiceKey]) composerTitle.textContent = SERVICE_LABELS[submissionServiceKey] + ' 리뷰 남기기';
+  var listTitle = document.querySelector('[data-review-list-title]');
+  if (listTitle) listTitle.textContent = serviceKey === 'all' ? '전체 서비스 리뷰' : (SERVICE_LABELS[serviceKey] || '기타') + ' 리뷰';
   var selected = 0;
   var stars = app.querySelector('[data-review-stars]');
   var body = app.querySelector('[data-review-body]');

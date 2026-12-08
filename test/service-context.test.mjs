@@ -7,8 +7,8 @@ const { resolveServiceKey, resolveViewServiceKey, sourcePathForFeedback } = glob
 test('service context recognizes only exact public routes', () => {
   assert.equal(resolveServiceKey('/', ''), 'home');
   assert.equal(resolveServiceKey('/atlas-gears/', ''), 'atlas-gears');
-  assert.equal(resolveServiceKey('/tentencross/', ''), 'atlas-gears');
-  assert.equal(resolveServiceKey('/tenten-cross/', ''), 'atlas-gears');
+  assert.equal(resolveServiceKey('/tentencross/', ''), 'tentencross');
+  assert.equal(resolveServiceKey('/tenten-cross/', ''), 'tentencross');
   assert.equal(resolveServiceKey('/world-map/', ''), 'geoweb');
   assert.equal(resolveServiceKey('/spell-drill/', ''), 'spell-drill');
   assert.equal(resolveServiceKey('/korean-spell-drill-parcyun/', ''), 'spell-drill');

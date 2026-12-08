@@ -45,8 +45,8 @@ export default function AdminLogin() {
         </div>
       ) : (
         <form className="al-form" onSubmit={doLogin}>
-          <label className="al-label">관리자 비밀번호</label>
-          <input className="al-input" type="password" value={pw} onChange={(e) => setPw(e.target.value)} autoFocus autoComplete="current-password" placeholder="비밀번호" />
+          <label className="al-label" htmlFor="admin-password">관리자 비밀번호</label>
+          <input id="admin-password" className="al-input" type="password" value={pw} onChange={(e) => setPw(e.target.value)} autoFocus autoComplete="current-password" placeholder="비밀번호" />
           <button className="al-submit" type="submit" disabled={status === 'busy' || !pw}>{status === 'busy' ? '확인 중…' : '입장'}</button>
           {err && <p className="al-err">{err}</p>}
         </form>

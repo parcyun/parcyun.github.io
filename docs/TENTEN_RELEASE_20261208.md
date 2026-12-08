@@ -14,3 +14,13 @@ Official dictionary meanings verified for35 entries; grade/semester classificati
 
 ## Follow-up UI/data update
 Home fits320x568–desktop without page scrolling; home BGM honors sound preferences and browser gesture policy. Shared guide uses plain question mark. Words are2–5letters; placements favor internal crossings and branch hubs instead of diagonal chains. My best/recent local records are profile-scoped and share Spell Drill record-feedback layout, award animation and sound. Crossword pattern references: Stanford CS106B NYT Mini example https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1224/lectures/10-recursion-5/Slides.pdf and Columbia constraint model https://www.cs.columbia.edu/~evs/ais/finalprojs/steinthal/ . New word clues/grade assignments remain editorial examples.
+
+## Reviews, feedback and administration · 2026-12-08
+
+Dedicated `tentencross` service labels now connect canonical/legacy game routes, public review filters/composer, feedback submissions and administrator service filters. Existing historical reviews have no stored source path and were not guessed/reclassified. Exact-path feedback misclassification count was zero.
+
+Live Supabase migration `20261208051147_tentencross_feedback_reviews_scope` extends existing service-key allowlists/constraints only. RLS, grants, function security and administrator-password checks are preserved. SQL rollback tests exercise actual submissions, pending privacy, scoped published reads, source-path matching, and invalid administrator-password rejection; all fixtures roll back. No real review or request was published by verification.
+
+`public/admin-ui.css` is scoped to the two administration routes and their six modes. It follows selected Apple HIG principles: grouped light surfaces, consistent navigation, minimum44px controls, press/focus states, form labels, mobile navigation visibility, and16px mobile inputs. References: https://developer.apple.com/design/human-interface-guidelines/buttons and https://developer.apple.com/design/human-interface-guidelines/accessibility . Public pages/iframe preview retain their own designs.
+
+Validation: Astro27page build;68 service/review/feedback unit checks;6 public submission browser checks;18 administrator browser checks (desktop1280/mobile390, mocked RPCs/isolated session, filter/approval payloads and edit-dialog cancellation). Existing real administrator session was absent, so positive operating-account login/moderation UI was not exercised. Authentication itself was not changed. `/admin/` remains the entry point.

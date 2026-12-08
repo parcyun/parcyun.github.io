@@ -57,7 +57,7 @@ test('reviews list provides a hidden-scrollbar ten-card viewport and removes the
   assert.match(reviews, /is-at-end/);
 });
 
-test('public footer hosts use its new release while unchanged review scripts retain theirs', async () => {
+test('public footer and reviews bust caches for the dedicated TenTen service', async () => {
   const [component, spell, reviewsPage, preview, footer] = await Promise.all([
     read('src/components/PsFooter.astro'),
     read('public/spell-drill/index.html'),
@@ -66,13 +66,13 @@ test('public footer hosts use its new release while unchanged review scripts ret
     read('public/ps-footer.js'),
   ]);
   const expected = '20261030-motion-1';
-  assert.match(component, /service-context\.js\?v=20261118-contact-1/);
-  assert.match(component, /ps-footer\.js\?v=20261122-music-2/);
+  assert.match(component, /service-context\.js\?v=20261208-tenten-scope-1/);
+  assert.match(component, /ps-footer\.js\?v=20261208-tenten-scope-1/);
   for (const source of [spell, preview]) {
     assert.match(source, new RegExp(`service-context\\.js\\?v=${expected}`));
     assert.match(source, source === spell ? /ps-footer\.js\?v=20261119-guides-1/ : /ps-footer\.js\?v=20261116-footer-3/);
   }
   assert.match(reviewsPage, new RegExp(`review-viewport\\.js\\?v=${expected}`));
-  assert.match(reviewsPage, new RegExp(`reviews\\.js\\?v=${expected}`));
-  assert.match(footer, /ASSET_VERSION = '20261122-music-2'/);
+  assert.match(reviewsPage, /reviews\.js\?v=20261208-tenten-scope-1/);
+  assert.match(footer, /ASSET_VERSION = '20261208-tenten-scope-1'/);
 });

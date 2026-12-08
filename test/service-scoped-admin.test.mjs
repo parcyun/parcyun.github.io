@@ -6,7 +6,7 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
 
 test('admin RPC helpers expose service tagging and permanent deletion', async () => {
   const source = await read('src/lib/adminPw.ts');
-  assert.match(source, /export type ServiceKey = 'home' \| 'spell-drill' \| 'atlas-gears' \| 'geoweb' \| 'works' \| 'other' \| 'unclassified'/);
+  assert.match(source, /export type ServiceKey = 'home' \| 'spell-drill' \| 'atlas-gears' \| 'geoweb' \| 'works' \| 'tentencross' \| 'other' \| 'unclassified'/);
   for (const name of ['adminSetReviewService', 'adminSetFeedbackService', 'adminDeleteReview', 'adminDeleteFeedback']) {
     assert.match(source, new RegExp(`export async function ${name}`));
   }
@@ -47,7 +47,8 @@ test('review status is colored at the top and published reviews keep a disabled 
   ]);
 
   assert.match(review, /review-status is-\$\{item\.status\}/);
-  assert.match(review, />\{item\.status\}</);
+  assert.match(review, />\{statusLabels\[item\.status\]\}</);
+  assert.match(review, /pending: '승인 대기', published: '공개됨', rejected: '반려됨'/);
   assert.match(review, /className="approve-review"[^]*disabled=\{busyId === item\.id \|\| item\.status === 'published'\}/);
   assert.match(review, /review\(item, 'published'\)/);
   assert.match(review, /item\.status !== 'pending'[^]*review\(item, 'pending'\)[^]*보류/);

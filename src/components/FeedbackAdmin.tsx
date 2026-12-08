@@ -12,7 +12,7 @@ import {
 
 const statusLabel = { pending: '승인 대기', published: '공개됨', rejected: '반려됨' } as const;
 const serviceLabels: Record<ServiceKey, string> = {
-  home: '홈', 'spell-drill': 'Spell Drill', 'atlas-gears': 'ATLAS GEARS', geoweb: 'GeoWeb', works: 'Works', other: '기타', unclassified: '미분류',
+  home: '홈', 'spell-drill': 'Spell Drill', tentencross: 'TenTen Cross', 'atlas-gears': 'ATLAS GEARS', geoweb: 'GeoWeb', works: 'Works', other: '기타', unclassified: '미분류',
 };
 
 function dateTime(value: string) {
@@ -24,6 +24,8 @@ export default function FeedbackAdmin() {
   const [state, setState] = useState<'loading' | 'ready' | 'error' | 'logged-out'>('loading');
   const [busyId, setBusyId] = useState<number | null>(null);
   const [editingServiceId, setEditingServiceId] = useState<number | null>(null);
+  const [serviceFilter, setServiceFilter] = useState<ServiceKey | 'all'>('all');
+  const visiblePosts = posts.filter((post) => serviceFilter === 'all' || post.service_key === serviceFilter);
 
   async function load() {
     const pw = getAdminPw();
@@ -83,10 +85,10 @@ export default function FeedbackAdmin() {
 
   return (
     <section className="fa">
-      <div className="fa-top"><p>{posts.length}개 요청</p><button type="button" onClick={load}>새로고침</button></div>
-      {!posts.length ? <p className="fa-message">아직 등록된 요청이 없습니다.</p> : (
+      <div className="fa-top"><p aria-live="polite">{visiblePosts.length}개 요청{serviceFilter !== 'all' && ` · 전체 ${posts.length}개`}</p><label className="cs-admin-filter">서비스<select aria-label="서비스" value={serviceFilter} onChange={(event) => setServiceFilter(event.target.value as ServiceKey | 'all')}><option value="all">전체 서비스</option>{Object.entries(serviceLabels).map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select></label><button type="button" onClick={load}>새로고침</button></div>
+      {!visiblePosts.length ? <p className="fa-message">{posts.length ? '선택한 서비스의 개선 요청이 없습니다.' : '아직 등록된 요청이 없습니다.'}</p> : (
         <div className="fa-list">
-          {posts.map((post) => (
+          {visiblePosts.map((post) => (
             <article className="fa-post" key={post.id}>
               <header>
                 <span className={`fa-status is-${post.status}`}>{statusLabel[post.status]}</span><span className="service-tag">{serviceLabels[post.service_key]}</span>
@@ -100,7 +102,7 @@ export default function FeedbackAdmin() {
                   <button type="button" className="fa-approve" disabled={busyId === post.id} onClick={() => review(post, 'published')}>공개 승인</button>
                   <button type="button" className="fa-reject" disabled={busyId === post.id} onClick={() => review(post, 'rejected')}>반려</button>
                 </>}
-                {post.status === 'published' && <span className="is-published">published</span>}
+                {post.status === 'published' && <span className="is-published">공개됨</span>}
                 {post.status === 'published' && <button type="button" className="fa-implemented" disabled={busyId === post.id || Boolean(post.implemented_at)} onClick={() => markImplemented(post)}>{post.implemented_at ? '반영 완료' : '업데이트 반영'}</button>}
                 <button type="button" className="fa-delete" disabled={busyId === post.id} onClick={() => remove(post)}>삭제</button>
               </div>

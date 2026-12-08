@@ -84,7 +84,7 @@
   var showLinks = contextConfig ? contextConfig.showLinks : host.getAttribute('data-show-links') !== 'false';
   var reviewLabel = host.getAttribute('data-review-label') || '리뷰 남기기';
   var reviewService = host.getAttribute('data-review-service') || '';
-  var ASSET_VERSION = '20261030-motion-1';
+  var ASSET_VERSION = '20261208-tenten-scope-1';
   var submissionServiceKey = window.PSServiceContext
     ? window.PSServiceContext.resolveSubmissionServiceKey(location.pathname, location.search, previewContext)
     : 'other';

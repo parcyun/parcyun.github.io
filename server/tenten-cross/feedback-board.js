@@ -12,6 +12,7 @@
   var SERVICE_LABELS = {
     home: 'parcyun studio',
     'spell-drill': 'Spell Drill',
+    tentencross: 'TenTen Cross',
     'atlas-gears': 'ATLAS GEARS',
     geoweb: 'GeoWeb',
     works: 'Works',

@@ -41,3 +41,11 @@ Answer fields now contain one native input per letter. Committed letters move fo
 Public ranking now uses explicit submission of new server-verified completed rounds. Public responses contain nickname and performance metrics only. Existing local history stays in personal best/recent sections; unverified legacy scores cannot be published. The guide describes these behaviors.
 
 Validation:13unit checks for room capacity, partial/edit saves, score protection, private receipts, consent, idempotence, filtering and Firestore storage;13browser checks for host/guest geometry, mobile home fit, Korean IME, partial restore, neutral Super Summit feedback, Cross Check feedback and full completion→receipt→explicit public submission in both modes. Test rankings use an isolated memory store and do not publish production fixtures.
+
+## Super Summit shared grading feedback
+
+Saved board state is now shared as editing/ready/wrong/complete. Editing uses a thin amber pulse; the transition to all cells saved flashes the panel interior once for300ms and shows a fixed3px amber outline. Outline and flash layers are absolute overlays, so crossword geometry is unchanged. Repeated selection, heartbeat and SSE updates do not retrigger readiness. Whole-board mismatch broadcasts a centered red `오답!`/`INCORRECT!` popup for900ms and a red pulsing outline; a new saved answer or hint reevaluates readiness. Individual saves still reveal no correctness and never shake the input. Complete grading reuses the green/jackpot celebration and next round.
+
+Only the authenticated host can grade the whole board. Guests retain a disabled submit button and visible explanation; direct requests are rejected before any mutation. Old room checkpoints without the new state derive a safe view fallback. Reduced-motion preference uses static borders and popup text.
+
+Validation:19backend unit checks,4two-browser feedback/permission/motion checks plus a targeted geometry/capture check,13existing cooperative/letter-entry/public-ranking regressions, and27page Astro build passed. Desktop/mobile captures confirm the centered popup. Shared footer, account/profile, scoring rules and Cloud Run capacity settings remain unchanged.

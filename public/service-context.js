@@ -4,6 +4,8 @@
   var ROUTES = {
     '/': 'home',
     '/atlas-gears': 'atlas-gears',
+    '/tentencross': 'atlas-gears',
+    '/tenten-cross': 'atlas-gears',
     '/world-map': 'geoweb',
     '/spell-drill': 'spell-drill',
     '/korean-spell-drill-parcyun': 'spell-drill'

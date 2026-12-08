@@ -1,0 +1,18 @@
+@media(prefers-reduced-motion:reduce){.gg-wipe::after,.gg-wipe::before,.gg-media,.gg-leaving{animation:none}.gg-wipe{display:none}}
+@media(prefers-reduced-motion:reduce){.gg-menu{transition:none}}
+@media(prefers-reduced-motion:reduce){.gg-feedback>span{animation:none}}
+.gg-score-fx{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);z-index:8;text-align:center;pointer-events:none;white-space:nowrap;color:#ffb11a;animation:gg-fx-lifetime 1.2s linear forwards}
+.gg-point-pop{position:relative;font-family:'JetBrains Mono',Montserrat,monospace;font-weight:900;text-shadow:0 0 18px #ffb11a,0 0 42px #ffb11a80;line-height:1.1}
+.gg-score-ring{position:absolute;left:50%;top:50%;width:34vmin;height:34vmin;border:4px solid #ffb11a;border-radius:50%;mix-blend-mode:screen;box-shadow:0 0 42px #ffb11a,inset 0 0 42px #ffb11a75}
+.gg-score-particle{position:absolute;left:50%;top:50%;width:7px;height:26px;border-radius:4px;background:#ffb11a;box-shadow:0 0 18px #ffb11a}
+.gg-speed-tag{font:900 clamp(24px,6vw,64px) Montserrat,sans-serif;letter-spacing:-.05em;animation:gg-spell-tag 1s cubic-bezier(.2,1.4,.4,1) both}.gg-speed-tag.lightning{color:#eaf2ff;text-shadow:0 0 20px #9fc4ff,0 0 48px #4d7fff;animation:gg-spell-lightning .9s cubic-bezier(.2,1.2,.4,1) both}.gg-speed-tag.fast{color:white;text-shadow:0 0 20px #ff3b3b,0 0 46px #ff2020;animation:gg-spell-fast .8s cubic-bezier(.15,.9,.3,1) both}.gg-speed-tag.quick{color:#ffecec;text-shadow:0 0 20px #ff5a5a,0 0 50px #ff4040b8}
+.gg-combo-fx{margin-top:16px;font:900 clamp(20px,4vw,42px) Montserrat,sans-serif;color:#7fc0ff;text-shadow:0 0 26px #60a4ffa6,0 0 56px #4884ff59;animation:gg-spell-tag 1s cubic-bezier(.2,1.4,.4,1) both}.gg-combo-fx small{font-size:.6em}
+@keyframes gg-fx-lifetime{0%,90%{opacity:1}100%{opacity:0}}
+@keyframes gg-spell-tag{0%{opacity:0;transform:scale(2) rotate(-6deg)}25%{opacity:1;transform:scale(1) rotate(0)}80%{opacity:1;transform:translateY(-10%)}100%{opacity:0;transform:translateY(-50%) scale(.8) rotate(2deg)}}
+@keyframes gg-spell-lightning{0%{opacity:0;transform:scale(1.7)}9%{opacity:1;transform:translate(-3%,-2%)}18%{transform:translate(3%,2%)}27%{transform:translate(-2%,-1%)}36%{transform:translate(2%,1%)}45%{transform:translate(-1%,0)}54%{transform:translate(1%,-1%)}63%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12%) scale(.9)}}
+@keyframes gg-spell-fast{0%{opacity:0;transform:translateX(-230%) skewX(-18deg)}42%{opacity:1;transform:skewX(-5deg)}58%{transform:translateX(4%)}80%{opacity:1;transform:none}100%{opacity:0;transform:translateX(80%)}}
+@media(prefers-reduced-motion:reduce){.gg-score-ring,.gg-score-particle{display:none}.gg-score-fx,.gg-speed-tag,.gg-combo-fx,.gg-skip-answer{animation:none}.gg-score-fx{animation:gg-fx-lifetime 1.2s linear forwards}}
+@media(prefers-reduced-motion:reduce){.gl-app .ctrl.game-entry:hover::before{animation:none}}
+@media(prefers-reduced-motion:reduce){.gg-ranking-dialog[open]{animation:none}}
+@media(prefers-reduced-motion:reduce){.gg-difficulty-dialog[open],.gg-playing .gg-play-title,.gg-playing .gg-right-cards,.gg-playing .gg-answer{animation:none}.gg-difficulty-options button,.gg-menu nav button,.gg-ranking-games button,.gg-ranking-levels button,.gg-ranking-mine{transition:none}.gg-difficulty-options button:hover,.gg-menu nav button:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.gg-expert-countdown span{animation:none;text-shadow:none}}

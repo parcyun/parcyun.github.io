@@ -67,7 +67,7 @@ export const gameGuides = [
     activity:'익숙한 표준어 하나 검색하기 → 지역별 표현 비교하기 → 가족·지역에서 들은 말과 연결하기',
   },
   {
-    id:'tenten-cross',name:'텐텐 크로스',english:'TenTen Cross',path:'/tenten-cross/',
+    id:'tenten-cross',name:'텐텐 크로스',english:'TenTen Cross',path:'/tentencross/',
     title:'힌트에서 낱말로, 낱말에서 새로운 십자말로',
     description:'Cross Check와 Super Summit, 문제·크기 설정부터 친구와 함께 풀기, 점수·랭킹까지 실제 화면으로 살펴보는 텐텐 크로스 가이드북.',
     thumbnail:'/images/guides/tenten/home.png',

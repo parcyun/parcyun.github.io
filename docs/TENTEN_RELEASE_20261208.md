@@ -1,10 +1,10 @@
 # TenTen Cross · 2026-12-08
 
-Public entry: https://parcyun.github.io/tenten-cross/
+Public entry: https://parcyun.github.io/tentencross/
 Runtime: https://tenten-cross-1093702239224.asia-northeast3.run.app/
 Guide: https://parcyun.github.io/dexterity/guidebook/tenten-cross/
 
-Pages redirects to the same-origin Cloud Run app, room API and SSE. Dedicated service/account and private Firestore checkpoints; single authoritative instance restores rooms after revision replacement. Two-hour rooms. Browser profiles/local rankings belong to the Cloud Run origin, separate from Pages. Real Google OAuth sign-in remains unverified.
+Frontend stays on Pages /tentencross/. Room API and SSE use the dedicated Cloud Run origin with exact-Origin CORS (https://parcyun.github.io), no cross-origin cookies. Existing root game-account.js, browser-profile.js and Firebase app name/persistence are shared unchanged with Spell Drill/GeoWeb/Satury. Same-origin browser profile name/id/version verified across service navigation. Google OAuth session uses the same origin/app; no new separate account store. Cloud Run remains the single room authority with private Firestore checkpoints and two-hour expiry.
 
 Validation: Playwright9 critical flows (both modes, full rounds, hints/wrong answers, next round, retry/result/ranking, two-browser co-op, subject sheet, first-visit intro, four widths);25 puzzle/room/Spell scoring tests;5 guidebook checks; Astro build. Final mobile4-width regression and live intro/screenshots/guide navigation smoke. Firestore recovery across revisions tested with disposable rooms.
 

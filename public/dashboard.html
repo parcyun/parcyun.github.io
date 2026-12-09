@@ -13,7 +13,7 @@
   let done=false; const finish=(ok)=>{if(done)return;done=true;ok?show():deny();};
   setTimeout(()=>finish(false),6000);
   // 비밀번호-시크릿 모델: sessionStorage 관리자 비번을 admin_check RPC로 검증.
-  const SUP='https://myeouecgpjxcddemexcg.supabase.co', KEY='sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  const SUP='https://studio-data-api-1093702239224.asia-northeast3.run.app', KEY='studio-public';
   const pw=(()=>{try{return sessionStorage.getItem('ps_admin_pw')}catch(e){return null}})();
   (async()=>{
     if(!pw){ finish(false); return; }
@@ -159,6 +159,6 @@ section{padding:64px 0}
 </footer>
 
 <script src="/share-widget.js" defer></script>
-<script src="/visitor-counter.js?v=20261116-hierarchy-1" defer></script>
+<script src="/visitor-counter.js?v=20261209-cloud-data-1" defer></script>
 </body>
 </html>

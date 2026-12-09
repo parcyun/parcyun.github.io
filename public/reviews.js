@@ -3,8 +3,8 @@
   var app = document.querySelector('[data-reviews-app]');
   if (!app || window.__psReviews) return;
   window.__psReviews = true;
-  var url = 'https://myeouecgpjxcddemexcg.supabase.co';
-  var key = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  var url = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+  var key = 'studio-public';
   var VOTER_KEY = 'ps_review_voter';
   var serviceContext = window.PSServiceContext;
   var serviceKey = serviceContext

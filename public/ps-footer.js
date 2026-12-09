@@ -91,7 +91,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   var reviewService = host.getAttribute('data-review-service') || '';
   var servicePath = host.getAttribute('data-service-path') || location.pathname;
   var siteUrl = host.getAttribute('data-site-url') || location.origin;
-  var ASSET_VERSION = '20261209-reactions-1';
+  var ASSET_VERSION = '20261209-cloud-data-1';
   var guideService = /^\/world-map\/?$/.test(servicePath) ? 'geoweb' : /^\/spell-drill\/?$/.test(servicePath) ? 'spell-drill' : /^\/satury\/?$/.test(servicePath) ? 'satury' : '';
   var guideNames = {geoweb:'지오웹','spell-drill':'스펠드릴',satury:'사투리'};
   var submissionServiceKey = window.PSServiceContext
@@ -293,7 +293,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
     applyComponentDesign(Object.entries(event.data.values || {}).map(function (entry) { return { property: entry[0], value: entry[1] }; }));
     setVars();
   });
-  if (!previewConfig) fetch('https://myeouecgpjxcddemexcg.supabase.co/rest/v1/rpc/list_component_design', {method:'POST', headers:{apikey:'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY',Authorization:'Bearer sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY','Content-Type':'application/json'}, body:JSON.stringify({p_component_key:'footer'})}).then(function (res) { return res.ok ? res.json() : []; }).then(applyComponentDesign).catch(function () {});
+  if (!previewConfig) fetch('https://studio-data-api-1093702239224.asia-northeast3.run.app/rest/v1/rpc/list_component_design', {method:'POST', headers:{apikey:'studio-public',Authorization:'Bearer studio-public','Content-Type':'application/json'}, body:JSON.stringify({p_component_key:'footer'})}).then(function (res) { return res.ok ? res.json() : []; }).then(applyComponentDesign).catch(function () {});
 
   var feedback = document.createElement('script');
   feedbackTrigger.addEventListener('click', function () {

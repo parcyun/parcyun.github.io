@@ -2,8 +2,8 @@
    [data-res-id] 속성이 있는 링크 클릭 시 조용히 집계. 실패해도 무동작(사용자 경험 영향 없음).
    [data-res-kind]="click"(기본)|"download". 스키마 미적용 시엔 그냥 실패→무시. */
 (function () {
-  var URL = 'https://myeouecgpjxcddemexcg.supabase.co';
-  var KEY = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  var URL = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+  var KEY = 'studio-public';
   if (window.__psTrack) return;
   window.__psTrack = true;
 

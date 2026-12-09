@@ -2,8 +2,8 @@
 // 의존성 없이 PostgREST/RPC 를 직접 호출. anon publishable 키는 공개돼도 안전(RLS 로 보호).
 // 읽기는 anon 키로만. 쓰기는 전부 admin_* RPC(비밀번호 검증, SECURITY DEFINER)로 처리하므로
 // 여기엔 select + rpc만 있으면 된다. (구 sbInsert/sbUpdate/sbDelete는 RPC 전환으로 제거됨)
-export const SUPABASE_URL = 'https://myeouecgpjxcddemexcg.supabase.co';
-export const SUPABASE_ANON_KEY = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+export const SUPABASE_URL = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+export const SUPABASE_ANON_KEY = 'studio-public';
 
 const REST = `${SUPABASE_URL}/rest/v1`;
 const HEADERS: Record<string, string> = {

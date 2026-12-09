@@ -119,8 +119,8 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   host.innerHTML = (showLinks ? footerLinks : '')
     + '<div class="ps-brand-fixed">'
     + '<button type="button" class="ps-brand-coffee" id="ps-coffee"><span class="ico">' + coffeeIcon + '</span><span id="' + (collaboration ? 'foot-contact-label' : 'foot-coffee-label') + '">' + (collaboration ? '협업 문의' : '커피 사주기') + '</span></button>'
-    + (showFeedback ? '<button type="button" class="ps-brand-feedback" id="foot-report" data-feedback-open>기능 개선 요청</button>' : '')
-    + (showReview ? '<a class="ps-brand-review" href="' + reviewHref + '">' + reviewLabel + '</a>' : '')
+    + '<button type="button" class="ps-brand-feedback" id="foot-report" data-feedback-open>기능 개선 요청</button>'
+    + '<a class="ps-brand-review" href="' + reviewHref + '">' + reviewLabel + '</a>'
     + (guideService ? '<button type="button" class="ps-brand-guide" id="foot-guidebook" data-guidebook-href="/dexterity/guidebook/' + guideService + '/" data-guidebook-title="' + guideNames[guideService] + ' 가이드북" aria-haspopup="dialog" aria-expanded="false">가이드북 보기</button>' : '')
     + '<span class="ps-brand-text">Designed by <span class="ps-signature">parcyun studio</span><a href="https://www.instagram.com/parcyun" class="ps-ig" target="_blank" rel="noopener">' + instagramIcon + '@parcyun</a></span>'
     + '</div>'
@@ -136,6 +136,25 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
     + '<p class="coffee-notice">입력한 이메일과 내용은 문의 확인 및 답장에만 사용됩니다. 학생 등 다른 사람의 개인정보는 적지 말아 주세요. <a href="/privacy/" target="_blank" rel="noopener">개인정보처리방침</a></p>'
     + '<p id="coffee-send-status" role="status" aria-live="polite"></p><button type="submit" class="coffee-mail" id="coffee-send">발송</button></form>'
     + '</div></div>';
+  var brandMenu = host.querySelector('.ps-brand-fixed');
+  var feedbackTrigger = host.querySelector('#foot-report');
+  var reviewLink = host.querySelector('.ps-brand-review');
+  var afterPublicMenus = reviewLink.nextElementSibling;
+  function syncAdminMenus() {
+    var isAdmin = false;
+    if (!previewConfig) {
+      try { isAdmin = Boolean(sessionStorage.getItem('ps_admin_pw')); } catch (_) {}
+    }
+    if (showReview || isAdmin) {
+      if (!reviewLink.parentNode) brandMenu.insertBefore(reviewLink, afterPublicMenus);
+    } else reviewLink.remove();
+    if (showFeedback || isAdmin) {
+      if (!feedbackTrigger.parentNode) brandMenu.insertBefore(feedbackTrigger, reviewLink.parentNode ? reviewLink : afterPublicMenus);
+    } else feedbackTrigger.remove();
+  }
+  syncAdminMenus();
+  listen(window, 'ps-admin-change', syncAdminMenus);
+  listen(window, 'pageshow', syncAdminMenus);
   if (guideService) { var guideScript=document.createElement('script');guideScript.src=new URL('game-guidebook.js?v=20261119-1',source||location.href).href;document.head.appendChild(guideScript); }
   if (previewConfig && previewConfig.enabled) host.addEventListener('click', function (event) {
     if (event.target.closest && event.target.closest('a[href]')) event.preventDefault();
@@ -277,8 +296,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   if (!previewConfig) fetch('https://myeouecgpjxcddemexcg.supabase.co/rest/v1/rpc/list_component_design', {method:'POST', headers:{apikey:'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY',Authorization:'Bearer sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY','Content-Type':'application/json'}, body:JSON.stringify({p_component_key:'footer'})}).then(function (res) { return res.ok ? res.json() : []; }).then(applyComponentDesign).catch(function () {});
 
   var feedback = document.createElement('script');
-  var feedbackTrigger = document.querySelector('[data-feedback-open]');
-  if (feedbackTrigger) feedbackTrigger.addEventListener('click', function () {
+  feedbackTrigger.addEventListener('click', function () {
     if (!window.__psFeedbackOpenReady) window.__psPendingFeedbackOpen = true;
   });
   var feedbackUrl = new URL(source ? new URL('feedback-board.js', source).href : '/feedback-board.js', location.href);

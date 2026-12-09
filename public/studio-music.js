@@ -55,8 +55,9 @@
     }
   }
   function pause(){
-    const request=++action;wantsPlay=false;autoplayBlocked=false;save();render();
-    fadeTo(0).then(done=>{if(done&&request===action){audio.pause();save();render();}});
+    action++;wantsPlay=false;autoplayBlocked=false;
+    fadeSerial++;finishFade?.(false);finishFade=null;
+    audio.pause();save();render();
   }
   async function leave(url){
     const request=++action;autoplayBlocked=false;save();
@@ -85,7 +86,7 @@
     action++;wantsPlay=false;button.title='음원을 불러오지 못했습니다. 다시 재생해 주세요.';
     audio.removeAttribute('src');save();render();
   });
-  audio.addEventListener('ended',()=>{index=(index+1)%tracks.length;resumeTime=0;load();play();});
+  audio.addEventListener('ended',()=>{if(!wantsPlay)return;index=(index+1)%tracks.length;resumeTime=0;load();play();});
   let savedAt=0;
   audio.addEventListener('timeupdate',()=>{if(Math.abs(audio.currentTime-savedAt)>=5){savedAt=audio.currentTime;save();}});
   document.addEventListener('click',event=>{
@@ -93,11 +94,11 @@
     const link=event.target.closest?.('a[href]');
     if(!link||link.hasAttribute('download')||(link.target&&link.target!=='_self'))return;
     const url=new URL(link.href,location.href);
-    if(!['http:','https:'].includes(url.protocol)||window.psPageLifecycle.eligible(url))return;
+    if(!['http:','https:'].includes(url.protocol)||window.psPageLifecycle?.eligible(url))return;
     event.preventDefault();leave(url.href);
   },true);
   document.addEventListener('astro:before-preparation',event=>{
-    if(!window.psPageLifecycle.eligible(event.to)){event.preventDefault();leave(event.to.href);}
+    if(!window.psPageLifecycle?.eligible(event.to)){event.preventDefault();leave(event.to.href);}
   });
   window.addEventListener('pagehide',()=>{action++;fadeSerial++;finishFade?.(false);save();audio.pause();});
   window.addEventListener('pageshow',event=>{if(event.persisted&&wantsPlay)play();});

@@ -30,10 +30,12 @@ test('first input never restarts saved manual pause or double-toggles the music 
  const saved=setup({index:0,time:12,playing:false});saved.documentEvents.click({type:'click',isTrusted:true,target:{}});await tick();assert.equal(saved.audio.src,'');
  const blocked=setup(null,true);await tick();blocked.unblock();blocked.documentEvents.click({type:'click',isTrusted:true,target:blocked.button});await tick();assert.equal(blocked.audio.paused,true);
 });
-test('autoplay fades in, pause fades out, and both tracks alternate',async()=>{
+test('manual pause is immediate and suppresses an already queued end event',async()=>{
  const s=setup();await tick();assert.equal(s.audio.volume,0);await s.advance(750);assert.equal(s.audio.volume,.5);await s.advance(750);assert.equal(s.audio.volume,1);
  assert.equal(s.audio.paused,false);assert.match(s.audio.src,/christmas/);
- s.events.click();assert.equal(s.audio.paused,false);await s.advance();assert.equal(s.audio.paused,true);assert.equal(s.audio.volume,0);
+ s.audio.currentTime=14;s.events.click();assert.equal(s.audio.paused,true);
+ s.audio.listeners.ended();await s.advance();assert.match(s.audio.src,/christmas/);
+ assert.equal(s.audio.currentTime,14);assert.equal(JSON.parse(s.storage.get('ps-studio-music-v1')).playing,false);
  s.events.click();await tick();
  s.audio.listeners.ended();await tick();assert.equal(s.title.textContent,'Slow Side of Sunday');assert.match(s.audio.src,/sunday/);
  s.audio.listeners.ended();await tick();assert.equal(s.title.textContent,'I love this Christmas city');

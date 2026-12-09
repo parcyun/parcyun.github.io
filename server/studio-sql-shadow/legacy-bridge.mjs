@@ -16,6 +16,15 @@ for (const [name, fields, fieldTypes, isVoid] of contract) {
     sql:'select public.'+name+'('+fieldTypes.map((type,i)=>'$'+(i+1)+'::'+type).join(',')+') as payload'};
   queries.set(name,[...(queries.get(name)||[]),spec]);
 }
+// The old REST API also allowed one direct table insert. Keep it on the same writer.
+queries.set('studio_legacy_guestbook_insert',[{
+  fields:['p_context','p_name','p_message','p_approved','p_created_at'],
+  fieldTypes:['text','text','text','boolean','text'],
+  isVoid:false,
+  sql:`insert into public.guestbook(context,name,message,approved,created_at)
+        values ($1::text,$2::text,$3::text,$4::boolean,$5::timestamptz)
+        returning jsonb_build_object('id',id) as payload`,
+}]);
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/;
 const plain = value => value && typeof value === 'object' && !Array.isArray(value);
 const json = (res,status,payload) => {
@@ -32,6 +41,7 @@ const send = (res,isVoid,payload) => {
 function valid(type,data) {
   if (data === null || type === 'jsonb') return true;
   if (type === 'text') return typeof data === 'string';
+  if (type === 'boolean') return typeof data === 'boolean';
   if (type === 'text[]') return Array.isArray(data) && data.every(item => typeof item === 'string');
   if (type === 'integer') return Number.isInteger(data) && data >= -2147483648 && data <= 2147483647;
   return Number.isSafeInteger(data) || (typeof data === 'string' && /^-?[0-9]{1,19}$/.test(data));

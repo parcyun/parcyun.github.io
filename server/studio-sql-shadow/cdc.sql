@@ -8,7 +8,8 @@ create table studio_cdc.applied (
   primary key(direction,commit_lsn)
 );
 create table studio_cdc.allowed_relations (
-  relation regclass primary key
+  relation regclass primary key,
+  source_table text unique
 );
 
 create function studio_cdc.apply_envelope(p_direction text,p_lsn pg_lsn,p_data jsonb)
@@ -26,8 +27,10 @@ begin
   for ev in select value from jsonb_array_elements(p_data->'change') loop
     -- Non-public provider or checkpoint schemas are always outside this migration.
     if ev->>'schema' is distinct from 'public' then continue; end if;
-    rel := to_regclass(format('%I.%I',ev->>'schema',ev->>'table'));
-    if rel is null or not exists(select 1 from studio_cdc.allowed_relations a where a.relation=rel) then
+    select a.relation into rel from studio_cdc.allowed_relations a
+    where (a.source_table=ev->>'table' or
+      (a.source_table is null and a.relation=to_regclass(format('%I.%I',ev->>'schema',ev->>'table'))));
+    if rel is null then
       raise exception 'Unmapped public relation in WAL transaction';
     end if;
     if ev->>'kind' is null or ev->>'kind' not in ('insert','update','delete') then

@@ -123,14 +123,17 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
       var like = document.createElement('button');
       like.type = 'button';
       like.className = 'ps-feedback-like';
-      like.setAttribute('aria-label', '공감');
-      like.textContent = '공감 ' + Number(post.like_count || 0).toLocaleString('ko-KR');
+      function renderLike(liked, count) {
+        like.classList.toggle('is-liked', liked);
+        like.setAttribute('aria-pressed', String(liked));
+        like.textContent = (liked ? '공감함 ' : '공감 ') + Number(count || 0).toLocaleString('ko-KR');
+      }
+      renderLike(post.liked === true, post.like_count);
       like.addEventListener('click', function () {
         like.disabled = true;
         rpc('toggle_feedback_like', { p_post_id: post.id, p_voter_id: voterId() })
           .then(function (result) {
-            like.classList.toggle('is-liked', !!result.liked);
-            like.textContent = (result.liked ? '공감함 ' : '공감 ') + Number(result.like_count).toLocaleString('ko-KR');
+            renderLike(result.liked === true, result.like_count);
           })
           .catch(function () { status.textContent = '공감 처리에 실패했습니다. 잠시 후 다시 시도해 주세요.'; })
           .finally(function () { like.disabled = false; });
@@ -145,9 +148,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
 
   function loadPosts() {
     list.textContent = '게시글을 불러오는 중…';
-    return (serviceKey === 'all'
-      ? rpc('list_all_feedback')
-      : rpc('list_feedback', { p_service_key: serviceKey }))
+    return rpc('list_feedback_with_reaction', { p_service_key: serviceKey, p_voter_id: voterId() })
       .then(renderPosts)
       .catch(function () { list.textContent = '게시글을 불러오지 못했습니다.'; });
   }

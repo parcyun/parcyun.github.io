@@ -20,7 +20,8 @@ test('feedback requests stay scoped to the current service', async () => {
   const feedback = await read('public/feedback-board.js');
   const footer = await read('public/ps-footer.js');
 
-  assert.match(feedback, /list_feedback[^]*p_service_key/);
+  assert.match(feedback, /list_feedback_with_reaction', \{ p_service_key: serviceKey, p_voter_id: voterId\(\)/);
+  assert.match(feedback, /renderLike\(post\.liked === true, post\.like_count\)/);
   assert.match(feedback, /submit_feedback[^]*p_service_key/);
   assert.match(footer, /__psPendingFeedbackOpen/);
   assert.match(feedback, /__psFeedbackOpenReady/);
@@ -67,12 +68,12 @@ test('public footer and reviews bust caches for the dedicated TenTen service', a
   ]);
   const expected = '20261030-motion-1';
   assert.match(component, /service-context\.js\?v=20261208-tenten-scope-1/);
-  assert.match(component, /ps-footer\.js\?v=20261209-controls-1/);
+  assert.match(component, /ps-footer\.js\?v=20261209-reactions-1/);
   for (const source of [spell, preview]) {
     assert.match(source, new RegExp(`service-context\\.js\\?v=${expected}`));
-    assert.match(source, source === spell ? /ps-footer\.js\?v=20261209-controls-1/ : /ps-footer\.js\?v=20261116-footer-3/);
+    assert.match(source, source === spell ? /ps-footer\.js\?v=20261209-reactions-1/ : /ps-footer\.js\?v=20261116-footer-3/);
   }
   assert.match(reviewsPage, new RegExp(`review-viewport\\.js\\?v=${expected}`));
   assert.match(reviewsPage, /reviews\.js\?v=20261208-tenten-scope-1/);
-  assert.match(footer, /ASSET_VERSION = '20261208-tenten-scope-1'/);
+  assert.match(footer, /ASSET_VERSION = '20261209-reactions-1'/);
 });

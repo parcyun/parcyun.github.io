@@ -91,7 +91,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   var reviewService = host.getAttribute('data-review-service') || '';
   var servicePath = host.getAttribute('data-service-path') || location.pathname;
   var siteUrl = host.getAttribute('data-site-url') || location.origin;
-  var ASSET_VERSION = '20261208-tenten-scope-1';
+  var ASSET_VERSION = '20261209-reactions-1';
   var guideService = /^\/world-map\/?$/.test(servicePath) ? 'geoweb' : /^\/spell-drill\/?$/.test(servicePath) ? 'spell-drill' : /^\/satury\/?$/.test(servicePath) ? 'satury' : '';
   var guideNames = {geoweb:'지오웹','spell-drill':'스펠드릴',satury:'사투리'};
   var submissionServiceKey = window.PSServiceContext

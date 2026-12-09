@@ -1,0 +1,5 @@
+.gcloudignore
+node_modules/
+*.test.mjs
+.env
+.env.*

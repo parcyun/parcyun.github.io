@@ -1,0 +1,108 @@
+{
+  "version": "20261209",
+  "scope": "Vocabulary data and adapted clues; separate from the game code, interface and character artwork.",
+  "sources": [
+    {
+      "id": "krdict-2026-11",
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/",
+      "downloadPage": "https://krdict.korean.go.kr/download/downloadPopup",
+      "downloadUrl": "https://krdict.korean.go.kr/dicBatchDownload?seq=223",
+      "downloadSha256": "347fe2d225ff2adb48e4ca04fc7ad2004ff4b051b16925b3f43f4d8ce9584adc",
+      "sourceCreatedAt": "2026-11-19",
+      "retrievedAt": "2026-12-09",
+      "license": "CC-BY-SA-2.0-KR",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+      "policyUrl": "https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo",
+      "attribution": "국립국어원 한국어기초사전. 표제어와 뜻풀이를 발췌·선택하고 게임용 메타데이터를 추가했습니다. CC BY-SA 2.0 KR.",
+      "modifications": [
+        "2~5음절 표제어만 선택",
+        "다의어별 한 뜻풀이 선택",
+        "앞뒤 공백 제거",
+        "학교급별 편집 난도와 양 학기 사용 메타데이터 추가"
+      ],
+      "notReused": [
+        "용례",
+        "사진",
+        "음성",
+        "동영상"
+      ]
+    },
+    {
+      "id": "wordnet-3.0",
+      "title": "Princeton WordNet 3.0",
+      "url": "https://wordnet.princeton.edu/",
+      "downloadUrl": "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/wordnet.zip",
+      "downloadSha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+      "retrievedAt": "2026-12-09",
+      "license": "WordNet-3.0",
+      "licenseUrl": "https://wordnet.princeton.edu/license-and-commercial-use",
+      "fullLicenseText": "WordNet Release 3.0\n\nThis software and database is being provided to you, the LICENSEE, by  \nPrinceton University under the following license.  By obtaining, using  \nand/or copying this software and database, you agree that you have  \nread, understood, and will comply with these terms and conditions.:  \n  \nPermission to use, copy, modify and distribute this software and  \ndatabase and its documentation for any purpose and without fee or  \nroyalty is hereby granted, provided that you agree to comply with  \nthe following copyright notice and statements, including the disclaimer,  \nand that the same appear on ALL copies of the software, database and  \ndocumentation, including modifications that you make for internal  \nuse or for distribution.  \n  \nWordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  \n  \nTHIS SOFTWARE AND DATABASE IS PROVIDED \"AS IS\" AND PRINCETON  \nUNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  \nIMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  \nUNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  \nABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  \nOF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  \nINFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  \nOTHER RIGHTS.  \n  \nThe name of Princeton University or Princeton may not be used in  \nadvertising or publicity pertaining to distribution of the software  \nand/or database.  Title to copyright in this software, database and  \nany associated documentation shall at all times remain with  \nPrinceton University and LICENSEE agrees to preserve same.  \n",
+      "modifications": [
+        "2~5글자 교육과정 기본 어휘와 교집합",
+        "빈도가 높은 lemma sense 우선",
+        "일부 뜻풀이를 학생용으로 간결히 풀어 씀",
+        "한 표제어당 한 뜻풀이",
+        "출제 정답은 대문자 표기"
+      ],
+      "attribution": "WordNet 3.0 Copyright 2006 by Princeton University. All rights reserved. Full license and disclaimer are reproduced above."
+    },
+    {
+      "id": "moe-2022-english",
+      "title": "교육부 고시 제2022-33호 [별책14] 영어과 교육과정, 별표3 기본 어휘 목록",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "parsedWith": "Kordoc parse_document + parse_pages 278-386 (전체 파싱 200000자 절단 뒤 부록 범위를 별도 추출)",
+      "localSource": "/Users/parcyun/Downloads/Codex/Artifacts/tenten-corpus-20261209/sources/[별책14] 영어과 교육과정.hwp",
+      "sourceSha256": "0e006d706ba2666ec32135ce2d8e739cd3748764559492e04fb7a3e04b77aeb6",
+      "twoToFiveLetterCandidates": 1470,
+      "role": "영어 정답 표제어 선택 및 난도 보조 근거. 어휘 목록에서 영어 뜻풀이를 복사하지 않았습니다."
+    }
+  ],
+  "recordFiles": {
+    "korean": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/general.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    },
+    "english": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/english.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    },
+    "국어": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/korean-subject.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    },
+    "수학": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/math.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    },
+    "과학": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/science.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    },
+    "사회": {
+      "url": "https://parcyun.github.io/tentencross/lexicon/social.json",
+      "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
+    }
+  },
+  "provenanceFiles": [
+    "https://parcyun.github.io/tentencross/lexicon/provenance-general.json",
+    "https://parcyun.github.io/tentencross/lexicon/curriculum-humanities/provenance-humanities.json",
+    "https://parcyun.github.io/tentencross/lexicon/provenance-stem.json"
+  ],
+  "koreanDictionary": {
+    "attribution": "국립국어원 한국어기초사전·표준국어대사전. 표제어와 한 뜻을 선택하고 일부 표현을 게임용으로 다듬었으며 학습 분류를 추가했습니다. 사진·음성·영상·용례는 사용하지 않았습니다.",
+    "license": "CC BY-SA 2.0 KR",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+    "appliesTo": "Korean dictionary extracts and their adaptations in source JSON and generated word data. Redistribute these adaptations under the same license.",
+    "policyUrls": [
+      "https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo",
+      "https://www.korean.go.kr/front/page/pageView.do?page_id=P000508"
+    ]
+  },
+  "classification": {
+    "meaning": "Dictionary source and subject-specific meaning checked; not a claim of Ministry approval.",
+    "difficulty": "Editorial school difficulty. Dictionary foreign-learner level is not a Korean school grade. Science/social studies begin from Grade3; easy is a difficulty tier within the actual grade band.",
+    "curriculum": "2022 revised curriculum standards, separating direct concepts from supporting reading/inquiry/problem-solving vocabulary.",
+    "semester": "Exact EBS 2022 revised textbook-course keyword evidence where available; remaining or shared words appear in both semesters. Publishers and grades differ; this is not a nationwide fixed semester allocation."
+  }
+}

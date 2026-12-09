@@ -1,0 +1,112 @@
+{
+  "version": "20261209",
+  "subjects": {
+    "korean": {
+      "unique": 1349,
+      "levels": {
+        "easy": 350,
+        "med": 450,
+        "hard": 349,
+        "challenge": 200
+      },
+      "semesters": {
+        "1": 1349,
+        "2": 1349,
+        "common": 1349
+      },
+      "added": 1305
+    },
+    "english": {
+      "unique": 1300,
+      "levels": {
+        "easy": 250,
+        "med": 300,
+        "hard": 500,
+        "challenge": 250
+      },
+      "semesters": {
+        "1": 1300,
+        "2": 1300,
+        "common": 1300
+      },
+      "added": 1236
+    },
+    "국어": {
+      "unique": 1100,
+      "levels": {
+        "easy": 168,
+        "med": 233,
+        "hard": 324,
+        "challenge": 375
+      },
+      "semesters": {
+        "1": 1082,
+        "2": 1081,
+        "common": 1063
+      },
+      "alignment": {
+        "direct": 368,
+        "supporting": 732
+      },
+      "added": 1062
+    },
+    "수학": {
+      "unique": 1380,
+      "levels": {
+        "easy": 230,
+        "med": 338,
+        "hard": 165,
+        "challenge": 647
+      },
+      "semesters": {
+        "1": 1359,
+        "2": 1357,
+        "common": 1336
+      },
+      "alignment": {
+        "direct": 419,
+        "supporting": 961
+      },
+      "added": 1342
+    },
+    "과학": {
+      "unique": 1204,
+      "levels": {
+        "easy": 379,
+        "med": 194,
+        "hard": 483,
+        "challenge": 148
+      },
+      "semesters": {
+        "1": 1186,
+        "2": 1186,
+        "common": 1168
+      },
+      "alignment": {
+        "direct": 88,
+        "supporting": 1116
+      },
+      "added": 1171
+    },
+    "사회": {
+      "unique": 1100,
+      "levels": {
+        "easy": 220,
+        "med": 395,
+        "hard": 337,
+        "challenge": 148
+      },
+      "semesters": {
+        "1": 1049,
+        "2": 1049,
+        "common": 998
+      },
+      "alignment": {
+        "direct": 333,
+        "supporting": 767
+      },
+      "added": 1078
+    }
+  },
+  "allUnique": 6666
+}

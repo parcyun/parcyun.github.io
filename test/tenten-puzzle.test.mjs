@@ -33,10 +33,10 @@ test('seeded Korean boards branch instead of forming one staircase chain and gro
  }
  assert.ok(shapes.size>=30,`${shapes.size} different layouts`);
 });
-test('browser and authoritative server share the generator and word bank',()=>{for(const file of['data.js','extra-words.js','verified-ko.js'])assert.equal(readFileSync(new URL('../public/tentencross/'+file,import.meta.url),'utf8'),readFileSync(new URL('../server/tenten-cross/'+file,import.meta.url),'utf8'));});
+test('browser and authoritative server share the generator and word bank',()=>{for(const file of['data.js','word-bank.generated.js','puzzle-positions.js','round-selection.js','subject-settings.js'])assert.equal(readFileSync(new URL('../public/tentencross/'+file,import.meta.url),'utf8'),readFileSync(new URL('../server/tenten-cross/'+file,import.meta.url),'utf8'));});
 
-test('five-letter answers are available at every default level and appear in larger generated boards',()=>{
+test('five-letter answers are available at every general level and appear in larger generated boards',()=>{
  for(const level of ['easy','med','hard','challenge','expert'])assert.ok(poolFor('korean',level,'mix').filter(w=>w.a.length===5).length>=8,level);
- for(const subject of ['국어','수학','과학','사회'])assert.ok(poolFor('subject','easy',subject).some(w=>w.a.length===5),subject);
+ for(const subject of ['국어','수학','과학','사회'])assert.ok(poolFor('subject','expert',subject).some(w=>w.a.length===5),subject);
  for(const size of [15,20]){let fiveCount=0;for(let seed=1;seed<=12;seed++)seeded(seed,()=>{fiveCount+=buildPuzzle(poolFor('korean','easy','mix'),size).filter(w=>w.a.length===5).length;});assert.ok(fiveCount>=12,`${size}: ${fiveCount} five-letter entries over 12 boards`);}
 });

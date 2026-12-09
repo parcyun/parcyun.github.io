@@ -1,0 +1,110 @@
+{
+  "createdAt": "2026-12-09",
+  "license": "CC BY-SA 2.0 KR (사전 뜻풀이 및 그에 근거한 풀이)",
+  "counts": {
+    "math": {
+      "total": 1380,
+      "coreCount": 419,
+      "contextCount": 961,
+      "alignment": {
+        "direct": 419,
+        "supporting": 961
+      },
+      "levels": {
+        "easy": 230,
+        "med": 338,
+        "hard": 165,
+        "challenge": 647
+      },
+      "grades": {
+        "초1-2": 230,
+        "초3-6": 338,
+        "중": 165,
+        "고": 647
+      },
+      "semesters": {
+        "[1, 2]": 1336,
+        "[2]": 21,
+        "[1]": 23
+      },
+      "singleSemesterCount": 44
+    },
+    "science": {
+      "total": 1204,
+      "coreCount": 0,
+      "contextCount": 1204,
+      "alignment": {
+        "supporting": 1116,
+        "direct": 88
+      },
+      "levels": {
+        "easy": 379,
+        "hard": 483,
+        "med": 194,
+        "challenge": 148
+      },
+      "grades": {
+        "초3-6": 573,
+        "중": 483,
+        "고": 148
+      },
+      "semesters": {
+        "[1, 2]": 1168,
+        "[1]": 18,
+        "[2]": 18
+      },
+      "singleSemesterCount": 36
+    }
+  },
+  "definitionSources": [
+    {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/download/downloadPopup",
+      "download": "https://krdict.korean.go.kr/dicBatchDownload?seq=223",
+      "creationDate": "2026-11-19",
+      "license": "CC BY-SA 2.0 KR",
+      "licenseUrl": "https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo"
+    },
+    {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://stdict.korean.go.kr/",
+      "license": "CC BY-SA 2.0 KR",
+      "licenseUrl": "https://www.korean.go.kr/front/page/pageView.do?page_id=P000508"
+    }
+  ],
+  "curriculumSources": [
+    {
+      "title": "[별책8] 수학과 교육과정.hwp",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "rawSha256": "aab8eed59ecf244223d04afad75f4cf5ac5085fadcfc3cf52c2f6d54ddfc7856",
+      "parsedSha256": "ce9918722320ae21450633f213bd9afca8ca8314dd65951d57e7878b1d03f9a7",
+      "pages": 265,
+      "parser": "Kordoc parse_pages",
+      "truncated": false
+    },
+    {
+      "title": "[별책9] 과학과 교육과정.hwp",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "rawSha256": "d049caa5b3e7420a0505345dc70ca325faf65a18468ba393eec103b44b78c790",
+      "parsedSha256": "987633efd86b43e82d6ad09b258a360717d7696762abf37fde04071792db176a",
+      "pages": 290,
+      "parser": "Kordoc parse_pages",
+      "truncated": false
+    }
+  ],
+  "method": [
+    "문서 분석은 Kordoc parse_pages로 수학265쪽·과학290쪽 전체 추출. 원문과 청크별 마크다운 보존.",
+    "수학 core는 해당 교육과정 용어와 기호 목록에서 추출. 수학 맥락 어휘는 수량·측정·위치·달력·금융 생활 문제와의 연계 사유를 별도 기록.",
+    "과학은 실제 성취기준에 연결되는 개념과 동식물 관찰 예시를 구분. 동물·식물 예시는 공식 필수 암기 용어라는 뜻이 아님.",
+    "사전의 단어 표제어만 사용하고 동음이의어 및 전문 분야별 뜻을 구분. 다의어 오류와 답이 포함된 풀이는 재서술, 불명확한 뜻은 제외.",
+    "사전 학습 등급을 학교 학년으로 대체하지 않음. 난이도는 편집 판단이며 학년군은 성취기준에 근거.",
+    "EBS2022개정 강좌 3·6학년 양 학기 키워드의 정확 교집합만 단일 학기 배정. 나머지 공통을 임의로 짝홀 배정하지 않음.",
+    "전문 뜻이 확인되지 않거나 대학 전문 개념을 무리하게 끼워 넣어야 하는 후보는 제외."
+  ],
+  "limitations": [
+    "수학 전체 항목은 공식 수학 용어 목록이 아니다. 핵심 용어와 사용자가 허용한 생활·문제해결 맥락 어휘를 구분했다.",
+    "초등 과학은 별책9의 초3~6 성취기준에 연결된다. 초1~2 과학 성취기준을 만들지 않았다.",
+    "학기 분류는 확인한 EBS3·6학년 강좌의 어휘 근거 범위이며, 모든 출판사·학교의 진도나 전체 학년의 학기 배정과 일치한다고 주장하지 않는다.",
+    "사전의 출전 있는 용례와 이미지·음원 등 멀티미디어를 재사용하지 않았다."
+  ]
+}

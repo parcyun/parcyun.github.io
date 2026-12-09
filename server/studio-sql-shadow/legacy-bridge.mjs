@@ -1,24 +1,47 @@
 import { createServer } from 'node:http';
-import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
+import { createHmac, timingSafeEqual } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { Pool } from 'pg';
 
-const queries = Object.freeze({
-  toggle_feedback_like: { field: 'p_post_id', sql: 'select public.toggle_feedback_like($1::bigint,$2::text) as payload' },
-  toggle_review_like: { field: 'p_review_id', sql: 'select public.toggle_review_like($1::bigint,$2::text) as payload' },
-});
+const contract = JSON.parse(readFileSync(new URL('./legacy-write-contract.json', import.meta.url), 'utf8'));
+const types = new Set(['text','text[]','integer','bigint','jsonb']);
+const queries = new Map();
+for (const [name, fields, fieldTypes, isVoid] of contract) {
+  if (!/^[a-z_][a-z_0-9]+$/.test(name) || fields.length !== fieldTypes.length ||
+      !fields.every(field=>/^p_[a-z_][a-z_0-9]*$/.test(field)) || !fieldTypes.every(type=>types.has(type))) {
+    throw Error('Invalid captured RPC contract');
+  }
+  const spec = {fields,fieldTypes,isVoid,
+    sql:'select public.'+name+'('+fieldTypes.map((type,i)=>'$'+(i+1)+'::'+type).join(',')+') as payload'};
+  queries.set(name,[...(queries.get(name)||[]),spec]);
+}
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/;
 const plain = value => value && typeof value === 'object' && !Array.isArray(value);
 const json = (res,status,payload) => {
   res.writeHead(status,{'content-type':'application/json','cache-control':'no-store','x-content-type-options':'nosniff'});
   res.end(JSON.stringify(payload));
 };
+const send = (res,isVoid,payload) => {
+  if (isVoid) {
+    res.writeHead(204,{'cache-control':'no-store','x-content-type-options':'nosniff'});
+    return res.end();
+  }
+  return json(res,200,payload);
+};
+function valid(type,data) {
+  if (data === null || type === 'jsonb') return true;
+  if (type === 'text') return typeof data === 'string';
+  if (type === 'text[]') return Array.isArray(data) && data.every(item => typeof item === 'string');
+  if (type === 'integer') return Number.isInteger(data) && data >= -2147483648 && data <= 2147483647;
+  return Number.isSafeInteger(data) || (typeof data === 'string' && /^-?[0-9]{1,19}$/.test(data));
+}
 async function rawBody(req) {
   const chunks = [];
   let size = 0;
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > 4096) return null;
+    if (size > 65536) return null;
     chunks.push(chunk);
   }
   return Buffer.concat(chunks);
@@ -41,35 +64,38 @@ export function makeBridge(pool, secret, now = Date.now) {
         let body;
         try { body=JSON.parse(raw); } catch { return json(res,400,{message:'Invalid body'}); }
         if (!plain(body) || Object.keys(body).length !== 3 || !uuid.test(body.requestId || '') ||
-            typeof body.rpc !== 'string' || !Object.hasOwn(queries,body.rpc) || !plain(body.args) ||
-            Object.keys(body.args).length !== 2) return json(res,400,{message:'Invalid RPC'});
-        const { field, sql } = queries[body.rpc];
-        const id = body.args[field];
-        const voter = body.args.p_voter_id;
-        if (!Number.isSafeInteger(id) || id < 1 || typeof voter !== 'string' ||
-            !/^[a-zA-Z0-9_-]{16,128}$/.test(voter)) return json(res,400,{message:'Invalid RPC arguments'});
-        const digest = createHash('sha256').update(JSON.stringify([body.rpc,id,voter])).digest('hex');
+            typeof body.rpc !== 'string' || !queries.has(body.rpc) || !plain(body.args)) return json(res,400,{message:'Invalid RPC'});
+        const spec = queries.get(body.rpc).find(({fields,fieldTypes}) =>
+          fields.length===Object.keys(body.args).length && fields.every((field,i)=>
+            Object.hasOwn(body.args,field) && valid(fieldTypes[i],body.args[field])));
+        if (!spec) return json(res,400,{message:'Invalid RPC arguments'});
+        const values = spec.fields.map((field,i)=>spec.fieldTypes[i]==='jsonb' && body.args[field]!==null ?
+          JSON.stringify(body.args[field]) : body.args[field]);
+        const digest = createHmac('sha256',secret).update('receipt-v1\0').update(JSON.stringify([body.rpc,spec.fields,values])).digest('hex');
         const db = await pool.connect();
         try {
           await db.query('begin');
           await db.query('insert into studio_bridge.receipts(id,digest) values ($1,$2) on conflict do nothing',[body.requestId,digest]);
-          const { rows: [receipt] } = await db.query('select digest,response from studio_bridge.receipts where id=$1 for update',[body.requestId]);
+          const { rows: [receipt] } = await db.query('select digest,response,response is not null as stored from studio_bridge.receipts where id=$1 for update',[body.requestId]);
           if (receipt.digest !== digest) {
             await db.query('rollback');
             return json(res,409,{message:'Request ID already used'});
           }
           let payload = receipt.response;
-          if (payload === null) {
-            ({ rows: [{ payload }] } = await db.query(sql,[id,voter]));
-            await db.query('update studio_bridge.receipts set response=$2::jsonb where id=$1',[body.requestId,JSON.stringify(payload)]);
+          if (!receipt.stored) {
+            await db.query('set local role anon');
+            ({ rows: [{ payload }] } = await db.query(spec.sql,values));
+            await db.query('set local role none');
+            await db.query('update studio_bridge.receipts set response=$2::jsonb where id=$1',[body.requestId,JSON.stringify(spec.isVoid ? null : payload)]);
           }
           await db.query('commit');
-          return json(res,200,payload);
+          return send(res,spec.isVoid,payload);
         } catch (error) {
           await db.query('rollback').catch(() => {});
           throw error;
         } finally { db.release(); }
-      } catch {
+      } catch (error) {
+        if (error?.code === 'P0001') return json(res,400,{message:error.message.slice(0,300)});
         return json(res,503,{message:'Bridge unavailable'});
       }
     }

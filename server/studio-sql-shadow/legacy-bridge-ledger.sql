@@ -16,6 +16,5 @@ create table studio_bridge.receipts (
 grant connect on database studio_api_compat to studio_bridge_probe;
 grant usage on schema public, studio_bridge to studio_bridge_probe;
 grant select, insert, update on studio_bridge.receipts to studio_bridge_probe;
-grant execute on function public.toggle_feedback_like(bigint,text),
-  public.toggle_review_like(bigint,text) to studio_bridge_probe;
+grant anon to studio_bridge_probe;
 commit;

@@ -28,7 +28,7 @@ export function openFirstVisitGuide({force=false}={}){
  const nav=node('nav','tenten-onboarding-nav');nav.setAttribute('aria-label',en?'Guide pages':'가이드 페이지');
  const prev=node('button','',en?'Previous':'이전'),count=node('span'),next=node('button','',en?'Next':'다음');prev.type=next.type='button';count.setAttribute('aria-live','polite');nav.append(prev,count,next);
  const start=node('button','tenten-onboarding-start',en?'Start playing':'시작하기');start.type='button';
- function render(){const item=steps[page];title.textContent=item[0];text.textContent=item[1];image.hidden=!item[2];if(item[2]){image.src=`/images/guides/tenten/${item[2]}.png`;image.alt=item[0]+(en?' — game screen':' · 실제 게임 화면');}sign.hidden=page!==0;prev.disabled=page===0;next.disabled=page===steps.length-1;count.textContent=`${page+1} / ${steps.length}`;dialog.scrollTop=0;}
+ function render(){const item=steps[page];title.textContent=item[0];text.textContent=item[1];image.hidden=!item[2];if(item[2]){image.src=`/images/guides/tenten/v052/${item[2]}.png`;image.alt=item[0]+(en?' — game screen':' · 실제 게임 화면');}sign.hidden=page!==0;prev.disabled=page===0;next.disabled=page===steps.length-1;count.textContent=`${page+1} / ${steps.length}`;dialog.scrollTop=0;}
  prev.onclick=()=>{if(page){page--;render();}};next.onclick=()=>{if(page<steps.length-1){page++;render();}};start.onclick=()=>dialog.close();
  dialog.append(kicker,heading,image,text,sign,guide,nav,start);document.body.append(dialog);
  dialog.addEventListener('close',()=>{try{localStorage.setItem(seenKey,'seen');}catch{}dialog.remove();},{once:true});render();dialog.showModal();

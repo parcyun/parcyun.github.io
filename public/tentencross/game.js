@@ -4,7 +4,7 @@ import {openTenTenRanking} from './ranking-ui.js?v=20261208-cells-rank';
 import {createMusicPlayer} from './music.js';
 import {createCooperative} from './cooperative.js';
 import {createBoardViewport} from './board-viewport.js?v=20261209-board-font';
-import {openFirstVisitGuide} from './onboarding.js?v=20261208-summit-states';
+import {openFirstVisitGuide} from './onboarding.js?v=20261209-guide-v052';
 import {createSubjectSettings} from './subject-settings.js?v=20261209-corpus';
 import {positions} from './puzzle-positions.js';
 import {mountGameTools} from '/game-settings-layout.js?v=20261208-polish';

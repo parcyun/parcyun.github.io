@@ -24,7 +24,7 @@ export class Rooms{
  const i=Number(action.index),w=r.words[i];if(!w&&action.type!=='submitAll')throw Error('낱말을 다시 선택해 주세요.');
  const filled=w=>positions(w).every(p=>r.values[`${p.r},${p.c}`]);const correct=w=>positions(w).every(p=>r.values[`${p.r},${p.c}`]===p.ch);
  if(action.type==='focus'){r.wordTimes[i]??=this.now();return this.view(r);}
- if(action.type==='hint'){if(r.solved.includes(i))return this.view(r);r.hintCounts||={};r.hintCounts[i]=(r.hintCounts[i]||0)+1;r.wordTimes[i]??=this.now();if(!r.hinted.includes(i))r.hinted.push(i);const point=positions(w).find(p=>r.values[`${p.r},${p.c}`]!==p.ch);if(point)r.values[`${point.r},${point.c}`]=point.ch;if(r.config.mode==='submit')r.submissionState=r.words.every(filled)?'ready':'editing';this.publish(r,{type:'hint',actor:p.id,index:i});return this.view(r);}
+ if(action.type==='hint'){if(r.solved.includes(i))return this.view(r);r.hintCounts||={};r.hintCounts[i]=(r.hintCounts[i]||0)+1;r.wordTimes[i]??=this.now();if(!r.hinted.includes(i))r.hinted.push(i);const point=positions(w).find(p=>r.values[`${p.r},${p.c}`]!==p.ch);if(point)r.values[`${point.r},${point.c}`]=point.ch;if(r.config.mode==='submit')r.submissionState=r.words.every(filled)?'ready':'editing';this.publish(r,{type:'hint',actor:p.id,index:i,cell:point?`${point.r},${point.c}`:null});return this.view(r);}
  let amount=0,answer='';if(action.type==='answer'){
   const raw=Array.isArray(action.cells)?action.cells:String(action.answer||'').trim().normalize('NFC').toUpperCase().split('');
   const cells=Array.from({length:w.a.length},(_,j)=>String(raw[j]||'').normalize('NFC').toUpperCase());

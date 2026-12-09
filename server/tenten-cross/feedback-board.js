@@ -3,8 +3,8 @@
   if (window.__psFeedbackBoard) return;
   window.__psFeedbackBoard = true;
 
-  var SUPABASE_URL = 'https://myeouecgpjxcddemexcg.supabase.co';
-  var SUPABASE_ANON_KEY = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  var SUPABASE_URL = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+  var SUPABASE_ANON_KEY = 'studio-public';
   var VOTER_KEY = 'ps_feedback_voter';
   var serviceKey = window.__psFeedbackServiceKey || 'other';
   var submissionServiceKey = window.__psFeedbackSubmissionServiceKey || 'other';

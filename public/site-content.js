@@ -9,8 +9,8 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   if (window.__psContent) return;
   window.__psContent = true;
 
-  var SB_URL = 'https://myeouecgpjxcddemexcg.supabase.co';
-  var SB_KEY = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  var SB_URL = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+  var SB_KEY = 'studio-public';
   var PW_KEY = 'ps_admin_pw';
   var SEL = 'h1,h2,h3,h4,h5,h6,p,li,figcaption,blockquote,dd,dt,summary,span,a,button,label,legend,td,th';
   var INLINE = { A: 1, STRONG: 1, EM: 1, B: 1, I: 1, BR: 1, SPAN: 1, SMALL: 1, MARK: 1, U: 1, CODE: 1 };

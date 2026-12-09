@@ -47,7 +47,7 @@ async function rawBody(req) {
   return Buffer.concat(chunks);
 }
 
-export function makeBridge(pool, secret, now = Date.now) {
+export function makeBridge(pool, secret, now = Date.now, authoritative = false) {
   if (!/^[0-9a-f]{64}$/.test(secret)) throw Error('Bridge requires a dedicated secret');
   return createServer({ requestTimeout: 8000 }, async (req,res) => {
     if (req.method === 'POST' && req.url === '/bridge') {
@@ -84,6 +84,7 @@ export function makeBridge(pool, secret, now = Date.now) {
           let payload = receipt.response;
           if (!receipt.stored) {
             await db.query('set local role anon');
+            if (authoritative) await db.query('select studio_runtime.guard_write()');
             ({ rows: [{ payload }] } = await db.query(spec.sql,values));
             await db.query('set local role none');
             await db.query('update studio_bridge.receipts set response=$2::jsonb where id=$1',[body.requestId,JSON.stringify(spec.isVoid ? null : payload)]);
@@ -104,12 +105,12 @@ export function makeBridge(pool, secret, now = Date.now) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  if (process.env.PGDATABASE !== 'studio_api_compat' || process.env.PGUSER !== 'studio_bridge_probe') {
-    throw Error('Bridge rehearsal requires the isolated test database');
-  }
+  const primary=process.env.PGDATABASE==='studio_online_forward' && process.env.PGUSER==='studio_bridge_primary';
+  const rehearsal=process.env.PGDATABASE==='studio_api_compat' && process.env.PGUSER==='studio_bridge_probe';
+  if (!primary&&!rehearsal) throw Error('Unknown bridge target');
   const pool=new Pool({max:3,connectionTimeoutMillis:4000,statement_timeout:5000});
   pool.on('error',()=>console.error('Bridge pool connection error'));
-  const server=makeBridge(pool,process.env.STUDIO_BRIDGE_SECRET || '');
+  const server=makeBridge(pool,process.env.STUDIO_BRIDGE_SECRET || '',Date.now,primary);
   server.listen(Number(process.env.PORT || 8080),'0.0.0.0');
   process.once('SIGTERM',()=>server.close(()=>pool.end()));
 }

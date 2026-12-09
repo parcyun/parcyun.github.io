@@ -9,8 +9,8 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   var list = document.getElementById('career-list');
   if (!list || window.__psCareerTimeline) return;
   window.__psCareerTimeline = true;
-  var URL = 'https://myeouecgpjxcddemexcg.supabase.co';
-  var KEY = 'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY';
+  var URL = 'https://studio-data-api-1093702239224.asia-northeast3.run.app';
+  var KEY = 'studio-public';
 
   function request() {
     return fetch(URL + '/rest/v1/rpc/list_career_timeline', {

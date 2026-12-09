@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 
 const original = 'https://myeouecgpjxcddemexcg.supabase.co/rest/v1';
@@ -7,7 +6,8 @@ const staging = process.env.STUDIO_COMPAT_URL;
 const token = process.env.STUDIO_COMPAT_ID_TOKEN;
 assert.match(staging, /^https:\/\/studio-sql-compat-[a-z0-9-]+\.[a-z0-9.-]*run\.app$/);
 assert(token);
-const anon = readFileSync(new URL('../../public/feedback-board.js', import.meta.url), 'utf8').match(/SUPABASE_ANON_KEY = '([^']+)'/)[1];
+const anon = process.env.STUDIO_SOURCE_PUBLISHABLE_KEY;
+assert.match(anon || '', /^sb_publishable_/);
 const prodHeaders = { apikey: anon, authorization: 'Bearer ' + anon };
 const testHeaders = { 'x-serverless-authorization': 'Bearer ' + token };
 const voter = randomUUID();

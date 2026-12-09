@@ -84,7 +84,7 @@
   var showLinks = contextConfig ? contextConfig.showLinks : host.getAttribute('data-show-links') !== 'false';
   var reviewLabel = host.getAttribute('data-review-label') || '리뷰 남기기';
   var reviewService = host.getAttribute('data-review-service') || '';
-  var ASSET_VERSION = '20261030-motion-1';
+  var ASSET_VERSION = '20261209-cloud-data-1';
   var submissionServiceKey = window.PSServiceContext
     ? window.PSServiceContext.resolveSubmissionServiceKey(location.pathname, location.search, previewContext)
     : 'other';
@@ -183,7 +183,7 @@
     applyComponentDesign(Object.entries(event.data.values || {}).map(function (entry) { return { property: entry[0], value: entry[1] }; }));
     setVars();
   });
-  if (!previewConfig) fetch('https://myeouecgpjxcddemexcg.supabase.co/rest/v1/rpc/list_component_design', {method:'POST', headers:{apikey:'sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY',Authorization:'Bearer sb_publishable_qHxQM-Z6vVAk9YKMluyFSw_0_fo9sKY','Content-Type':'application/json'}, body:JSON.stringify({p_component_key:'footer'})}).then(function (res) { return res.ok ? res.json() : []; }).then(applyComponentDesign).catch(function () {});
+  if (!previewConfig) fetch('https://studio-data-api-1093702239224.asia-northeast3.run.app/rest/v1/rpc/list_component_design', {method:'POST', headers:{apikey:'studio-public',Authorization:'Bearer studio-public','Content-Type':'application/json'}, body:JSON.stringify({p_component_key:'footer'})}).then(function (res) { return res.ok ? res.json() : []; }).then(applyComponentDesign).catch(function () {});
 
   var feedback = document.createElement('script');
   var feedbackTrigger = document.querySelector('[data-feedback-open]');

@@ -16,22 +16,24 @@ assert.match(sourceHost, /^aws-[0-9]+-ap-northeast-1\.pooler\.supabase\.com$/);
 assert.match(sourceUser, /^studio_seed_[a-z0-9_]+\.[a-z0-9]+$/);
 assert.match(path, /^\/Users\/parcyun\/Downloads\/Codex\/studio-online-seed\.[a-zA-Z0-9]+\/public\.dump$/);
 assert.equal(process.env.PGHOST, '127.0.0.1');
-assert.equal(process.env.PGDATABASE, 'studio_online_seed');
+const keepForwardSlot = process.env.STUDIO_KEEP_FORWARD_SLOT === '1';
+assert.equal(process.env.PGDATABASE, keepForwardSlot ? 'studio_online_forward' : 'studio_online_seed');
 const sourceConfig = { host: sourceHost, port: 5432, database: 'postgres', user: sourceUser,
   password: process.env.STUDIO_SEED_PASSWORD, ssl: { ca: readFileSync(caFile, 'utf8'), rejectUnauthorized: true },
   connectionTimeoutMillis: 5000, statement_timeout: 15000 };
 const source = new Client(sourceConfig);
 const exporter = new Client(sourceConfig);
 const target = new Client({ connectionTimeoutMillis: 5000, statement_timeout: 15000 });
-const slot = role + '_probe';
+const slot = keepForwardSlot ? 'studio_forward_1209' : role + '_probe';
 let hasSlot = false;
+let completed = false;
 let step = 'connect';
 try {
   await Promise.all([source.connect(), exporter.connect(), target.connect()]);
   const tables = await target.query("select count(*)::int n from pg_tables where schemaname='public'");
   assert.equal(tables.rows[0].n, 0, 'Target must be empty');
   step = 'create-slot';
-  await source.query("select pg_create_logical_replication_slot($1,'wal2json',true)", [slot]);
+  await source.query("select pg_create_logical_replication_slot($1,'wal2json',$2)", [slot,!keepForwardSlot]);
   hasSlot = true;
   step = 'export-snapshot';
   await exporter.query('begin isolation level repeatable read read only');
@@ -63,6 +65,11 @@ try {
     const { status } = await transferOne(source, target, { slot, direction: 'forward', seedSnapshot: snap.logical });
     if (status === 'caught-up') {
       const { rows: [r] } = await target.query("select count(*)::int n from studio_cdc.allowed_relations");
+      if (keepForwardSlot) {
+        await target.query("create table studio_cdc.forward_seed(id boolean primary key check(id),slot text not null,seed_snapshot text not null)");
+        await target.query('insert into studio_cdc.forward_seed values (true,$1,$2)', [slot,snap.logical]);
+      }
+      completed = true;
       console.log(JSON.stringify({ tables: r.n, reachedCaughtUp: true, ...stats }));
       break;
     }
@@ -74,7 +81,7 @@ try {
   console.error('Online seed failed at', step, ':', error.code || 'uncoded');
   process.exitCode = 1;
 } finally {
-  if (hasSlot) {
+  if (hasSlot && (!keepForwardSlot || !completed)) {
     try { await source.query('select pg_drop_replication_slot($1)', [slot]); }
     catch { console.error('Explicit slot cleanup failed; inspect the probe slot'); process.exitCode = 1; }
   }

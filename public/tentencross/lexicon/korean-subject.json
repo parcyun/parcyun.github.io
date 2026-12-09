@@ -1505,8 +1505,8 @@
     "id": "ko-subject-38276-1",
     "a": "기사문",
     "q": "보고 들은 사실이나 정보를 객관적으로 전달하는 글.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -1516,11 +1516,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "10공국1-06-01"
+        "6국06-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -14817,8 +14820,8 @@
     "id": "ko-subject-71879-1",
     "a": "의사소통",
     "q": "생각이나 말 등이 서로 통함.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -14828,11 +14831,14 @@
       "version": "2022",
       "domain": "듣기·말하기·쓰기",
       "standardCodes": [
-        "9국01-01"
+        "6국01-06"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "토의에 협력적으로 참여하며 서로의 의견을 비교하고 조정한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "토의에서 의견을 비교·조정하는 의사소통 활동의 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -15201,8 +15207,8 @@
     "id": "ko-subject-25217-1",
     "a": "검색어",
     "q": "주로 인터넷상에서 입력하는, 찾고자 하는 자료와 관련된 단어.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -15212,11 +15218,14 @@
       "version": "2022",
       "domain": "듣기·말하기·쓰기",
       "standardCodes": [
-        "9국01-01"
+        "6국06-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "정보 검색 도구를 활용하여 자신의 목적에 맞는 매체 자료를 찾는다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "목적에 맞는 정보 검색과 자료 탐색에 쓰는 개념·도구이다. 해설에 검색어 만들기가 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -16545,8 +16554,8 @@
     "id": "ko-subject-74636-1",
     "a": "재방송",
     "q": "라디오나 텔레비전 등에서 이미 방송했던 프로그램을 다시 방송함.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -16560,7 +16569,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -17089,8 +17101,8 @@
     "id": "ko-subject-49692-1",
     "a": "등장인물",
     "q": "소설, 연극, 영화 등에 나오는 인물.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -17100,11 +17112,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "9국05-05"
+        "6국05-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "소설이나 극을 읽고 인물, 사건, 배경을 파악한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "소설이나 극의 인물·사건·배경을 파악하는 내용이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -17121,8 +17136,8 @@
     "id": "ko-subject-54977-1",
     "a": "멀티미디어",
     "q": "컴퓨터를 통하여 영상, 음성, 문자 등과 같은 다양한 정보 매체를 복합적으로 만든 장치나 소프트웨어의 형태.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -17132,11 +17147,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국06-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -17633,8 +17651,8 @@
     "id": "ko-subject-15907-1",
     "a": "사투리",
     "q": "일부 지방에서만 쓰는, 표준어가 아닌 말.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -17648,7 +17666,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "표준어와 방언의 기능을 파악하고 언어 공동체와 국어생활과의 관계를 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "표준어와 방언의 기능 및 언어 공동체의 국어생활을 탐구하는 내용이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -19105,8 +19126,8 @@
     "id": "ko-subject-600209-1",
     "a": "이모티콘",
     "q": "컴퓨터나 휴대 전화에서 감정, 느낌 등을 전달할 때 사용하는 이미지.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -19116,11 +19137,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국06-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -19201,8 +19225,8 @@
     "id": "ko-subject-73833-1",
     "a": "자서전",
     "q": "자기의 일생을 소재로 하여 스스로 짓거나, 남에게 말하여 쓰도록 한 전기.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -19212,11 +19236,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "9국05-05"
+        "6국05-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "작가의 의도를 생각하며 작품을 읽는다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "작가의 의도를 생각하며 읽는 자기 삶의 기록 유형이다. 필수 작품 갈래 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -19457,8 +19484,8 @@
     "id": "ko-subject-57234-1",
     "a": "맞춤법",
     "q": "한 언어를 글자로 적을 때에 지켜야 하는 정해진 규칙.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -19468,11 +19495,14 @@
       "version": "2022",
       "domain": "문법",
       "standardCodes": [
-        "9국04-06"
+        "6국04-06"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글과 담화에 쓰인 단어 및 문장, 띄어쓰기를 민감하게 살펴 바르게 고치는 태도를 지닌다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "단어·문장·띄어쓰기를 살펴 바르게 고치는 국어생활의 규칙이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -19969,8 +19999,8 @@
     "id": "ko-subject-73061-1",
     "a": "일간지",
     "q": "날마다 찍어 내는 신문.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -19984,7 +20014,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -20865,8 +20898,8 @@
     "id": "ko-subject-600710-1",
     "a": "기록물",
     "q": "어떤 사실을 기록한 글, 사진, 그림 등.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -20876,11 +20909,14 @@
       "version": "2022",
       "domain": "쓰기·글말",
       "standardCodes": [
-        "6국04-06"
+        "6국02-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -21473,8 +21509,8 @@
     "id": "ko-subject-15127-1",
     "a": "간행물",
     "q": "책, 신문, 그림 등 인쇄되어 세상에 나온 것.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -21484,11 +21520,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국02-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -21601,8 +21640,8 @@
     "id": "ko-subject-88161-1",
     "a": "회고록",
     "q": "지나간 일을 돌이켜 생각하며 적은 기록.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -21612,11 +21651,14 @@
       "version": "2022",
       "domain": "듣기·말하기·쓰기",
       "standardCodes": [
-        "9국01-01"
+        "6국05-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "작가의 의도를 생각하며 작품을 읽는다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "작가의 의도를 생각하며 읽는 자기 삶의 기록 유형이다. 필수 작품 갈래 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -21633,8 +21675,8 @@
     "id": "ko-subject-58383-1",
     "a": "백과사전",
     "q": "학문, 예술, 사회, 문화 등 모든 분야에 관한 많은 지식을 설명해 놓은 사전.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -21644,11 +21686,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국06-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "정보 검색 도구를 활용하여 자신의 목적에 맞는 매체 자료를 찾는다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "목적에 맞는 정보 검색과 자료 탐색에 쓰는 개념·도구이다. 해설에 검색어 만들기가 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -21793,8 +21838,8 @@
     "id": "ko-subject-79057-1",
     "a": "출판물",
     "q": "글, 그림, 악보 등을 인쇄하여 만든 책.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -21804,11 +21849,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국02-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -21857,8 +21905,8 @@
     "id": "ko-subject-93435-1",
     "a": "안내서",
     "q": "어떤 내용을 소개하여 알려 주는 책이나 글.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -21868,11 +21916,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "6국06-02"
+        "6국02-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -22145,8 +22196,8 @@
     "id": "ko-subject-84225-1",
     "a": "표준어",
     "q": "한 나라에서 공식적으로 쓰는 언어.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -22160,7 +22211,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "표준어와 방언의 기능을 파악하고 언어 공동체와 국어생활과의 관계를 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "표준어와 방언의 기능 및 언어 공동체의 국어생활을 탐구하는 내용이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -22401,8 +22455,8 @@
     "id": "ko-subject-26010-1",
     "a": "중계방송",
     "q": "한 방송국의 방송을 다른 방송국이 연결하여 내보내는 방송.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -22416,7 +22470,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -22465,8 +22522,8 @@
     "id": "ko-subject-26088-1",
     "a": "경험담",
     "q": "자신이 실제로 해 보거나 겪어 본 일에 대한 이야기.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -22476,11 +22533,14 @@
       "version": "2022",
       "domain": "듣기·말하기·쓰기",
       "standardCodes": [
-        "9국01-01"
+        "6국03-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "체험한 일에 대한 감상을 나타내는 글을 쓴다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "직접 체험한 일과 감상을 나타내는 글의 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -23393,8 +23453,8 @@
     "id": "ko-subject-75835-1",
     "a": "주간지",
     "q": "일주일에 한 번씩 펴내는 신문.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -23408,7 +23468,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -23841,8 +23904,8 @@
     "id": "ko-subject-601655-1",
     "a": "명장면",
     "q": "영화나 연극 등에서 대단히 좋은 장면.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -23852,11 +23915,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "10공국1-05-02"
+        "6국05-04"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "인상적인 부분을 중심으로 작품에 대한 의견을 나눈다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "인상적인 부분을 중심으로 작품에 대한 의견을 나누는 활동의 어휘이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -23969,8 +24035,8 @@
     "id": "ko-subject-71858-1",
     "a": "의인화",
     "q": "사람이 아닌 것을 사람에 빗대어 표현함.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -23980,11 +24046,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "9국05-01"
+        "6국05-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "비유적 표현의 효과에 유의하여 작품을 감상한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "작품의 비유적 표현과 그 효과를 이해하기 위한 표현 방법이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -24001,8 +24070,8 @@
     "id": "ko-subject-73036-1",
     "a": "인쇄물",
     "q": "인쇄된 물건.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -24012,11 +24081,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "10공국1-06-01"
+        "6국02-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -24929,8 +25001,8 @@
     "id": "ko-subject-68147-1",
     "a": "외래어",
     "q": "다른 나라에서 들어온 말로 국어처럼 쓰이는 단어.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -24944,7 +25016,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -25249,8 +25324,8 @@
     "id": "ko-subject-73503-1",
     "a": "자료집",
     "q": "일정한 분야의 자료를 모아서 엮은 책.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -25260,11 +25335,14 @@
       "version": "2022",
       "domain": "읽기·독해 지원 어휘",
       "standardCodes": [
-        "10공국1-02-01"
+        "6국01-05"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "자료를 선별하여 핵심 정보를 중심으로 내용을 구성하고 매체를 활용하여 발표한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "핵심 정보를 선별해 매체를 활용하여 발표하는 활동에서 작성하거나 참고하는 자료이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -25537,8 +25615,8 @@
     "id": "ko-subject-93420-1",
     "a": "한자어",
     "q": "한자에 기초하여 만들어진 말.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -25552,7 +25630,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -25985,8 +26066,8 @@
     "id": "ko-subject-78261-2",
     "a": "짜임새",
     "q": "글, 이론 등의 내용이 체계를 잘 갖춘 상태.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -25996,11 +26077,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "10공국1-05-02"
+        "6국03-05"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "쓰기 과정을 점검⋅조정하며 글을 쓰고, 글 전체를 대상으로 통일성 있게 고쳐 쓴다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "글 전체의 통일성을 점검하고 고쳐 쓰는 활동의 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27649,8 +27733,8 @@
     "id": "ko-subject-15185-1",
     "a": "계간지",
     "q": "일 년에 네 번 계절마다 발행되는 잡지나 논문집.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27660,11 +27744,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "10공국1-06-01"
+        "6국06-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27841,8 +27928,8 @@
     "id": "ko-subject-18841-1",
     "a": "고유어",
     "q": "외국에서 들어온 말이 아닌, 한 민족이 본래부터 가지고 있는 말.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27852,11 +27939,14 @@
       "version": "2022",
       "domain": "듣기·말하기·쓰기",
       "standardCodes": [
-        "9국01-01"
+        "6국04-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -28129,8 +28219,8 @@
     "id": "ko-subject-41005-1",
     "a": "관용구",
     "q": "오랫동안 관습적으로 쓰이며 특별한 의미를 가지게 된 두 개 이상의 단어로 이루어진 짧은 말.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -28144,7 +28234,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -28161,8 +28254,8 @@
     "id": "ko-subject-41006-1",
     "a": "관용어",
     "q": "오랫동안 습관적으로 자주 쓰이면서 특별한 의미로 굳어진 말.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -28176,7 +28269,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -28385,8 +28481,8 @@
     "id": "ko-subject-31217-1",
     "a": "광고지",
     "q": "상품이나 서비스 등에 대하여 알리는 글이나 그림이 인쇄된 종이.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -28396,11 +28492,14 @@
       "version": "2022",
       "domain": "매체",
       "standardCodes": [
-        "10공국1-06-01"
+        "6국06-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -29505,8 +29604,8 @@
     "id": "ko-subject-38496-1",
     "a": "기행문",
     "q": "여행하며 보고 듣고 느끼고 경험한 것을 쓴 글.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -29516,11 +29615,14 @@
       "version": "2022",
       "domain": "문학",
       "standardCodes": [
-        "10공국1-05-02"
+        "6국03-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "체험한 일에 대한 감상을 나타내는 글을 쓴다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "직접 체험한 일과 감상을 나타내는 글의 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -30017,8 +30119,8 @@
     "id": "ko-subject-40833-1",
     "a": "논설문",
     "q": "읽는 이를 설득하기 위해 어떤 주제에 대한 자신의 생각이나 의견을 논리적으로 설명한 글.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -30028,11 +30130,14 @@
       "version": "2022",
       "domain": "읽기·쓰기 개념",
       "standardCodes": [
-        "6국02-01"
+        "6국03-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "적절한 근거를 사용하고 인용의 출처를 밝히며 주장하는 글을 쓴다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "근거와 인용 출처를 사용하여 주장하는 글의 유형이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -32801,8 +32906,8 @@
     "id": "ko-subject-55886-1",
     "a": "목적어",
     "q": "타동사가 쓰인 문장에서 동작의 대상이 되는 말.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -32812,11 +32917,14 @@
       "version": "2022",
       "domain": "문법",
       "standardCodes": [
-        "9국04-04"
+        "6국04-04"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "문장 성분을 이해하고 호응 관계가 올바른 문장을 구성한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "성취기준 해설에서 주어·목적어·서술어의 역할과 성분 간 호응을 학습하도록 명시한다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -33761,8 +33869,8 @@
     "id": "ko-subject-57035-1",
     "a": "발표문",
     "q": "발표하는 내용을 쓴 글.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -33772,11 +33880,14 @@
       "version": "2022",
       "domain": "쓰기·글말",
       "standardCodes": [
-        "6국04-06"
+        "6국01-05"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "자료를 선별하여 핵심 정보를 중심으로 내용을 구성하고 매체를 활용하여 발표한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "핵심 정보를 선별해 매체를 활용하여 발표하는 활동에서 작성하거나 참고하는 자료이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -35413,6 +35524,943 @@
     "source": {
       "title": "국립국어원 한국어기초사전",
       "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63012",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-72490-1",
+    "a": "인용문",
+    "q": "남의 말이나 글에서 따온 문장.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "6국03-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "적절한 근거를 사용하고 인용의 출처를 밝히며 주장하는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72490",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "72490",
+      "senseId": "1",
+      "headword": "인용문",
+      "originalDefinition": "남의 말이나 글에서 따온 문장.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-70642-1",
+    "a": "유의어",
+    "q": "뜻이 서로 비슷한 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "4국04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "단어와 단어 간의 의미 관계를 파악한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70642",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "70642",
+      "senseId": "1",
+      "headword": "유의어",
+      "originalDefinition": "뜻이 서로 비슷한 말.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-62867-1",
+    "a": "설명문",
+    "q": "읽는 이에게 어떤 사실이나 지식, 정보 등을 전달하고 이해시키기 위하여 객관적이고 논리적으로 쓴 글.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "6국03-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "알맞은 내용을 선정하여 대상의 특성이 나타나게 설명하는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62867",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "62867",
+      "senseId": "1",
+      "headword": "설명문",
+      "originalDefinition": "읽는 이에게 어떤 사실이나 지식, 정보 등을 전달하고 이해시키기 위하여 객관적이고 논리적으로 쓴 글.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-74506-1",
+    "a": "전자사전",
+    "q": "책으로 된 사전의 내용을 전자 기록 장치에 담아, 찾는 정보가 화면에 나타나도록 만든 사전.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "4국04-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "단어를 분류하고 국어사전을 활용하여 능동적인 국어 활동을 한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74506",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "74506",
+      "senseId": "1",
+      "headword": "전자사전",
+      "originalDefinition": "책으로 된 사전의 내용을 전자 기록 장치에 담아, 찾는 정보가 화면에 나타나도록 만든 사전.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-63246-1",
+    "a": "설명서",
+    "q": "일이나 사물의 내용, 이유, 사용법 등을 설명한 글.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "6국03-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "알맞은 내용을 선정하여 대상의 특성이 나타나게 설명하는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63246",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "63246",
+      "senseId": "1",
+      "headword": "설명서",
+      "originalDefinition": "일이나 사물의 내용, 이유, 사용법 등을 설명한 글.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-59656-1",
+    "a": "보고서",
+    "q": "연구하거나 조사한 것의 내용이나 결과를 알리는 문서나 글.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "4국03-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "절차와 결과가 드러나게 정확한 표현으로 보고하는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=59656",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "59656",
+      "senseId": "1",
+      "headword": "보고서",
+      "originalDefinition": "연구하거나 조사한 것의 내용이나 결과를 알리는 문서나 글.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-127778-348075",
+    "a": "문장성분",
+    "q": "문장을 구성하는 기능적 단위.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-04"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "문장 성분을 이해하고 호응 관계가 올바른 문장을 구성한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=127778&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "127778",
+      "senseCode": "348075",
+      "headword": "문장^성분",
+      "originalDefinition": "문장을 구성하는 기능적 단위. 주어·서술어·목적어·보어·관형어·부사어·독립어 따위가 있다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원뜻의 핵심 첫 문장을 발췌하고 상세 나열·예시를 생략함"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-261618-358277",
+    "a": "음성언어",
+    "q": "음성으로 나타내는 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "음성 언어 및 문자 언어의 특성을 이해하고 다양한 매체 자료에서 표현 효과를 평가한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=261618&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "261618",
+      "senseCode": "358277",
+      "headword": "음성^언어",
+      "originalDefinition": "음성으로 나타내는 말.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-424567-421213",
+    "a": "문자언어",
+    "q": "문자로 나타낸 말. 음성 언어에 상대하여 말을 글자로 적은 것을 이른다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "음성 언어 및 문자 언어의 특성을 이해하고 다양한 매체 자료에서 표현 효과를 평가한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=424567&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "424567",
+      "senseCode": "421213",
+      "headword": "문자^언어",
+      "originalDefinition": "문자로 나타낸 말. 음성 언어에 상대하여 말을 글자로 적은 것을 이른다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-127515-384443",
+    "a": "문장부호",
+    "q": "글에서 문장의 구조를 잘 드러내거나 글쓴이의 의도를 쉽게 전달하기 위하여 쓰는 여러 가지 부호. ‘.’, ‘?’, ‘!’, ‘,’, ‘:’ 따위가 있다.",
+    "level": "easy",
+    "gradeBand": "초1-2",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "2국04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "문장과 문장 부호를 알맞게 쓰고 한글에 호기심을 가진다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-direct-lower-elementary",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=127515&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "127515",
+      "senseCode": "384443",
+      "headword": "문장^부호",
+      "originalDefinition": "글에서 문장의 구조를 잘 드러내거나 글쓴이의 의도를 쉽게 전달하기 위하여 쓰는 여러 가지 부호. ‘.’, ‘?’, ‘!’, ‘,’, ‘:’ 따위가 있다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-267656-358214",
+    "a": "의인법",
+    "q": "사람이 아닌 것을 사람에 비겨 사람이 행동하는 것처럼 표현하는 수사법.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문학",
+      "standardCodes": [
+        "6국05-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "비유적 표현의 효과에 유의하여 작품을 감상한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267656&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "267656",
+      "senseCode": "358214",
+      "headword": "의인-법",
+      "originalDefinition": "사람이 아닌 것을 사람에 비겨 사람이 행동하는 것처럼 표현하는 수사법. 예를 들면 ‘꽃이 웃는다’, ‘강물은 말없이 흐른다’ 따위가 있다.",
+      "headwordUnit": "단어",
+      "spellingBasis": "표제어의 붙임표(-)는 복합어 분석 경계. 실제 표기에서는 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원뜻의 핵심 첫 문장을 발췌하고 상세 나열·예시를 생략함"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-313623-281907",
+    "a": "직유법",
+    "q": "비슷한 성질이나 모양을 가진 두 사물을 ‘같이’, ‘처럼’, ‘듯이’와 같은 연결어로 결합하여 직접 비유하는 수사법.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문학",
+      "standardCodes": [
+        "6국05-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "비유적 표현의 효과에 유의하여 작품을 감상한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=313623&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "313623",
+      "senseCode": "281907",
+      "headword": "직유-법",
+      "originalDefinition": "비슷한 성질이나 모양을 가진 두 사물을 ‘같이’, ‘처럼’, ‘듯이’와 같은 연결어로 결합하여 직접 비유하는 수사법. 예를 들면, ‘그는 여우처럼 교활하다.’, ‘내 누님같이 생긴 꽃이여.’ 따위가 있다.",
+      "headwordUnit": "단어",
+      "spellingBasis": "표제어의 붙임표(-)는 복합어 분석 경계. 실제 표기에서는 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원뜻의 핵심 첫 문장을 발췌하고 상세 나열·예시를 생략함"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-436288-180256",
+    "a": "비유법",
+    "q": "표현하고자 하는 대상을 다른 대상에 비유하여 표현하는 수사법.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문학",
+      "standardCodes": [
+        "6국05-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "비유적 표현의 효과에 유의하여 작품을 감상한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=436288&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "436288",
+      "senseCode": "180256",
+      "headword": "비유-법",
+      "originalDefinition": "표현하고자 하는 대상을 다른 대상에 비유하여 표현하는 수사법. 직유법, 은유법, 의인법, 의성법, 의태법, 풍유법, 제유법, 환유법, 중의법 따위가 있다.",
+      "headwordUnit": "단어",
+      "spellingBasis": "표제어의 붙임표(-)는 복합어 분석 경계. 실제 표기에서는 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원뜻의 핵심 첫 문장을 발췌하고 상세 나열·예시를 생략함"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-600652-1",
+    "a": "순우리말",
+    "q": "우리말 중에서 고유어만을 이르는 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=600652",
+      "entryId": "600652",
+      "senseId": "1",
+      "headword": "순우리말",
+      "originalDefinition": "우리말 중에서 고유어만을 이르는 말.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-80567-1",
+    "a": "토박이말",
+    "q": "어떤 언어에 원래부터 있던 말이나 그 말에 기초하여 새로 만들어진 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=80567",
+      "entryId": "80567",
+      "senseId": "1",
+      "headword": "토박이말",
+      "originalDefinition": "어떤 언어에 원래부터 있던 말이나 그 말에 기초하여 새로 만들어진 말.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-52624-1",
+    "a": "띄어쓰기",
+    "q": "글을 쓸 때, 각 낱말마다 띄어서 쓰는 일. 또는 그것에 관한 규칙.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "문법",
+      "standardCodes": [
+        "6국04-06"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "글과 담화에 쓰인 단어 및 문장, 띄어쓰기를 민감하게 살펴 바르게 고치는 태도를 지닌다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=52624",
+      "entryId": "52624",
+      "senseId": "1",
+      "headword": "띄어쓰기",
+      "originalDefinition": "글을 쓸 때, 각 낱말마다 띄어서 쓰는 일. 또는 그것에 관한 규칙.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-49285-1",
+    "a": "토론회",
+    "q": "어떤 문제에 대하여 여러 사람이 옳고 그름을 따지며 논의하는 모임.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "듣기·말하기",
+      "standardCodes": [
+        "6국01-07"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "절차와 규칙을 지키고 타당한 이유와 근거를 제시하며 토론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49285",
+      "entryId": "49285",
+      "senseId": "1",
+      "headword": "토론회",
+      "originalDefinition": "어떤 문제에 대하여 여러 사람이 옳고 그름을 따지며 논의하는 모임.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-71632-1",
+    "a": "의견서",
+    "q": "어떤 의견을 적은 문서.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "6국03-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "적절한 근거를 사용하고 인용의 출처를 밝히며 주장하는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71632",
+      "entryId": "71632",
+      "senseId": "1",
+      "headword": "의견서",
+      "originalDefinition": "어떤 의견을 적은 문서.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-79177-1",
+    "a": "체험담",
+    "q": "자신이 직접 겪은 일에 대한 이야기.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "읽기·쓰기",
+      "standardCodes": [
+        "6국03-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "체험한 일에 대한 감상을 나타내는 글을 쓴다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79177",
+      "entryId": "79177",
+      "senseId": "1",
+      "headword": "체험담",
+      "originalDefinition": "자신이 직접 겪은 일에 대한 이야기.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-74616-1",
+    "a": "저작권",
+    "q": "창작물에 대해 저작자나 그 권리를 이어받은 사람이 가지는 권리.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "매체",
+      "standardCodes": [
+        "6국06-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74616",
+      "entryId": "74616",
+      "senseId": "1",
+      "headword": "저작권",
+      "originalDefinition": "창작물에 대해 저작자나 그 권리를 이어받은 사람이 가지는 권리.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-krdict-81600-1",
+    "a": "초상권",
+    "q": "자신의 얼굴이 담긴 초상을 자신의 허락 없이 다른 사람이 사용할 수 없게 하는 권리.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "매체",
+      "standardCodes": [
+        "6국06-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=81600",
+      "entryId": "81600",
+      "senseId": "1",
+      "headword": "초상권",
+      "originalDefinition": "자신의 얼굴이 담긴 초상을 자신의 허락 없이 다른 사람이 사용할 수 없게 하는 권리.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-297022-1",
+    "a": "정보검색",
+    "q": "많은 자료나 데이터베이스에서 필요한 정보를 찾아내는 일이나 그 방법.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "매체",
+      "standardCodes": [
+        "6국06-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "정보 검색 도구를 활용하여 자신의 목적에 맞는 매체 자료를 찾는다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=297022&searchKeywordTo=3",
+      "targetCode": "297022",
+      "headword": "정보^검색",
+      "originalDefinition": "많은 양의 정보를 가진 데이터베이스에서 필요에 따라 원하는 정보를 찾아내는 일. 또는 그런 방법이나 절차.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR",
+      "adaptation": "원뜻의 의미를 유지하여 초등 독자가 이해하기 쉬운 표현으로 재서술"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "ko-upper-stdict-535157-1",
+    "a": "개인정보",
+    "q": "개인을 식별할 수 있는 정보. 이름, 주소, 주민 등록 번호, 전화번호, 직업, 사진 따위뿐만 아니라 다른 정보와 결합하면 개인을 알아볼 수 있는 정보까지 포함한다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "국어",
+    "curriculum": {
+      "version": "2022",
+      "domain": "매체",
+      "standardCodes": [
+        "6국06-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535157&searchKeywordTo=3",
+      "targetCode": "535157",
+      "headword": "개인^정보",
+      "originalDefinition": "개인을 식별할 수 있는 정보. 이름, 주소, 주민 등록 번호, 전화번호, 직업, 사진 따위뿐만 아니라 다른 정보와 결합하면 개인을 알아볼 수 있는 정보까지 포함한다.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
       "license": "CC BY-SA 2.0 KR"
     },
     "review": {

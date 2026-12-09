@@ -4039,8 +4039,8 @@
     "id": "social-15777-1",
     "a": "민주주의",
     "q": "주권이 국민에게 있고 국민을 위한 정치를 지향하는 사상.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4050,11 +4050,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사08-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4455,8 +4458,8 @@
     "id": "social-40088-1",
     "a": "노동조합",
     "q": "노동자 중심에서 더 좋은 근로 조건을 만들고 사회적, 경제적 지위를 향상시키기 위해 활동하는 단체.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4466,11 +4469,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4487,8 +4493,8 @@
     "id": "social-85701-1",
     "a": "행정부",
     "q": "대통령을 중심으로 국가의 행정을 맡아보는 기관.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4498,11 +4504,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사08-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주 국가에서 국가기관이 하는 일과 권력 분립을 이해하는 개념·역할이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4647,8 +4656,8 @@
     "id": "social-63330-1",
     "a": "선거구",
     "q": "의원이나 단체의 대표를 선출하기 위하여 거주 지역을 일정한 단위로 나눈 구역.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4658,11 +4667,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사08-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4679,8 +4691,8 @@
     "id": "social-26144-1",
     "a": "중소기업",
     "q": "돈이나 직원 수 또는 매출액과 규모 등이 대기업에 비해 상대적으로 작은 기업.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4690,11 +4702,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "10통사2-03-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4743,8 +4758,8 @@
     "id": "social-16191-1",
     "a": "강수량",
     "q": "일정한 기간 동안 일정한 곳에 비나 눈 등이 내려 생기는 물의 양.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4754,11 +4769,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사02-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -4967,8 +4985,8 @@
     "id": "social-601396-1",
     "a": "유네스코",
     "q": "교육이나 과학, 문화의 보급과 국제 교류 증진을 통한 국제간의 이해와 세계 평화를 추구하는 국제 연합 전문 기관. 본부는 프랑스 파리에 있다.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -4978,11 +4996,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사12-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "지구촌을 위협하는 다양한 문제들을 파악하고, 지속가능한 미래를 위한 해결 방안을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "지구촌 문제의 해결과 지속가능한 미래를 위한 국제 협력 주체의 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -5063,8 +5084,8 @@
     "id": "social-90541-1",
     "a": "협동조합",
     "q": "소비자나 농민, 어민, 중소기업자 등이 각자의 생활이나 사업을 좋게 만들기 위해 만든 협력 조직.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -5074,11 +5095,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "10통사2-03-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -5351,8 +5375,8 @@
     "id": "social-40085-1",
     "a": "노동력",
     "q": "일을 하는 데 쓰이는 사람의 정신적이고 육체적인 능력.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -5362,11 +5386,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "10통사2-03-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -5799,8 +5826,8 @@
     "id": "social-38615-1",
     "a": "국제기구",
     "q": "특정한 목적을 위해 둘 이상의 나라가 모여 활동을 하기 위해 만든 조직체.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -5810,11 +5837,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사12-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "지구촌을 위협하는 다양한 문제들을 파악하고, 지속가능한 미래를 위한 해결 방안을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "지구촌 문제의 해결과 지속가능한 미래를 위한 국제 협력 주체의 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -5991,8 +6021,8 @@
     "id": "social-30417-1",
     "a": "경작지",
     "q": "농사를 짓는 땅.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6002,11 +6032,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사01-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라 산지, 하천, 해안 지형의 위치를 확인하고 지형의 분포 특징을 탐구한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 지형 분포와 그 이용을 탐구할 때 만나는 토지 이용·해안 지형의 사례이다. 필수 지형 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6183,8 +6216,8 @@
     "id": "social-85724-1",
     "a": "해수면",
     "q": "바닷물의 표면.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6194,11 +6227,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사02-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6503,8 +6539,8 @@
     "id": "social-68615-1",
     "a": "온난화",
     "q": "지구의 기온이 높아지는 일.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6514,11 +6550,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사02-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6599,8 +6638,8 @@
     "id": "social-14174-1",
     "a": "간척지",
     "q": "바다나 호수 일부의 물을 빼내고 그곳을 흙으로 메워 만든 땅.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6610,11 +6649,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사01-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라 산지, 하천, 해안 지형의 위치를 확인하고 지형의 분포 특징을 탐구한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 지형 분포와 그 이용을 탐구할 때 만나는 토지 이용·해안 지형의 사례이다. 필수 지형 용어 목록이라는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6631,8 +6673,8 @@
     "id": "social-22552-1",
     "a": "계절풍",
     "q": "계절에 따라 일정한 방향으로 부는 바람.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6642,11 +6684,14 @@
       "version": "2022",
       "domain": "지리·환경",
       "standardCodes": [
-        "10통사1-03-01"
+        "6사02-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6887,8 +6932,8 @@
     "id": "social-40072-1",
     "a": "기본권",
     "q": "인간으로서 가지는 기본적인 권리.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6898,11 +6943,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사03-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "일상 사례에서 법의 의미와 역할을 이해하고, 헌법에 규정된 인권이 일상생활에서 구현되는 사례를 조사하여 인권 친화적 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "헌법에 규정된 인권이 일상생활에서 구현되는 사례를 학습하는 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -6983,8 +7031,8 @@
     "id": "social-24134-1",
     "a": "노동권",
     "q": "일할 능력이 있는 사람이 국가에 대하여 일할 기회를 요구할 수 있는 권리.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -6994,11 +7042,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -7111,8 +7162,8 @@
     "id": "social-47609-1",
     "a": "도시화",
     "q": "도시의 문화가 전해져서 도시가 아닌 곳이 도시처럼 됨. 또는 그렇게 만듦.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -7122,11 +7173,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사02-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "우리나라의 지역별 인구 분포의 특징을 알아보고, 이에 따른 문제점과 해결 방안을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "지역별 인구 분포의 특징과 인구 집중 문제를 탐구할 때 사용하는 개념이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -7495,8 +7549,8 @@
     "id": "social-61976-1",
     "a": "산업화",
     "q": "산업과 기술이 발달하여 생산이 기계화되고 인구의 도시 집중과 같은 특징을 가진 사회로 됨.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -7506,11 +7560,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "10통사2-03-02"
+        "6사07-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -8455,8 +8512,8 @@
     "id": "social-81631-1",
     "a": "투표권",
     "q": "투표할 수 있는 권리.",
-    "level": "challenge",
-    "gradeBand": "고",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -8466,11 +8523,14 @@
       "version": "2022",
       "domain": "일반사회·정치·권리",
       "standardCodes": [
-        "10통사2-01-02"
+        "6사08-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -25639,8 +25699,8 @@
     "id": "social-90727-1",
     "a": "식민지",
     "q": "힘이 센 다른 나라에게 정치적, 경제적으로 지배를 받는 나라.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -25654,7 +25714,10 @@
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "일제의 식민 통치와 이에 대한 저항이 사회와 생활에 미친 영향을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -26983,8 +27046,8 @@
     "id": "social-35951-1",
     "a": "근로자",
     "q": "정해진 시간에 육체적인 일이나 정신적인 일을 하고 돈을 받는 사람.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -26994,11 +27057,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27015,8 +27081,8 @@
     "id": "social-37821-1",
     "a": "기념관",
     "q": "어떤 사람이나 역사적 일을 기념하기 위해 세운 건물.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27026,11 +27092,14 @@
       "version": "2022",
       "domain": "일반사회·정치",
       "standardCodes": [
-        "9사(일사)04-02"
+        "6사06-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "일제의 식민 통치와 이에 대한 저항이 사회와 생활에 미친 영향을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27175,8 +27244,8 @@
     "id": "social-80582-1",
     "a": "친일파",
     "q": "일제 강점기에, 일본의 편에 서서 그들에게 도움을 주는 행위를 한 무리.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27186,11 +27255,14 @@
       "version": "2022",
       "domain": "일반사회·정치",
       "standardCodes": [
-        "9사(일사)04-02"
+        "6사06-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "일제의 식민 통치와 이에 대한 저항이 사회와 생활에 미친 영향을 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27303,8 +27375,8 @@
     "id": "social-56980-1",
     "a": "문화유산",
     "q": "다음 세대에 계승·상속할 만한 가치를 지닌 문화적 산물.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27314,11 +27386,14 @@
       "version": "2022",
       "domain": "역사",
       "standardCodes": [
-        "9역01-02"
+        "6사04-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "고려 시대의 다양한 역사 자료와 사회·문화 생활을 탐구하는 개념·사례이다. 성균관은 현재 뜻풀이가 가리키는 고려 시대 교육 기관 맥락을 따른다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27559,8 +27634,8 @@
     "id": "social-601407-1",
     "a": "재판관",
     "q": "재판에 대한 사무적인 일을 담당하며 재판 권한을 행사하는 법관.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27570,11 +27645,14 @@
       "version": "2022",
       "domain": "일반사회·정치",
       "standardCodes": [
-        "9사(일사)04-02"
+        "6사08-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주 국가에서 국가기관이 하는 일과 권력 분립을 이해하는 개념·역할이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27687,8 +27765,8 @@
     "id": "social-15666-1",
     "a": "사업가",
     "q": "전문적으로 사업을 하는 사람.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27698,11 +27776,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27719,8 +27800,8 @@
     "id": "social-69717-1",
     "a": "성균관",
     "q": "고려 시대 유학을 가르치던 최고의 교육 기관.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27730,11 +27811,14 @@
       "version": "2022",
       "domain": "역사·생활문화",
       "standardCodes": [
-        "9사(일사)02-01"
+        "6사04-03"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "고려 시대의 다양한 역사 자료와 사회·문화 생활을 탐구하는 개념·사례이다. 성균관은 현재 뜻풀이가 가리키는 고려 시대 교육 기관 맥락을 따른다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -27783,8 +27867,8 @@
     "id": "social-77278-1",
     "a": "중공업",
     "q": "부피에 비해 무게가 꽤 무거운 물건을 만드는 공업.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -27794,11 +27878,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사07-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -28807,8 +28894,8 @@
     "id": "social-72400-1",
     "a": "유권자",
     "q": "선거할 권리를 가진 사람.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -28818,11 +28905,14 @@
       "version": "2022",
       "domain": "일반사회·정치",
       "standardCodes": [
-        "9사(일사)04-02"
+        "6사08-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -29415,8 +29505,8 @@
     "id": "social-74236-1",
     "a": "생산량",
     "q": "어떠한 것이 일정한 기간 동안 생산되는 수량.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -29426,11 +29516,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사07-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -29479,8 +29572,8 @@
     "id": "social-91757-1",
     "a": "종업원",
     "q": "직장 등에서 어떤 업무에 종사하는 사람.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -29490,11 +29583,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -29799,8 +29895,8 @@
     "id": "social-600906-1",
     "a": "선거법",
     "q": "선거에 관한 법률.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -29810,11 +29906,14 @@
       "version": "2022",
       "domain": "일반사회·정치",
       "standardCodes": [
-        "9사(일사)04-02"
+        "6사08-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -31111,8 +31210,8 @@
     "id": "social-38111-1",
     "a": "기업가",
     "q": "이윤을 목적으로 생산, 판매, 서비스 등의 사업을 조직하고 경영하는 사람.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -31122,11 +31221,14 @@
       "version": "2022",
       "domain": "일반사회·경제",
       "standardCodes": [
-        "9사(일사)08-02"
+        "6사11-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -33447,8 +33549,8 @@
     "id": "social-68314-1",
     "a": "경복궁",
     "q": "서울에 있는 조선 시대의 궁궐. 조선 시대 궁궐 중 가장 먼저 지어진 곳으로 조선 왕조의 정궁이다.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -33458,11 +33560,14 @@
       "version": "2022",
       "domain": "역사·생활문화",
       "standardCodes": [
-        "9사(일사)02-01"
+        "6사05-01"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "supporting",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "조선 시대의 유교 문화와 사람들의 생활을 탐구하는 역사·건축 사례이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -34119,8 +34224,8 @@
     "id": "social-27098-1",
     "a": "유적지",
     "q": "역사적 유물이나 유적이 있는 곳.",
-    "level": "hard",
-    "gradeBand": "중",
+    "level": "med",
+    "gradeBand": "초3-6",
     "semesters": [
       1,
       2
@@ -34130,11 +34235,14 @@
       "version": "2022",
       "domain": "역사",
       "standardCodes": [
-        "9역01-02"
+        "6사04-02"
       ],
       "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
       "alignment": "direct",
-      "semesterBasis": "cross-semester"
+      "semesterBasis": "cross-semester",
+      "evidenceText": "역사 기록이나 유적과 유물에 나타난 고대 사람들의 생각과 생활을 추론한다.",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "역사 기록과 유적·유물을 통해 고대 사람들의 생각과 생활을 추론하는 탐구 장소이다."
     },
     "source": {
       "title": "국립국어원 한국어기초사전",
@@ -35810,5 +35918,2564 @@
       "curriculum": "reviewed",
       "difficulty": "editorial"
     }
+  },
+  {
+    "id": "social-upper-stdict-309119-361847",
+    "a": "지방자치",
+    "q": "지방의 행정을 지방 주민이 선출한 기관을 통하여 처리하는 제도.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "지역에서 이루어지는 민주주의 사례를 통해 주민 자치와 주민 참여의 중요성을 파악하고, 지역사회의 문제 해결에 참여하는 태도를 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=309119&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "309119",
+      "senseCode": "361847",
+      "headword": "지방^자치",
+      "originalDefinition": "지방의 행정을 지방 주민이 선출한 기관을 통하여 처리하는 제도.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-310846-508974",
+    "a": "지역사회",
+    "q": "한 지역의 일정한 범위 안에서 지연(地緣)에 따라 자연스럽게 이루어진 생활 공동체.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "지역에서 이루어지는 민주주의 사례를 통해 주민 자치와 주민 참여의 중요성을 파악하고, 지역사회의 문제 해결에 참여하는 태도를 기른다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=310846&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "310846",
+      "senseCode": "508974",
+      "headword": "지역^사회",
+      "originalDefinition": "한 지역의 일정한 범위 안에서 지연(地緣)에 따라 자연스럽게 이루어진 생활 공동체.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-38059-378305",
+    "a": "국가기관",
+    "q": "국정을 운영하기 위하여 설치한 입법·사법·행정 기관을 통틀어 이르는 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=38059&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "38059",
+      "senseCode": "378305",
+      "headword": "국가^기관",
+      "originalDefinition": "국정을 운영하기 위하여 설치한 입법·사법·행정 기관을 통틀어 이르는 말.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-399994-488855",
+    "a": "국회의원",
+    "q": "국민의 대표로 선거에 의해 뽑혀 국회를 이루는 구성원.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=399994&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "399994",
+      "senseCode": "488855",
+      "headword": "국회^의원",
+      "originalDefinition": "국민의 대표로서 국회를 이루는 구성원. 국민의 선거에 의하여 선출된다. 우리나라의 경우, 임기는 4년이며, 지역구 253인과 비례 대표 47인으로 구성되어 있다. 현행범인 경우를 제외하고는 회기 중 국회의 동의 없이 체포 또는 구금할 수 없으며, 회기 전에 체포 또는 구금한 때는 현행범이 아닌 한 국회의 요구가 있으면 회기 중 석방하며, 국회에서 직무상 행한 발언과 표결에 대하여 국회 밖에서 책임을 지지 않는 면책 특권이 있다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원문의 학습 의미를 유지하며 오래된 수치 등 불필요한 세부사항을 생략한 풀이"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-42586-341839",
+    "a": "권력분립",
+    "q": "한 개인이나 집단 또는 특정 기관에 권력이 집중되는 것을 방지할 목적으로 권력을 분할·배치하여 상호 견제와 균형을 이루려는 제도적 원리.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=42586&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "42586",
+      "senseCode": "341839",
+      "headword": "권력^분립",
+      "originalDefinition": "한 개인이나 집단 또는 특정 기관에 권력이 집중되는 것을 방지할 목적으로 권력을 분할·배치하여 상호 견제와 균형을 이루려는 제도적 원리.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-21723-524108",
+    "a": "경제성장",
+    "q": "국민 경제의 능력이 커지는 일. 국민 소득, 국민 총생산과 같은 국민 경제의 기본적 지표가 높아지는 것을 이른다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "경제성장이 우리 생활에 미치는 영향을 파악하고, 빠른 경제성장으로 발생한 문제의 해결 방안을 탐색한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=21723&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "21723",
+      "senseCode": "524108",
+      "headword": "경제^성장",
+      "originalDefinition": "국민 경제의 능력이 커지는 일. 국민 소득, 국민 총생산과 같은 국민 경제의 기본적 지표가 높아지는 것을 이른다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-269931-431873",
+    "a": "인구밀도",
+    "q": "일정한 지역의 단위 면적에 대한 인구수의 비율. 보통 1㎢ 안의 인구수로 나타낸다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "지리·환경",
+      "standardCodes": [
+        "6사02-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "우리나라의 지역별 인구 분포의 특징을 알아보고, 이에 따른 문제점과 해결 방안을 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=269931&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "269931",
+      "senseCode": "431873",
+      "headword": "인구^밀도",
+      "originalDefinition": "일정한 지역의 단위 면적에 대한 인구수의 비율. 보통 1㎢ 안의 인구수로 나타낸다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-534846-1395622",
+    "a": "공공기관",
+    "q": "국가의 감독을 받으며 공적인 업무를 수행하는 기관.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=534846&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "534846",
+      "senseCode": "1395622",
+      "headword": "공공^기관",
+      "originalDefinition": "국가의 감독을 받으며 공적인 업무를 수행하는 기관. 좁게는 정부가 일정 부분 이상을 출자하거나 출연한 공기업, 준정부 기관, 연구 기관, 재단 따위를 가리키고, 넓게는 중앙 행정 기관과 지방 자치 단체, 국회, 법원 따위까지 포함하기도 한다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원문의 학습 의미를 유지하며 오래된 수치 등 불필요한 세부사항을 생략한 풀이"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-170457-185936",
+    "a": "사회문제",
+    "q": "사회 제도의 결함이나 모순으로 발생하는 모든 문제. 실업 문제, 교통 문제, 주택 문제, 공해 문제, 청소년 문제 따위가 있다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=170457&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "170457",
+      "senseCode": "185936",
+      "headword": "사회^문제",
+      "originalDefinition": "사회 제도의 결함이나 모순으로 발생하는 모든 문제. 실업 문제, 교통 문제, 주택 문제, 공해 문제, 청소년 문제 따위가 있다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-21291-413549",
+    "a": "경제활동",
+    "q": "재화나 용역의 생산과 소비, 소득이나 부(富)의 분배 따위의 경제 분야에 관련된 모든 개별적인 행동.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "4사07-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "자원의 희소성으로 인해 경제활동에서 선택의 문제가 발생함을 이해하고, 경제활동에서 합리적 선택의 방법을 탐색한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=21291&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "21291",
+      "senseCode": "413549",
+      "headword": "경제^활동",
+      "originalDefinition": "재화나 용역의 생산과 소비, 소득이나 부(富)의 분배 따위의 경제 분야에 관련된 모든 개별적인 행동.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-165289-387933",
+    "a": "사회복지",
+    "q": "국민의 생활 향상과 사회 보장을 위한 사회 정책과 시설을 통틀어 이르는 말.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사03-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "일상 사례에서 법의 의미와 역할을 이해하고, 헌법에 규정된 인권이 일상생활에서 구현되는 사례를 조사하여 인권 친화적 태도를 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=165289&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "165289",
+      "senseCode": "387933",
+      "headword": "사회^복지",
+      "originalDefinition": "국민의 생활 향상과 사회 보장을 위한 사회 정책과 시설을 통틀어 이르는 말. 교육, 문화, 의료, 노동 따위 사회생활의 모든 분야에 관계하는 조직적인 개념으로 국민 기초 생활 보장법, 아동 복지법, 사회 복지 사업법 따위의 법률에 기초를 둔다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "adaptation": "원문의 학습 의미를 유지하며 오래된 수치 등 불필요한 세부사항을 생략한 풀이"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-400301-562180",
+    "a": "국민주권",
+    "q": "민주주의의 기본 원칙으로서, 국민이 대의 기관을 통하거나 직접적으로 입법 및 그 밖의 국정(國政) 사항을 결정하는 권력.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=400301&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "400301",
+      "senseCode": "562180",
+      "headword": "국민^주권",
+      "originalDefinition": "민주주의의 기본 원칙으로서, 국민이 대의 기관을 통하거나 직접적으로 입법 및 그 밖의 국정(國政) 사항을 결정하는 권력.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-482941-361846",
+    "a": "지방의회",
+    "q": "지방 자치 단체의 의결 기관. 시, 군, 구에 설치하는 기초 의회와 특별시, 광역시, 도, 특별자치도에 설치하는 광역 의회가 있다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "지역에서 이루어지는 민주주의 사례를 통해 주민 자치와 주민 참여의 중요성을 파악하고, 지역사회의 문제 해결에 참여하는 태도를 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=482941&searchKeywordTo=3",
+      "license": "CC BY-SA 2.0 KR",
+      "targetCode": "482941",
+      "senseCode": "361846",
+      "headword": "지방^의회",
+      "originalDefinition": "지방 자치 단체의 의결 기관. 시, 군, 구에 설치하는 기초 의회와 특별시, 광역시, 도, 특별자치도에 설치하는 광역 의회가 있다.",
+      "headwordUnit": "구",
+      "spellingBasis": "^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사. 붙임표(-)는 단어 분석 경계로 표기에서 제거.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-73567-1",
+    "a": "자원봉사",
+    "q": "자기 스스로 하고자 하여 대가 없이 어떤 일이나 사람을 도움. 또는 그런 활동.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73567",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "73567",
+      "senseId": "1",
+      "headword": "자원봉사",
+      "originalDefinition": "자기 스스로 하고자 하여 대가 없이 어떤 일이나 사람을 도움. 또는 그런 활동.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-73499-1",
+    "a": "자연재해",
+    "q": "태풍, 가뭄, 홍수, 지진, 화산 폭발 등의 피할 수 없는 자연 현상으로 인해 받게 되는 피해.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "지리·환경",
+      "standardCodes": [
+        "6사02-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "공식 성취기준의 개념을 이해하는 학습 어휘이다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73499",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "73499",
+      "senseId": "1",
+      "headword": "자연재해",
+      "originalDefinition": "태풍, 가뭄, 홍수, 지진, 화산 폭발 등의 피할 수 없는 자연 현상으로 인해 받게 되는 피해.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 원문의 단어 표제어 그대로"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-24788-1",
+    "a": "자연환경",
+    "q": "산, 강, 바다, 동물, 식물, 비 등과 같이 인간 생활을 둘러싸고 있는 자연의 조건이나 상태.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "지리·환경",
+      "standardCodes": [
+        "4사10-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "여러 지역의 자연환경과 인문환경의 특징을 살펴보고, 환경의 이용과 개발에 따른 변화를 탐구한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "초3-4 학년군 성취기준에 자연환경·인문환경이 직접 명시된 개념이다. 초5-6으로 배정을 왜곡하지 않는다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24788",
+      "entryId": "24788",
+      "senseId": "1",
+      "headword": "자연환경",
+      "originalDefinition": "산, 강, 바다, 동물, 식물, 비 등과 같이 인간 생활을 둘러싸고 있는 자연의 조건이나 상태.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-54998-1",
+    "a": "무역항",
+    "q": "다른 나라의 배가 드나들면서 물건을 사고팔 수 있도록 허가를 받은 항구.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "사례를 통해 무역의 의미를 이해하고, 국가 간 무역이 발생하는 이유를 탐구한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=54998",
+      "entryId": "54998",
+      "senseId": "1",
+      "headword": "무역항",
+      "originalDefinition": "다른 나라의 배가 드나들면서 물건을 사고팔 수 있도록 허가를 받은 항구.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-64843-1",
+    "a": "수출품",
+    "q": "외국에 팔아 내보내는 상품.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "사례를 통해 무역의 의미를 이해하고, 국가 간 무역이 발생하는 이유를 탐구한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64843",
+      "entryId": "64843",
+      "senseId": "1",
+      "headword": "수출품",
+      "originalDefinition": "외국에 팔아 내보내는 상품.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-15750-1",
+    "a": "수입품",
+    "q": "다른 나라로부터 사들여 오는 물품.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "사례를 통해 무역의 의미를 이해하고, 국가 간 무역이 발생하는 이유를 탐구한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15750",
+      "entryId": "15750",
+      "senseId": "1",
+      "headword": "수입품",
+      "originalDefinition": "다른 나라로부터 사들여 오는 물품.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-91537-1",
+    "a": "입법부",
+    "q": "원칙적으로 국회를 가리키는 말로, 법률을 제정하는 국가 기관.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91537",
+      "entryId": "91537",
+      "senseId": "1",
+      "headword": "입법부",
+      "originalDefinition": "원칙적으로 국회를 가리키는 말로, 법률을 제정하는 국가 기관.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-61077-1",
+    "a": "사법부",
+    "q": "사건에 법을 적용해 잘잘못을 따지는 권한을 가진 대법원 및 대법원이 관리하는 모든 기관.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61077",
+      "entryId": "61077",
+      "senseId": "1",
+      "headword": "사법부",
+      "originalDefinition": "사건에 법을 적용해 잘잘못을 따지는 권한을 가진 대법원 및 대법원이 관리하는 모든 기관.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-63331-1",
+    "a": "선거권",
+    "q": "선거에 참가하여 투표할 수 있는 권리.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63331",
+      "entryId": "63331",
+      "senseId": "1",
+      "headword": "선거권",
+      "originalDefinition": "선거에 참가하여 투표할 수 있는 권리.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-15778-1",
+    "a": "민주화",
+    "q": "민주주의 이념에 따르게 되거나 민주적인 것으로 바뀌는 것. 또는 그렇게 되게 하는 것.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사07-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15778",
+      "entryId": "15778",
+      "senseId": "1",
+      "headword": "민주화",
+      "originalDefinition": "민주주의 이념에 따르게 되거나 민주적인 것으로 바뀌는 것. 또는 그렇게 되게 하는 것.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-65622-1",
+    "a": "신석기",
+    "q": "돌을 갈아서 만든 도구나 무기.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65622",
+      "entryId": "65622",
+      "senseId": "1",
+      "headword": "신석기",
+      "originalDefinition": "돌을 갈아서 만든 도구나 무기.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-77869-1",
+    "a": "청동기",
+    "q": "청동으로 만든 그릇이나 기구.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77869",
+      "entryId": "77869",
+      "senseId": "1",
+      "headword": "청동기",
+      "originalDefinition": "청동으로 만든 그릇이나 기구.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-69716-1",
+    "a": "훈민정음",
+    "q": "조선 시대 세종 대왕이 만들어 낸, 한국어를 적는 글자.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사05-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69716",
+      "entryId": "69716",
+      "senseId": "1",
+      "headword": "훈민정음",
+      "originalDefinition": "조선 시대 세종 대왕이 만들어 낸, 한국어를 적는 글자.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-68348-1",
+    "a": "팔만대장경",
+    "q": "경상남도 합천군 해인사에 있는 고려 시대의 대장경판. 부처의 힘으로 몽골의 침입을 막아 내기 위해 만든 것으로 경판의 수가 팔만 개가 넘는다. 고려 시대 판각 기술의 우수성이 잘 드러나는 유적이다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68348",
+      "entryId": "68348",
+      "senseId": "1",
+      "headword": "팔만대장경",
+      "originalDefinition": "경상남도 합천군 해인사에 있는 고려 시대의 대장경판. 부처의 힘으로 몽골의 침입을 막아 내기 위해 만든 것으로 경판의 수가 팔만 개가 넘는다. 고려 시대 판각 기술의 우수성이 잘 드러나는 유적이다.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-19893-1",
+    "a": "고려청자",
+    "q": "고려 시대에 만든 푸른 빛깔의 자기.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19893",
+      "entryId": "19893",
+      "senseId": "1",
+      "headword": "고려청자",
+      "originalDefinition": "고려 시대에 만든 푸른 빛깔의 자기.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-68340-1",
+    "a": "석굴암",
+    "q": "경상북도 경주시 토함산 동쪽에 있는 통일 신라 시대의 석굴 사원. 흰 화강암에 조각한 큰 불상이 있으며 불교 예술의 극치라고 평가 받는다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "역사 기록이나 유적과 유물에 나타난 고대 사람들의 생각과 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68340",
+      "entryId": "68340",
+      "senseId": "1",
+      "headword": "석굴암",
+      "originalDefinition": "경상북도 경주시 토함산 동쪽에 있는 통일 신라 시대의 석굴 사원. 흰 화강암에 조각한 큰 불상이 있으며 불교 예술의 극치라고 평가 받는다.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-600265-1",
+    "a": "첨성대",
+    "q": "경주시에 있는 신라 선덕 여왕 때 만들어진 천문 기상 관측 시설.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "역사 기록이나 유적과 유물에 나타난 고대 사람들의 생각과 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=600265",
+      "entryId": "600265",
+      "senseId": "1",
+      "headword": "첨성대",
+      "originalDefinition": "경주시에 있는 신라 선덕 여왕 때 만들어진 천문 기상 관측 시설.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-krdict-35023-1",
+    "a": "금속활자",
+    "q": "인쇄를 하기 위해 금속으로 만든 활자.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=35023",
+      "entryId": "35023",
+      "senseId": "1",
+      "headword": "금속 활자",
+      "originalDefinition": "인쇄를 하기 위해 금속으로 만든 활자.",
+      "spellingBasis": "붙여쓰기를 허용한다.",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-272324-1",
+    "a": "인문환경",
+    "q": "지표 위에서 인간 활동의 결과로 만들어진 환경.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "지리·환경",
+      "standardCodes": [
+        "4사10-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "여러 지역의 자연환경과 인문환경의 특징을 살펴보고, 환경의 이용과 개발에 따른 변화를 탐구한다.",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "초3-4 학년군 성취기준에 자연환경·인문환경이 직접 명시된 개념이다. 초5-6으로 배정을 왜곡하지 않는다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=272324&searchKeywordTo=3",
+      "targetCode": "272324",
+      "headword": "인문^환경",
+      "originalDefinition": "지표 위에서 인간 활동의 결과로 만들어진 환경.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-202884-1",
+    "a": "시장경제",
+    "q": "시장을 통한 재화나 용역의 거래를 중심으로 하여 성립하는 경제.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=202884&searchKeywordTo=3",
+      "targetCode": "202884",
+      "headword": "시장^경제",
+      "originalDefinition": "시장을 통한 재화나 용역의 거래를 중심으로 하여 성립하는 경제.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-39441-1",
+    "a": "국제무역",
+    "q": "외국을 상대로 상품을 사고파는 일. 정책에 따라 자유 무역과 보호 무역으로 나눈다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·경제",
+      "standardCodes": [
+        "6사11-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "사례를 통해 무역의 의미를 이해하고, 국가 간 무역이 발생하는 이유를 탐구한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=39441&searchKeywordTo=3",
+      "targetCode": "39441",
+      "headword": "국제^무역",
+      "originalDefinition": "외국을 상대로 상품을 사고파는 일. 정책에 따라 자유 무역과 보호 무역으로 나눈다.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-441152-1",
+    "a": "삼권분립",
+    "q": "국가의 권력을 입법, 사법, 행정의 삼권으로 분리하여 서로 견제하게 함으로써 권력의 남용을 막고, 국민의 권리와 자유를 보장하는 국가 조직의 원리.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사08-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=441152&searchKeywordTo=3",
+      "targetCode": "441152",
+      "headword": "삼권^분립",
+      "originalDefinition": "국가의 권력을 입법, 사법, 행정의 삼권으로 분리하여 서로 견제하게 함으로써 권력의 남용을 막고, 국민의 권리와 자유를 보장하는 국가 조직의 원리.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-444104-1",
+    "a": "선사시대",
+    "q": "문헌 사료가 전혀 존재하지 않는 시대. 석기 시대와 청동기 시대를 이른다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=444104&searchKeywordTo=3",
+      "targetCode": "444104",
+      "headword": "선사^시대",
+      "originalDefinition": "문헌 사료가 전혀 존재하지 않는 시대. 석기 시대와 청동기 시대를 이른다.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-516846-1",
+    "a": "지구온난화",
+    "q": "지구의 기온이 높아지는 현상.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "지리·환경",
+      "standardCodes": [
+        "6사02-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=516846&searchKeywordTo=3",
+      "targetCode": "516846",
+      "headword": "지구^온난화",
+      "originalDefinition": "지구의 기온이 높아지는 현상.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-376509-1",
+    "a": "환경오염",
+    "q": "자원 개발로 인한 자연의 파괴와 각종 교통 기관이나 공장에서 배출하는 가스나 폐수 또는 농약 따위로 동식물이나 인간의 생활 환경이 더럽혀지는 일.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "일반사회·시민생활",
+      "standardCodes": [
+        "6사12-02"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "지구촌을 위협하는 다양한 문제들을 파악하고, 지속가능한 미래를 위한 해결 방안을 탐색한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=376509&searchKeywordTo=3",
+      "targetCode": "376509",
+      "headword": "환경^오염",
+      "originalDefinition": "자원 개발로 인한 자연의 파괴와 각종 교통 기관이나 공장에서 배출하는 가스나 폐수 또는 농약 따위로 동식물이나 인간의 생활 환경이 더럽혀지는 일.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-326236-1",
+    "a": "철기시대",
+    "q": "연모를 철기로 만들어 쓰던 시대. 석기 시대·청동기 시대를 뒤이은, 인류 문화 발전의 제3단계이다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=326236&searchKeywordTo=3",
+      "targetCode": "326236",
+      "headword": "철기^시대",
+      "originalDefinition": "연모를 철기로 만들어 쓰던 시대. 석기 시대·청동기 시대를 뒤이은, 인류 문화 발전의 제3단계이다.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-36862-1",
+    "a": "구석기",
+    "q": "인류가 만들어 쓴 뗀석기. 주먹 도끼, 찍개, 찌르개 따위의 사냥 도구와 긁개, 밀개 따위의 조리 도구가 있다.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-01"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=36862&searchKeywordTo=3",
+      "targetCode": "36862",
+      "headword": "구-석기",
+      "originalDefinition": "인류가 만들어 쓴 뗀석기. 주먹 도끼, 찍개, 찌르개 따위의 사냥 도구와 긁개, 밀개 따위의 조리 도구가 있다.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "id": "social-upper-stdict-423152-1",
+    "a": "목판인쇄",
+    "q": "목판에 그림이나 글자를 새겨 그 위에 잉크를 칠하고 종이를 덮어 찍는 인쇄.",
+    "level": "med",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "curriculum": {
+      "version": "2022",
+      "domain": "역사",
+      "standardCodes": [
+        "6사04-03"
+      ],
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "evidenceText": "다양한 역사 자료를 활용하여 고려 시대 사회 모습과 사람들의 생활을 추론한다.",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "classificationBasis": "2022-upper-elementary-review",
+      "linkReason": "해당 성취기준의 탐구·표현 활동에 사용하는 사전 등재 어휘이다. 필수 낱말 목록이라는 뜻은 아니다."
+    },
+    "source": {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423152&searchKeywordTo=3",
+      "targetCode": "423152",
+      "headword": "목판^인쇄",
+      "originalDefinition": "목판에 그림이나 글자를 새겨 그 위에 잉크를 칠하고 종이를 덮어 찍는 인쇄.",
+      "spellingBasis": "표준국어대사전 ^ 표시는 띄어 쓰는 것이 원칙이나 붙여 쓰기도 허용하는 전문어·고유명사이며, - 표시는 단어 분석 경계이다.",
+      "spellingEvidenceUrl": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=73&pageIndex=1&qna_seq=335782",
+      "license": "CC BY-SA 2.0 KR"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "curriculum": "reviewed",
+      "difficulty": "editorial"
+    }
+  },
+  {
+    "a": "놀이터",
+    "q": "미끄럼틀이나 그네 등의 기구를 갖추어 두고 아이들이 놀 수 있게 만든 장소.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40768",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "40768",
+      "senseId": "1",
+      "headword": "놀이터",
+      "originalDefinition": "미끄럼틀이나 그네 등의 기구를 갖추어 두고 아이들이 놀 수 있게 만든 장소.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사01-01"
+      ],
+      "evidenceText": "주변 여러 장소에서의 경험과 느낌을 다양한 방식으로 표현하고, 장소감을 나누며 서로 존중하는 태도를 지닌다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "지리·생활공간",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-40768-1"
+  },
+  {
+    "a": "도서관",
+    "q": "책과 자료 등을 많이 모아 두고 사람들이 빌려 읽거나 공부를 할 수 있게 마련한 시설.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40295",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "40295",
+      "senseId": "1",
+      "headword": "도서관",
+      "originalDefinition": "책과 자료 등을 많이 모아 두고 사람들이 빌려 읽거나 공부를 할 수 있게 마련한 시설.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사01-01"
+      ],
+      "evidenceText": "주변 여러 장소에서의 경험과 느낌을 다양한 방식으로 표현하고, 장소감을 나누며 서로 존중하는 태도를 지닌다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "지리·생활공간",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-40295-1"
+  },
+  {
+    "a": "박물관",
+    "q": "유물이나 예술품을 수집, 보관, 전시하여 사람들이 보거나 연구할 수 있게 하는 장소.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36677",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "36677",
+      "senseId": "1",
+      "headword": "박물관",
+      "originalDefinition": "유물이나 예술품을 수집, 보관, 전시하여 사람들이 보거나 연구할 수 있게 하는 장소.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사06-02"
+      ],
+      "evidenceText": "지역의 박물관, 기념관, 유적지 등을 체험하고 지역의 역사를 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "direct",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-36677-1"
+  },
+  {
+    "a": "소방관",
+    "q": "화재를 막거나 진압하는 일을 하는 공무원.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63740",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "63740",
+      "senseId": "1",
+      "headword": "소방관",
+      "originalDefinition": "화재를 막거나 진압하는 일을 하는 공무원.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-63740-1"
+  },
+  {
+    "a": "경찰관",
+    "q": "사회의 질서를 지키고 국민의 안전과 재산을 보호하는 일을 하는 공무원.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25950",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "25950",
+      "senseId": "1",
+      "headword": "경찰관",
+      "originalDefinition": "사회의 질서를 지키고 국민의 안전과 재산을 보호하는 일을 하는 공무원.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-25950-1"
+  },
+  {
+    "a": "운동장",
+    "q": "운동 경기, 놀이 등을 할 수 있도록 여러 가지 기구나 시설을 갖춘 넓은 마당.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26891",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "26891",
+      "senseId": "1",
+      "headword": "운동장",
+      "originalDefinition": "운동 경기, 놀이 등을 할 수 있도록 여러 가지 기구나 시설을 갖춘 넓은 마당.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사01-01"
+      ],
+      "evidenceText": "주변 여러 장소에서의 경험과 느낌을 다양한 방식으로 표현하고, 장소감을 나누며 서로 존중하는 태도를 지닌다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "지리·생활공간",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-26891-1"
+  },
+  {
+    "a": "기차역",
+    "q": "기차를 타고 내리는 장소.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=38193",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "38193",
+      "senseId": "1",
+      "headword": "기차역",
+      "originalDefinition": "기차를 타고 내리는 장소.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-02"
+      ],
+      "evidenceText": "옛날부터 오늘날까지 교통의 변화에 따른 이동과 생활 모습의 변화를 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-38193-1"
+  },
+  {
+    "a": "대중교통",
+    "q": "버스나 지하철과 같이 여러 사람이 이용하는 교통. 또는 교통수단.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=47546",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "47546",
+      "senseId": "1",
+      "headword": "대중교통",
+      "originalDefinition": "버스나 지하철과 같이 여러 사람이 이용하는 교통. 또는 교통수단.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-02"
+      ],
+      "evidenceText": "옛날부터 오늘날까지 교통의 변화에 따른 이동과 생활 모습의 변화를 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-47546-1"
+  },
+  {
+    "a": "신호등",
+    "q": "도로에서 자동차나 사람의 통행을 지시하고 통제하는 전기 불빛 장치.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=66279",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "66279",
+      "senseId": "1",
+      "headword": "신호등",
+      "originalDefinition": "도로에서 자동차나 사람의 통행을 지시하고 통제하는 전기 불빛 장치.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-02"
+      ],
+      "evidenceText": "옛날부터 오늘날까지 교통의 변화에 따른 이동과 생활 모습의 변화를 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-66279-1"
+  },
+  {
+    "a": "횡단보도",
+    "q": "사람이 건너다닐 수 있도록 차도 위에 표시를 해 놓은 길.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73246",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "73246",
+      "senseId": "1",
+      "headword": "횡단보도",
+      "originalDefinition": "사람이 건너다닐 수 있도록 차도 위에 표시를 해 놓은 길.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-02"
+      ],
+      "evidenceText": "옛날부터 오늘날까지 교통의 변화에 따른 이동과 생활 모습의 변화를 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-73246-1"
+  },
+  {
+    "a": "재활용",
+    "q": "쓰고 버리는 물건을 다른 데에 다시 사용하거나 사용할 수 있게 함.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24985",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "24985",
+      "senseId": "1",
+      "headword": "재활용",
+      "originalDefinition": "쓰고 버리는 물건을 다른 데에 다시 사용하거나 사용할 수 있게 함.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-24985-1"
+  },
+  {
+    "a": "분리수거",
+    "q": "쓰레기를 종류별로 따로 모아서 거두어 감.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=59456",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "59456",
+      "senseId": "1",
+      "headword": "분리수거",
+      "originalDefinition": "쓰레기를 종류별로 따로 모아서 거두어 감.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-59456-1"
+  },
+  {
+    "a": "쓰레기통",
+    "q": "쓰레기를 담거나 모아 두는 통.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65174",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "65174",
+      "senseId": "1",
+      "headword": "쓰레기통",
+      "originalDefinition": "쓰레기를 담거나 모아 두는 통.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사09-01"
+      ],
+      "evidenceText": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "일반사회·생활 탐구",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-65174-1"
+  },
+  {
+    "a": "장독대",
+    "q": "장독을 놓을 수 있게 바닥보다 좀 높게 만들어 놓은 곳.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73385",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "73385",
+      "senseId": "1",
+      "headword": "장독대",
+      "originalDefinition": "장독을 놓을 수 있게 바닥보다 좀 높게 만들어 놓은 곳.",
+      "learnerGrade": "없음",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사02-02"
+      ],
+      "evidenceText": "오래된 물건이나 자료들을 주변에서 찾아보고, 이를 통해 과거의 모습을 살펴볼 수 있음을 이해한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-73385-1"
+  },
+  {
+    "a": "민속놀이",
+    "q": "일반인들의 생활 속에서 생겨난 풍속에 따라 행해지고 전해 내려오는 놀이.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=56461",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "56461",
+      "senseId": "1",
+      "headword": "민속놀이",
+      "originalDefinition": "일반인들의 생활 속에서 생겨난 풍속에 따라 행해지고 전해 내려오는 놀이.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-56461-1"
+  },
+  {
+    "a": "줄다리기",
+    "q": "여러 사람이 양편으로 갈려서 밧줄을 잡고 서로 자기 편으로 끌어당겨 상대편을 자기 편으로 끌어오면 이기는 놀이.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77145",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "77145",
+      "senseId": "1",
+      "headword": "줄다리기",
+      "originalDefinition": "여러 사람이 양편으로 갈려서 밧줄을 잡고 서로 자기 편으로 끌어당겨 상대편을 자기 편으로 끌어오면 이기는 놀이.",
+      "learnerGrade": "고급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-77145-1"
+  },
+  {
+    "a": "연날리기",
+    "q": "바람을 이용하여 연을 하늘 높이 띄움. 또는 그런 놀이.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67483",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "67483",
+      "senseId": "1",
+      "headword": "연날리기",
+      "originalDefinition": "바람을 이용하여 연을 하늘 높이 띄움. 또는 그런 놀이.",
+      "learnerGrade": "없음",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-67483-1"
+  },
+  {
+    "a": "윷놀이",
+    "q": "편을 갈라 교대로 윷을 던져 윷판 위의 말을 움직여 승부를 겨루는 놀이.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70922",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "70922",
+      "senseId": "1",
+      "headword": "윷놀이",
+      "originalDefinition": "편을 갈라 교대로 윷을 던져 윷판 위의 말을 움직여 승부를 겨루는 놀이.",
+      "learnerGrade": "없음",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-70922-1"
+  },
+  {
+    "a": "딱지치기",
+    "q": "딱지 한 장을 땅바닥에 놓고, 다른 딱지로 쳐서 뒤집히면 그것을 가지는 놀이.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49687",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "49687",
+      "senseId": "1",
+      "headword": "딱지치기",
+      "originalDefinition": "딱지 한 장을 땅바닥에 놓고, 다른 딱지로 쳐서 뒤집히면 그것을 가지는 놀이.",
+      "learnerGrade": "중급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-49687-1"
+  },
+  {
+    "a": "세뱃돈",
+    "q": "설에 세배를 하고 받는 돈.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70186",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "70186",
+      "senseId": "1",
+      "headword": "세뱃돈",
+      "originalDefinition": "설에 세배를 하고 받는 돈.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-70186-1"
+  },
+  {
+    "a": "한가위",
+    "q": "음력 8월 15일로, 송편과 햇과일을 장만해 차례를 지내는 우리 명절.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84079",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "84079",
+      "senseId": "1",
+      "headword": "한가위",
+      "originalDefinition": "한국의 명절의 하나. 음력 8월 15일로 햅쌀로 빚은 송편과 햇과일 등의 음식을 장만하여 차례를 지낸다. 또한 씨름, 줄다리기, 강강술래 등의 민속놀이를 즐긴다.",
+      "learnerGrade": "없음",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음.",
+      "adaptation": "원문의 의미를 유지하여 핵심 내용을 초등 독자가 읽기 쉬운 문장으로 재서술"
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-84079-1"
+  },
+  {
+    "a": "돌잔치",
+    "q": "아이의 첫 번째 생일을 축하하는 잔치.",
+    "level": "easy",
+    "gradeBand": "초3-6",
+    "semesters": [
+      1,
+      2
+    ],
+    "subject": "사회",
+    "source": {
+      "title": "국립국어원 한국어기초사전",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=48330",
+      "license": "CC BY-SA 2.0 KR",
+      "entryId": "48330",
+      "senseId": "1",
+      "headword": "돌잔치",
+      "originalDefinition": "아이의 첫 번째 생일을 축하하는 잔치.",
+      "learnerGrade": "초급",
+      "spellingBasis": "공식 공개 JSON의 lexicalUnit 단어, 실제 명사 표제어. 임의 조합하지 않음."
+    },
+    "curriculum": {
+      "version": "2022",
+      "standardCodes": [
+        "4사04-01"
+      ],
+      "evidenceText": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
+      "evidenceUrl": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "alignment": "supporting",
+      "semesterBasis": "cross-semester",
+      "linkReason": "초3-4 사회과의 주변 장소·교통·공동체 또는 생활 풍습 탐구에 쓰는 친숙한 구체적 사례이다. 쉬움은 게임 난도이며 사회과 초1-2 편성을 뜻하지 않는다.",
+      "domain": "역사·생활풍습",
+      "classificationBasis": "2022-early-elementary-social-review"
+    },
+    "review": {
+      "meaning": "source-checked",
+      "difficulty": "editorial",
+      "curriculum": "reviewed"
+    },
+    "id": "social-early-krdict-48330-1"
   }
 ]

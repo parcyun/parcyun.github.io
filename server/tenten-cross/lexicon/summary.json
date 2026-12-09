@@ -32,23 +32,23 @@
       "added": 1236
     },
     "국어": {
-      "unique": 1100,
+      "unique": 1123,
       "levels": {
-        "easy": 168,
-        "med": 233,
-        "hard": 324,
-        "challenge": 375
+        "easy": 169,
+        "med": 292,
+        "hard": 304,
+        "challenge": 358
       },
       "semesters": {
-        "1": 1082,
-        "2": 1081,
-        "common": 1063
+        "1": 1105,
+        "2": 1104,
+        "common": 1086
       },
       "alignment": {
-        "direct": 368,
-        "supporting": 732
+        "direct": 372,
+        "supporting": 751
       },
-      "added": 1062
+      "added": 1082
     },
     "수학": {
       "unique": 1380,
@@ -89,24 +89,24 @@
       "added": 1171
     },
     "사회": {
-      "unique": 1100,
+      "unique": 1163,
       "levels": {
-        "easy": 220,
-        "med": 395,
-        "hard": 337,
-        "challenge": 148
+        "easy": 242,
+        "med": 472,
+        "hard": 321,
+        "challenge": 128
       },
       "semesters": {
-        "1": 1049,
-        "2": 1049,
-        "common": 998
+        "1": 1112,
+        "2": 1112,
+        "common": 1061
       },
       "alignment": {
-        "direct": 333,
-        "supporting": 767
+        "direct": 341,
+        "supporting": 822
       },
-      "added": 1078
+      "added": 1137
     }
   },
-  "allUnique": 6666
+  "allUnique": 6744
 }

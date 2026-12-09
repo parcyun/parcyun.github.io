@@ -7,52 +7,52 @@
   },
   "subjects": {
     "korean-subject": {
-      "count": 1100,
-      "unique": 1100,
+      "count": 1123,
+      "unique": 1123,
       "alignment": {
-        "supporting": 732,
-        "direct": 368
+        "supporting": 751,
+        "direct": 372
       },
       "difficulty": {
-        "med": 233,
-        "easy": 168,
-        "challenge": 375,
-        "hard": 324
+        "med": 292,
+        "easy": 169,
+        "hard": 304,
+        "challenge": 358
       },
       "gradeBand": {
-        "초3-6": 233,
-        "초1-2": 168,
-        "고": 375,
-        "중": 324
+        "초3-6": 292,
+        "초1-2": 169,
+        "중": 304,
+        "고": 358
       },
       "semester": {
         "2": 18,
         "1": 19,
-        "1,2": 1063
+        "1,2": 1086
       }
     },
     "social": {
-      "count": 1100,
-      "unique": 1100,
+      "count": 1163,
+      "unique": 1163,
       "alignment": {
-        "direct": 333,
-        "supporting": 767
+        "direct": 341,
+        "supporting": 822
       },
       "difficulty": {
-        "med": 395,
-        "challenge": 148,
-        "easy": 220,
-        "hard": 337
+        "med": 472,
+        "challenge": 128,
+        "easy": 242,
+        "hard": 321
       },
       "gradeBand": {
-        "초3-6": 615,
-        "고": 148,
-        "중": 337
+        "초3-6": 714,
+        "고": 128,
+        "중": 321
       },
       "semester": {
         "2": 51,
         "1": 51,
-        "1,2": 998
+        "1,2": 1061
       }
     }
   },
@@ -72,6 +72,14 @@
       "license": "CC BY-SA 2.0 KR",
       "licenseUrl": "https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo",
       "changes": "Selected 2–5 Hangul headwords and one non-revealing original definition per answer, trimming outer whitespace; added subject, curricular links, editorial difficulty and semester metadata; examples/media excluded."
+    },
+    {
+      "title": "국립국어원 표준국어대사전",
+      "url": "https://kdict.korean.go.kr/",
+      "license": "CC BY-SA 2.0 KR",
+      "licenseUrl": "https://kdict.korean.go.kr/info/copyright",
+      "sourceSnapshots": "upper-core-stdict.json; elementary-core-dictionary-evidence.json",
+      "changes": "실제 등재된 전문어·단어에서 교육과정 핵심어를 골랐으며 ^ 및 - 표기의 철자 근거를 기록함. 일부 원뜻은 핵심 첫 문장만 발췌하거나 쉬운 표현으로 다듬었고 source.originalDefinition에 원뜻을 보존함."
     }
   ],
   "licensing": {
@@ -442,7 +450,7 @@
       "2국05-01": "말놀이, 낭송 등을 통해 말의 재미와 즐거움을 느낀다.",
       "4국01-01": "중요한 내용과 주제를 파악하며 듣고 그 내용을 요약한다.",
       "4국02-01": "글의 의미를 파악하며 유창하게 글을 읽는다.",
-      "10공국1-06-01": "사회적 의제를 다룬 매체 자료를 비판적으로 분석한다.",
+      "6국06-02": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
       "2국01-03": "상대의 말을 집중하여 듣고 말차례를 지키며 대화한다.",
       "2국04-01": "한글 자모의 이름과 소릿값을 알고 정확하게 발음하고 쓴다.",
       "2국04-03": "문장과 문장 부호를 알맞게 쓰고 한글에 호기심을 가진다.",
@@ -455,21 +463,38 @@
       "9국04-07": "세대⋅분야⋅매체에 따른 어휘의 양상과 쓰임을 분석하고 다양한 집단과 사회의 언어에 관용적 태도를 지닌다.",
       "9국02-03": "독자의 배경지식과 글에 나타난 정보 등을 활용하여 글에 드러나지 않은 의도나 관점을 추론하며 읽는다.",
       "9국01-01": "화자의 의도와 관점을 추론하며 듣는다.",
-      "6국06-02": "뉴스 및 각종 정보 매체 자료의 신뢰성을 평가한다.",
       "9국05-05": "작품에 반영된 사회⋅문화적 상황을 이해하며 작품을 감상한다.",
+      "6국01-06": "토의에 협력적으로 참여하며 서로의 의견을 비교하고 조정한다.",
+      "6국06-01": "정보 검색 도구를 활용하여 자신의 목적에 맞는 매체 자료를 찾는다.",
       "10공국1-01-02": "논제의 필수 쟁점별로 논증을 구성하고 논증이 타당한지 평가하며 토론한다.",
       "9국04-03": "품사의 종류와 특성을 이해하고 국어 자료를 분석한다.",
+      "6국05-03": "소설이나 극을 읽고 인물, 사건, 배경을 파악한다.",
+      "6국06-03": "적합한 양식과 수용자의 반응을 고려하여 복합양식 매체 자료를 제작하고 공유한다.",
       "6국04-02": "표준어와 방언의 기능을 파악하고 언어 공동체와 국어생활과의 관계를 이해한다.",
       "9국04-01": "국어의 음운 체계와 문자 체계를 이해하고 국어생활에 활용한다.",
       "6국04-03": "고유어와 관용 표현의 쓰임과 가치를 이해하고 상황에 맞게 표현한다.",
-      "9국04-06": "한글 맞춤법의 기본 원리와 내용을 이해하고 국어생활에 적용한다.",
+      "6국05-01": "작가의 의도를 생각하며 작품을 읽는다.",
       "9국05-01": "운율, 비유, 상징의 특성과 효과에 유의하며 작품을 감상하고 창작한다.",
       "9국04-04": "문장의 짜임을 이해하고 표현 효과를 고려하여 문장을 구성한다.",
+      "6국02-03": "글이나 자료를 읽고 내용의 타당성과 표현의 적절성을 평가한다.",
       "9국04-02": "단어의 짜임을 분석하여 새말 형성의 원리를 이해한다.",
+      "6국03-03": "체험한 일에 대한 감상을 나타내는 글을 쓴다.",
       "10공국1-05-02": "갈래에 따른 형상화 방법의 특성을 고려하며 작품을 수용한다.",
       "10공국1-02-01": "다양한 글이나 자료를 읽으며 논증의 타당성을 평가하고 자신의 관점을 바탕으로 논증을 재구성한다.",
       "9국05-04": "보는 이나 말하는 이의 특성과 효과를 파악하며 작품을 감상한다.",
-      "10공국1-04-02": "음운 변동을 탐구하여 발음과 표기에 올바르게 적용한다."
+      "6국05-04": "인상적인 부분을 중심으로 작품에 대한 의견을 나눈다.",
+      "6국05-02": "비유적 표현의 효과에 유의하여 작품을 감상한다.",
+      "10공국1-06-01": "사회적 의제를 다룬 매체 자료를 비판적으로 분석한다.",
+      "9국04-06": "한글 맞춤법의 기본 원리와 내용을 이해하고 국어생활에 적용한다.",
+      "6국01-05": "자료를 선별하여 핵심 정보를 중심으로 내용을 구성하고 매체를 활용하여 발표한다.",
+      "6국03-05": "쓰기 과정을 점검⋅조정하며 글을 쓰고, 글 전체를 대상으로 통일성 있게 고쳐 쓴다.",
+      "10공국1-04-02": "음운 변동을 탐구하여 발음과 표기에 올바르게 적용한다.",
+      "6국03-02": "적절한 근거를 사용하고 인용의 출처를 밝히며 주장하는 글을 쓴다.",
+      "6국04-04": "문장 성분을 이해하고 호응 관계가 올바른 문장을 구성한다.",
+      "4국04-01": "단어와 단어 간의 의미 관계를 파악한다.",
+      "6국03-01": "알맞은 내용을 선정하여 대상의 특성이 나타나게 설명하는 글을 쓴다.",
+      "4국03-02": "절차와 결과가 드러나게 정확한 표현으로 보고하는 글을 쓴다.",
+      "6국04-01": "음성 언어 및 문자 언어의 특성을 이해하고 다양한 매체 자료에서 표현 효과를 평가한다."
     },
     "사회": {
       "4사03-01": "최근 사회 변화의 양상과 특징을 파악하고, 그로 인해 나타난 생활모습의 변화를 탐색한다.",
@@ -482,17 +507,20 @@
       "4사04-01": "옛날 풍습에 대해 알아보고, 오늘날과 비교하여 변화상을 파악한다.",
       "10통사2-03-03": "금융 자산의 특징과 자산 관리의 원칙을 토대로 금융 생활을 설계하고, 경제적, 사회적 환경의 변화가 금융과 관련한 의사 결정에 미치는 영향을 탐구한다.",
       "10통사2-01-02": "인간 존엄성 실현과 인권 보장을 위한 헌법의 역할을 파악하고, 시민의 권익을 보호하기 위한 다양한 시민 참여의 방안을 탐구하고 이를 실천한다.",
+      "6사08-01": "민주주의에서 선거의 의미와 역할을 파악하고, 시민의 주권 행사를 위해 선거에 참여하는 태도를 기른다.",
       "10통사2-03-02": "합리적 선택의 의미와 그 한계를 파악하고, 지속가능발전을 위해 요청되는 정부, 기업가, 노동자, 소비자의 바람직한 역할과 책임에 관해 탐구한다.",
       "10통사2-03-01": "자본주의의 역사적 전개 과정과 그 특징을 조사하고, 시장과 정부의 관계를 중심으로 다양한 삶의 방식을 비교 평가한다.",
+      "6사11-01": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "6사08-02": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
+      "6사02-01": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
+      "6사12-02": "지구촌을 위협하는 다양한 문제들을 파악하고, 지속가능한 미래를 위한 해결 방안을 탐색한다.",
       "10통사1-03-01": "자연환경이 인간의 생활에 미치는 영향에 관한 과거와 현재의 사례를 조사하여 분석하고, 안전하고 쾌적한 환경에서 살아가는 것이 시민의 권리임을 주장한다.",
       "6사01-01": "우리나라 산지, 하천, 해안 지형의 위치를 확인하고 지형의 분포 특징을 탐구한다.",
-      "6사08-02": "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다.",
       "6사03-01": "일상 사례에서 법의 의미와 역할을 이해하고, 헌법에 규정된 인권이 일상생활에서 구현되는 사례를 조사하여 인권 친화적 태도를 기른다.",
-      "6사11-01": "시장경제에서 가계와 기업의 역할을 이해하고, 근로자의 권리와 기업의 자유 및 사회적 책임을 탐색한다.",
+      "6사02-02": "우리나라의 지역별 인구 분포의 특징을 알아보고, 이에 따른 문제점과 해결 방안을 탐색한다.",
+      "6사07-02": "민주화와 산업화로 인해 달라진 생활 문화를 사례를 들어 이해한다.",
       "9사(일사)11-02": "국제 사회의 다양한 분쟁에 대해 조사하고, 지역, 국가, 세계의 시민으로서 우리의 역할에 대해 토의한다.",
-      "6사02-01": "우리나라의 계절별 기후 특징을 자료에서 탐구하고, 기후변화로 인한 자연재해의 심각성을 이해한다.",
       "6사05-01": "조선 시대 사람들의 생각과 생활에 유교 문화가 미친 영향을 파악한다.",
-      "6사12-02": "지구촌을 위협하는 다양한 문제들을 파악하고, 지속가능한 미래를 위한 해결 방안을 탐색한다.",
       "6사06-01": "일제의 식민 통치와 이에 대한 저항이 사회와 생활에 미친 영향을 이해한다.",
       "6사07-01": "분단으로 나타난 문제점과 분단과 관련된 장소를 평화의 장소로 만들려는 노력 등을 알아보고, 평화 통일을 위해 우리가 할 수 있는 일을 탐색한다.",
       "6사04-02": "역사 기록이나 유적과 유물에 나타난 고대 사람들의 생각과 생활을 추론한다.",
@@ -504,7 +532,1426 @@
       "9사(지리)12-02": "지역 개발과 환경 보존을 둘러싼 글로컬 환경 이슈에 관심을 가지고 자신의 웰빙 및 공동체의 지속가능한 발전을 위해 참여하고 실천한다.",
       "9사(일사)02-01": "일상생활에서 접하는 문화의 사례를 탐색하고, 이를 바탕으로 문화의 의미와 특징을 도출한다.",
       "9사(지리)01-01": "세계 여러 지역의 특성을 해당 지역의 위치와 자연⋅인문환경을 고려하여 추론한다.",
-      "6사05-02": "조선 후기 사회⋅문화적 변화와 개항기 근대 문물 수용 과정에서 달라진 사람들의 생활을 이해한다."
+      "6사05-02": "조선 후기 사회⋅문화적 변화와 개항기 근대 문물 수용 과정에서 달라진 사람들의 생활을 이해한다.",
+      "4사08-02": "지역에서 이루어지는 민주주의 사례를 통해 주민 자치와 주민 참여의 중요성을 파악하고, 지역사회의 문제 해결에 참여하는 태도를 기른다.",
+      "6사11-02": "경제성장이 우리 생활에 미치는 영향을 파악하고, 빠른 경제성장으로 발생한 문제의 해결 방안을 탐색한다.",
+      "4사09-01": "생활 주변에서 찾을 수 있는 여러 가지 문제를 파악하고, 그 문제를 합리적으로 해결하는 능력을 기른다.",
+      "4사07-01": "자원의 희소성으로 인해 경제활동에서 선택의 문제가 발생함을 이해하고, 경제활동에서 합리적 선택의 방법을 탐색한다.",
+      "4사10-01": "여러 지역의 자연환경과 인문환경의 특징을 살펴보고, 환경의 이용과 개발에 따른 변화를 탐구한다.",
+      "6사11-03": "사례를 통해 무역의 의미를 이해하고, 국가 간 무역이 발생하는 이유를 탐구한다.",
+      "6사04-01": "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다.",
+      "4사01-01": "주변 여러 장소에서의 경험과 느낌을 다양한 방식으로 표현하고, 장소감을 나누며 서로 존중하는 태도를 지닌다.",
+      "4사06-02": "지역의 박물관, 기념관, 유적지 등을 체험하고 지역의 역사를 이해한다."
     }
+  },
+  "upperElementaryReview": {
+    "addedRecords": {
+      "국어": [
+        {
+          "a": "인용문",
+          "level": "med",
+          "code": "6국03-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=72490"
+        },
+        {
+          "a": "유의어",
+          "level": "med",
+          "code": "4국04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70642"
+        },
+        {
+          "a": "설명문",
+          "level": "med",
+          "code": "6국03-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=62867"
+        },
+        {
+          "a": "전자사전",
+          "level": "med",
+          "code": "4국04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74506"
+        },
+        {
+          "a": "설명서",
+          "level": "med",
+          "code": "6국03-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63246"
+        },
+        {
+          "a": "보고서",
+          "level": "med",
+          "code": "4국03-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=59656"
+        },
+        {
+          "a": "문장성분",
+          "level": "med",
+          "code": "6국04-04",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=127778&searchKeywordTo=3"
+        },
+        {
+          "a": "음성언어",
+          "level": "med",
+          "code": "6국04-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=261618&searchKeywordTo=3"
+        },
+        {
+          "a": "문자언어",
+          "level": "med",
+          "code": "6국04-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=424567&searchKeywordTo=3"
+        },
+        {
+          "a": "문장부호",
+          "level": "easy",
+          "code": "2국04-03",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=127515&searchKeywordTo=3"
+        },
+        {
+          "a": "의인법",
+          "level": "med",
+          "code": "6국05-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=267656&searchKeywordTo=3"
+        },
+        {
+          "a": "직유법",
+          "level": "med",
+          "code": "6국05-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=313623&searchKeywordTo=3"
+        },
+        {
+          "a": "비유법",
+          "level": "med",
+          "code": "6국05-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=436288&searchKeywordTo=3"
+        },
+        {
+          "a": "순우리말",
+          "level": "med",
+          "code": "6국04-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=600652"
+        },
+        {
+          "a": "토박이말",
+          "level": "med",
+          "code": "6국04-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=80567"
+        },
+        {
+          "a": "띄어쓰기",
+          "level": "med",
+          "code": "6국04-06",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=52624"
+        },
+        {
+          "a": "토론회",
+          "level": "med",
+          "code": "6국01-07",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49285"
+        },
+        {
+          "a": "의견서",
+          "level": "med",
+          "code": "6국03-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=71632"
+        },
+        {
+          "a": "체험담",
+          "level": "med",
+          "code": "6국03-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=79177"
+        },
+        {
+          "a": "저작권",
+          "level": "med",
+          "code": "6국06-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=74616"
+        },
+        {
+          "a": "초상권",
+          "level": "med",
+          "code": "6국06-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=81600"
+        },
+        {
+          "a": "정보검색",
+          "level": "med",
+          "code": "6국06-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=297022&searchKeywordTo=3"
+        },
+        {
+          "a": "개인정보",
+          "level": "med",
+          "code": "6국06-03",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=535157&searchKeywordTo=3"
+        }
+      ],
+      "사회": [
+        {
+          "a": "지방자치",
+          "level": "med",
+          "code": "4사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=309119&searchKeywordTo=3"
+        },
+        {
+          "a": "지역사회",
+          "level": "med",
+          "code": "4사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=310846&searchKeywordTo=3"
+        },
+        {
+          "a": "국가기관",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=38059&searchKeywordTo=3"
+        },
+        {
+          "a": "국회의원",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=399994&searchKeywordTo=3"
+        },
+        {
+          "a": "권력분립",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=42586&searchKeywordTo=3"
+        },
+        {
+          "a": "경제성장",
+          "level": "med",
+          "code": "6사11-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=21723&searchKeywordTo=3"
+        },
+        {
+          "a": "인구밀도",
+          "level": "med",
+          "code": "6사02-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=269931&searchKeywordTo=3"
+        },
+        {
+          "a": "공공기관",
+          "level": "med",
+          "code": "4사09-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=534846&searchKeywordTo=3"
+        },
+        {
+          "a": "사회문제",
+          "level": "med",
+          "code": "4사09-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=170457&searchKeywordTo=3"
+        },
+        {
+          "a": "경제활동",
+          "level": "med",
+          "code": "4사07-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=21291&searchKeywordTo=3"
+        },
+        {
+          "a": "사회복지",
+          "level": "med",
+          "code": "6사03-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=165289&searchKeywordTo=3"
+        },
+        {
+          "a": "국민주권",
+          "level": "med",
+          "code": "6사08-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=400301&searchKeywordTo=3"
+        },
+        {
+          "a": "지방의회",
+          "level": "med",
+          "code": "4사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=482941&searchKeywordTo=3"
+        },
+        {
+          "a": "자원봉사",
+          "level": "med",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73567"
+        },
+        {
+          "a": "자연재해",
+          "level": "med",
+          "code": "6사02-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73499"
+        },
+        {
+          "a": "자연환경",
+          "level": "med",
+          "code": "4사10-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24788"
+        },
+        {
+          "a": "무역항",
+          "level": "med",
+          "code": "6사11-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=54998"
+        },
+        {
+          "a": "수출품",
+          "level": "med",
+          "code": "6사11-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=64843"
+        },
+        {
+          "a": "수입품",
+          "level": "med",
+          "code": "6사11-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15750"
+        },
+        {
+          "a": "입법부",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=91537"
+        },
+        {
+          "a": "사법부",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=61077"
+        },
+        {
+          "a": "선거권",
+          "level": "med",
+          "code": "6사08-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63331"
+        },
+        {
+          "a": "민주화",
+          "level": "med",
+          "code": "6사07-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=15778"
+        },
+        {
+          "a": "신석기",
+          "level": "med",
+          "code": "6사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65622"
+        },
+        {
+          "a": "청동기",
+          "level": "med",
+          "code": "6사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77869"
+        },
+        {
+          "a": "훈민정음",
+          "level": "med",
+          "code": "6사05-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=69716"
+        },
+        {
+          "a": "팔만대장경",
+          "level": "med",
+          "code": "6사04-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68348"
+        },
+        {
+          "a": "고려청자",
+          "level": "med",
+          "code": "6사04-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=19893"
+        },
+        {
+          "a": "석굴암",
+          "level": "med",
+          "code": "6사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=68340"
+        },
+        {
+          "a": "첨성대",
+          "level": "med",
+          "code": "6사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=600265"
+        },
+        {
+          "a": "금속활자",
+          "level": "med",
+          "code": "6사04-03",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=35023"
+        },
+        {
+          "a": "인문환경",
+          "level": "med",
+          "code": "4사10-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=272324&searchKeywordTo=3"
+        },
+        {
+          "a": "시장경제",
+          "level": "med",
+          "code": "6사11-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=202884&searchKeywordTo=3"
+        },
+        {
+          "a": "국제무역",
+          "level": "med",
+          "code": "6사11-03",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=39441&searchKeywordTo=3"
+        },
+        {
+          "a": "삼권분립",
+          "level": "med",
+          "code": "6사08-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=441152&searchKeywordTo=3"
+        },
+        {
+          "a": "선사시대",
+          "level": "med",
+          "code": "6사04-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=444104&searchKeywordTo=3"
+        },
+        {
+          "a": "지구온난화",
+          "level": "med",
+          "code": "6사02-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=516846&searchKeywordTo=3"
+        },
+        {
+          "a": "환경오염",
+          "level": "med",
+          "code": "6사12-02",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=376509&searchKeywordTo=3"
+        },
+        {
+          "a": "철기시대",
+          "level": "med",
+          "code": "6사04-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=326236&searchKeywordTo=3"
+        },
+        {
+          "a": "구석기",
+          "level": "med",
+          "code": "6사04-01",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=36862&searchKeywordTo=3"
+        },
+        {
+          "a": "목판인쇄",
+          "level": "med",
+          "code": "6사04-03",
+          "source": "https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=423152&searchKeywordTo=3"
+        },
+        {
+          "a": "놀이터",
+          "level": "easy",
+          "code": "4사01-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40768"
+        },
+        {
+          "a": "도서관",
+          "level": "easy",
+          "code": "4사01-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40295"
+        },
+        {
+          "a": "박물관",
+          "level": "easy",
+          "code": "4사06-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=36677"
+        },
+        {
+          "a": "소방관",
+          "level": "easy",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=63740"
+        },
+        {
+          "a": "경찰관",
+          "level": "easy",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=25950"
+        },
+        {
+          "a": "운동장",
+          "level": "easy",
+          "code": "4사01-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=26891"
+        },
+        {
+          "a": "기차역",
+          "level": "easy",
+          "code": "4사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=38193"
+        },
+        {
+          "a": "대중교통",
+          "level": "easy",
+          "code": "4사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=47546"
+        },
+        {
+          "a": "신호등",
+          "level": "easy",
+          "code": "4사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=66279"
+        },
+        {
+          "a": "횡단보도",
+          "level": "easy",
+          "code": "4사04-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73246"
+        },
+        {
+          "a": "재활용",
+          "level": "easy",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=24985"
+        },
+        {
+          "a": "분리수거",
+          "level": "easy",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=59456"
+        },
+        {
+          "a": "쓰레기통",
+          "level": "easy",
+          "code": "4사09-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=65174"
+        },
+        {
+          "a": "장독대",
+          "level": "easy",
+          "code": "4사02-02",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=73385"
+        },
+        {
+          "a": "민속놀이",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=56461"
+        },
+        {
+          "a": "줄다리기",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=77145"
+        },
+        {
+          "a": "연날리기",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=67483"
+        },
+        {
+          "a": "윷놀이",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70922"
+        },
+        {
+          "a": "딱지치기",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=49687"
+        },
+        {
+          "a": "세뱃돈",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=70186"
+        },
+        {
+          "a": "한가위",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=84079"
+        },
+        {
+          "a": "돌잔치",
+          "level": "easy",
+          "code": "4사04-01",
+          "source": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=48330"
+        }
+      ]
+    },
+    "date": "2026-12-09",
+    "reason": "Correct concept-specific school classification that was previously inferred too strongly from general word frequency; no lower-grade filler promoted.",
+    "source": "Official 2022 Korean/Social full curriculum, parsed with Kordoc",
+    "changes": {
+      "국어": [
+        {
+          "a": "의사소통",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국01-01"
+            ]
+          },
+          "afterCode": "6국01-06",
+          "reason": "토의에서 의견을 비교·조정하는 의사소통 활동의 개념이다."
+        },
+        {
+          "a": "발표문",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국04-06"
+            ]
+          },
+          "afterCode": "6국01-05",
+          "reason": "핵심 정보를 선별해 매체를 활용하여 발표하는 활동에서 작성하거나 참고하는 자료이다."
+        },
+        {
+          "a": "자료집",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-02-01"
+            ]
+          },
+          "afterCode": "6국01-05",
+          "reason": "핵심 정보를 선별해 매체를 활용하여 발표하는 활동에서 작성하거나 참고하는 자료이다."
+        },
+        {
+          "a": "기록물",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국04-06"
+            ]
+          },
+          "afterCode": "6국02-03",
+          "reason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "인쇄물",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-06-01"
+            ]
+          },
+          "afterCode": "6국02-03",
+          "reason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "안내서",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국02-03",
+          "reason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "간행물",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국02-03",
+          "reason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "출판물",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국02-03",
+          "reason": "글과 자료의 타당성·표현 적절성을 평가하며 읽을 때 만나는 자료 유형이다. 필수 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "논설문",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국02-01"
+            ]
+          },
+          "afterCode": "6국03-02",
+          "reason": "근거와 인용 출처를 사용하여 주장하는 글의 유형이다."
+        },
+        {
+          "a": "경험담",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국01-01"
+            ]
+          },
+          "afterCode": "6국03-03",
+          "reason": "직접 체험한 일과 감상을 나타내는 글의 유형이다."
+        },
+        {
+          "a": "기행문",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-05-02"
+            ]
+          },
+          "afterCode": "6국03-03",
+          "reason": "직접 체험한 일과 감상을 나타내는 글의 유형이다."
+        },
+        {
+          "a": "짜임새",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-05-02"
+            ]
+          },
+          "afterCode": "6국03-05",
+          "reason": "글 전체의 통일성을 점검하고 고쳐 쓰는 활동의 개념이다."
+        },
+        {
+          "a": "표준어",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국04-02"
+            ]
+          },
+          "afterCode": "6국04-02",
+          "reason": "표준어와 방언의 기능 및 언어 공동체의 국어생활을 탐구하는 내용이다."
+        },
+        {
+          "a": "사투리",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국04-02"
+            ]
+          },
+          "afterCode": "6국04-02",
+          "reason": "표준어와 방언의 기능 및 언어 공동체의 국어생활을 탐구하는 내용이다."
+        },
+        {
+          "a": "고유어",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "9국01-01"
+            ]
+          },
+          "afterCode": "6국04-03",
+          "reason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
+        },
+        {
+          "a": "한자어",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국04-03"
+            ]
+          },
+          "afterCode": "6국04-03",
+          "reason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
+        },
+        {
+          "a": "외래어",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국04-03"
+            ]
+          },
+          "afterCode": "6국04-03",
+          "reason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
+        },
+        {
+          "a": "관용어",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국04-03"
+            ]
+          },
+          "afterCode": "6국04-03",
+          "reason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
+        },
+        {
+          "a": "관용구",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "6국04-03"
+            ]
+          },
+          "afterCode": "6국04-03",
+          "reason": "성취기준 해설에 고유어·한자어·외래어와 관용 표현의 특성과 쓰임이 명시되어 있다."
+        },
+        {
+          "a": "목적어",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "9국04-04"
+            ]
+          },
+          "afterCode": "6국04-04",
+          "reason": "성취기준 해설에서 주어·목적어·서술어의 역할과 성분 간 호응을 학습하도록 명시한다."
+        },
+        {
+          "a": "맞춤법",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국04-06"
+            ]
+          },
+          "afterCode": "6국04-06",
+          "reason": "단어·문장·띄어쓰기를 살펴 바르게 고치는 국어생활의 규칙이다."
+        },
+        {
+          "a": "자서전",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국05-05"
+            ]
+          },
+          "afterCode": "6국05-01",
+          "reason": "작가의 의도를 생각하며 읽는 자기 삶의 기록 유형이다. 필수 작품 갈래 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "회고록",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국01-01"
+            ]
+          },
+          "afterCode": "6국05-01",
+          "reason": "작가의 의도를 생각하며 읽는 자기 삶의 기록 유형이다. 필수 작품 갈래 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "의인화",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "9국05-01"
+            ]
+          },
+          "afterCode": "6국05-02",
+          "reason": "작품의 비유적 표현과 그 효과를 이해하기 위한 표현 방법이다."
+        },
+        {
+          "a": "등장인물",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국05-05"
+            ]
+          },
+          "afterCode": "6국05-03",
+          "reason": "소설이나 극의 인물·사건·배경을 파악하는 내용이다."
+        },
+        {
+          "a": "명장면",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-05-02"
+            ]
+          },
+          "afterCode": "6국05-04",
+          "reason": "인상적인 부분을 중심으로 작품에 대한 의견을 나누는 활동의 어휘이다."
+        },
+        {
+          "a": "검색어",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9국01-01"
+            ]
+          },
+          "afterCode": "6국06-01",
+          "reason": "목적에 맞는 정보 검색과 자료 탐색에 쓰는 개념·도구이다. 해설에 검색어 만들기가 명시되어 있다."
+        },
+        {
+          "a": "백과사전",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-01",
+          "reason": "목적에 맞는 정보 검색과 자료 탐색에 쓰는 개념·도구이다. 해설에 검색어 만들기가 명시되어 있다."
+        },
+        {
+          "a": "기사문",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-06-01"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "재방송",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "중계방송",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "일간지",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "주간지",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "계간지",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-06-01"
+            ]
+          },
+          "afterCode": "6국06-02",
+          "reason": "뉴스와 정보 매체의 신뢰성을 평가할 때 비교할 수 있는 글·방송·간행물 유형이다. 각각을 필수 지식으로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "멀티미디어",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-03",
+          "reason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
+        },
+        {
+          "a": "이모티콘",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6국06-02"
+            ]
+          },
+          "afterCode": "6국06-03",
+          "reason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
+        },
+        {
+          "a": "광고지",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10공국1-06-01"
+            ]
+          },
+          "afterCode": "6국06-03",
+          "reason": "복합양식 매체 자료를 제작·공유하며 이해하거나 사용하는 표현·자료 유형이다."
+        }
+      ],
+      "사회": [
+        {
+          "a": "경작지",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사01-01",
+          "reason": "우리나라 지형 분포와 그 이용을 탐구할 때 만나는 토지 이용·해안 지형의 사례이다. 필수 지형 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "간척지",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사01-01",
+          "reason": "우리나라 지형 분포와 그 이용을 탐구할 때 만나는 토지 이용·해안 지형의 사례이다. 필수 지형 용어 목록이라는 뜻은 아니다."
+        },
+        {
+          "a": "강수량",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사02-01",
+          "reason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
+        },
+        {
+          "a": "계절풍",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사02-01",
+          "reason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
+        },
+        {
+          "a": "온난화",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사02-01",
+          "reason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
+        },
+        {
+          "a": "해수면",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사1-03-01"
+            ]
+          },
+          "afterCode": "6사02-01",
+          "reason": "우리나라 계절별 기후 자료와 기후변화의 영향을 탐구할 때 사용하는 기후·환경 개념이다."
+        },
+        {
+          "a": "도시화",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사02-02",
+          "reason": "지역별 인구 분포의 특징과 인구 집중 문제를 탐구할 때 사용하는 개념이다."
+        },
+        {
+          "a": "기본권",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사03-01",
+          "reason": "헌법에 규정된 인권이 일상생활에서 구현되는 사례를 학습하는 개념이다."
+        },
+        {
+          "a": "유적지",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9역01-02"
+            ]
+          },
+          "afterCode": "6사04-02",
+          "reason": "역사 기록과 유적·유물을 통해 고대 사람들의 생각과 생활을 추론하는 탐구 장소이다."
+        },
+        {
+          "a": "문화유산",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9역01-02"
+            ]
+          },
+          "afterCode": "6사04-03",
+          "reason": "고려 시대의 다양한 역사 자료와 사회·문화 생활을 탐구하는 개념·사례이다. 성균관은 현재 뜻풀이가 가리키는 고려 시대 교육 기관 맥락을 따른다."
+        },
+        {
+          "a": "성균관",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)02-01"
+            ]
+          },
+          "afterCode": "6사04-03",
+          "reason": "고려 시대의 다양한 역사 자료와 사회·문화 생활을 탐구하는 개념·사례이다. 성균관은 현재 뜻풀이가 가리키는 고려 시대 교육 기관 맥락을 따른다."
+        },
+        {
+          "a": "경복궁",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)02-01"
+            ]
+          },
+          "afterCode": "6사05-01",
+          "reason": "조선 시대의 유교 문화와 사람들의 생활을 탐구하는 역사·건축 사례이다."
+        },
+        {
+          "a": "식민지",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "6사06-01"
+            ]
+          },
+          "afterCode": "6사06-01",
+          "reason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
+        },
+        {
+          "a": "친일파",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)04-02"
+            ]
+          },
+          "afterCode": "6사06-01",
+          "reason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
+        },
+        {
+          "a": "기념관",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)04-02"
+            ]
+          },
+          "afterCode": "6사06-01",
+          "reason": "일제의 식민 통치와 저항이 사회·생활에 미친 영향을 역사 자료와 기념 공간을 통해 탐구할 때 쓰는 개념·사례이다."
+        },
+        {
+          "a": "산업화",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-03-02"
+            ]
+          },
+          "afterCode": "6사07-02",
+          "reason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
+        },
+        {
+          "a": "중공업",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사07-02",
+          "reason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
+        },
+        {
+          "a": "생산량",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사07-02",
+          "reason": "산업화와 경제 변화로 달라진 생활 문화를 탐구하는 개념·산업 사례이다."
+        },
+        {
+          "a": "민주주의",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사08-01",
+          "reason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
+        },
+        {
+          "a": "유권자",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)04-02"
+            ]
+          },
+          "afterCode": "6사08-01",
+          "reason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
+        },
+        {
+          "a": "투표권",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사08-01",
+          "reason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
+        },
+        {
+          "a": "선거구",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사08-01",
+          "reason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
+        },
+        {
+          "a": "선거법",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)04-02"
+            ]
+          },
+          "afterCode": "6사08-01",
+          "reason": "민주주의에서 선거의 역할과 시민의 주권 행사·선거 참여를 이해하는 개념이다. 세부 법률 암기를 요구한다는 뜻은 아니다."
+        },
+        {
+          "a": "행정부",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사08-02",
+          "reason": "민주 국가에서 국가기관이 하는 일과 권력 분립을 이해하는 개념·역할이다."
+        },
+        {
+          "a": "재판관",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)04-02"
+            ]
+          },
+          "afterCode": "6사08-02",
+          "reason": "민주 국가에서 국가기관이 하는 일과 권력 분립을 이해하는 개념·역할이다."
+        },
+        {
+          "a": "근로자",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "기업가",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "사업가",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "종업원",
+          "before": {
+            "level": "hard",
+            "gradeBand": "중",
+            "codes": [
+              "9사(일사)08-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "노동력",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-03-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "중소기업",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-03-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "협동조합",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-03-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "노동조합",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "노동권",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사11-01",
+          "reason": "시장경제의 가계·기업 역할, 근로자의 권리와 기업의 책임을 탐구하는 개념·경제 주체의 사례이다. 각 조직 유형을 필수 용어로 지정했다는 뜻은 아니다."
+        },
+        {
+          "a": "국제기구",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사12-02",
+          "reason": "지구촌 문제의 해결과 지속가능한 미래를 위한 국제 협력 주체의 사례이다."
+        },
+        {
+          "a": "유네스코",
+          "before": {
+            "level": "challenge",
+            "gradeBand": "고",
+            "codes": [
+              "10통사2-01-02"
+            ]
+          },
+          "afterCode": "6사12-02",
+          "reason": "지구촌 문제의 해결과 지속가능한 미래를 위한 국제 협력 주체의 사례이다."
+        }
+      ]
+    },
+    "schoolDifficulty": "Editorial recommendation within the cited upper-elementary instructional context; not a Ministry-mandated word list."
   }
 }

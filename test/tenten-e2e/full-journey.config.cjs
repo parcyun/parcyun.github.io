@@ -1,0 +1,8 @@
+const path=require('node:path'),fs=require('node:fs'),{webkit}=require('@playwright/test');
+const app=process.env.TENTEN_TEST_URL||'http://127.0.0.1:43895',api=process.env.TENTEN_API_URL||new URL(app).origin;
+if([app,api].some(url=>!['127.0.0.1','localhost'].includes(new URL(url).hostname))&&process.env.TENTEN_LIVE_QA_APPROVED!=='1')throw Error('Live private-room QA requires TENTEN_LIVE_QA_APPROVED=1');
+const output=process.env.TENTEN_QA_OUTPUT_DIR||path.join(__dirname,'test-results/full-journey');
+const projects=[{name:'desktop-chrome',use:{browserName:'chromium',channel:'chrome',viewport:{width:1280,height:900}}},{name:'android-tablet-chrome',use:{browserName:'chromium',channel:'chrome',viewport:{width:1280,height:800},isMobile:true,hasTouch:true,userAgent:'Mozilla/5.0 (Linux; Android 14; SM-X710) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'}}];
+projects.push({name:'phone-small-chrome',use:{browserName:'chromium',channel:'chrome',viewport:{width:320,height:568},isMobile:true,hasTouch:true}});
+if(fs.existsSync(webkit.executablePath()))projects.push({name:'iphone-webkit',use:{browserName:'webkit',viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:3}});
+module.exports={testDir:'.',testMatch:'full-journey.spec.cjs',timeout:60000,workers:1,projects,outputDir:output,use:{baseURL:app,screenshot:'only-on-failure'},...(process.env.TENTEN_TEST_URL?{}:{webServer:{command:'node test/tenten-e2e/coop-layout-server.mjs',cwd:path.resolve(__dirname,'../..'),url:'http://127.0.0.1:43895/tentencross/',reuseExistingServer:false}}),reporter:[['list'],['json',{outputFile:path.join(output,'results.json')}]]};

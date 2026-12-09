@@ -28,8 +28,8 @@ test('seeded Korean boards branch instead of forming one staircase chain and gro
  const pool=poolFor('korean','easy','mix'),shapes=new Set();
  for(const layout of['compact','wide','tall','branching'])for(let seed=1;seed<=12;seed++){
   const counts=[];
-  for(const size of[5,10,15,20])seeded(seed,()=>{const words=buildPuzzle(pool,size,layout),edges=structure(words,size);counts.push(words.length);assert.ok(edges.some(e=>e.size>=3),`${layout}/${seed}/${size}: needs a branch hub`);if(size===15)shapes.add([...new Set(words.flatMap(positions).map(p=>`${p.r},${p.c}`))].sort().join(';'));});
-  assert.deepEqual(counts,[5,10,16,22]);
+  for(const size of[5,10,15,20])seeded(seed,()=>{const words=buildPuzzle(pool,size,layout),edges=structure(words,size);counts.push(words.length);assert.ok(edges.some(e=>e.size>=(size===5?2:3)),`${layout}/${seed}/${size}: needs a branch hub`);if(size===15)shapes.add([...new Set(words.flatMap(positions).map(p=>`${p.r},${p.c}`))].sort().join(';'));});
+  for(const[i,min]of[5,11,25,35].entries())assert.ok(counts[i]>=min,`${layout}/${seed}: dense counts ${counts}`);for(let i=1;i<counts.length;i++)assert.ok(counts[i]>counts[i-1]);
  }
  assert.ok(shapes.size>=30,`${shapes.size} different layouts`);
 });

@@ -1,0 +1,35 @@
+const{test,expect}=require('@playwright/test');
+const viewports=[[1280,900],[1280,460],[800,1280],[390,844],[320,568],[1280,900]];
+async function ready(page,session){await page.route('**/*',r=>{const u=new URL(r.request().url());return u.origin==='http://127.0.0.1:43895'&&!u.pathname.startsWith('/api/ranking')?r.continue():r.abort()});await page.addInitScript(s=>{localStorage.setItem('ps:tenten:onboarding:v0.4.0','seen');localStorage.setItem('ps:tenten:sound','off');sessionStorage.setItem('tenten-room',JSON.stringify(s))},session);await page.goto('http://127.0.0.1:43895/tentencross/');await page.locator('#ps-game-intro').waitFor({state:'hidden'});await expect(page.locator('#game')).toBeVisible();}
+async function settle(page){await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))));}
+async function zoom(page,target){if(!await page.locator('#board-viewport').evaluate(e=>e.clientHeight>0))return;const value=await page.locator('#board').evaluate(b=>parseFloat(getComputedStyle(b).getPropertyValue('--board-render-scale'))||1);await page.locator('#board-viewport').dispatchEvent('wheel',{ctrlKey:true,deltaY:-Math.log(target/100/value)/.006});await expect(page.locator('#zoom-label')).toHaveText(target+'%');await settle(page);}
+async function measure(page){return page.locator('#board').evaluate(board=>{
+ const bbox=e=>{const r=e.getBoundingClientRect();return{width:r.width,height:r.height,x:r.x,y:r.y,right:r.right,bottom:r.bottom}};
+ const style=getComputedStyle(board),cells=[...board.querySelectorAll('.cell')];
+ const rows=cells.map(cell=>{const cs=getComputedStyle(cell),box=bbox(cell),px=k=>parseFloat(cs.getPropertyValue(k))||0,number=cell.querySelector('small'),text=[...cell.childNodes].find(node=>node.nodeType===Node.TEXT_NODE&&node.textContent.trim());let glyph=null;if(text){const range=document.createRange();range.selectNodeContents(text);glyph=bbox(range);}
+ return{box,content:Math.min(box.width-px('border-left-width')-px('border-right-width')-px('padding-left')-px('padding-right'),box.height-px('border-top-width')-px('border-bottom-width')-px('padding-top')-px('padding-bottom')),font:parseFloat(cs.fontSize),number:number?{font:parseFloat(getComputedStyle(number).fontSize),line:parseFloat(getComputedStyle(number).lineHeight),box:bbox(number)}:null,glyph};});
+ const first=rows[0],number=rows.find(row=>row.number)?.number;
+ return{board:bbox(board),viewport:bbox(document.querySelector('#board-viewport')),scale:parseFloat(style.getPropertyValue('--board-render-scale'))||1,base:parseFloat(style.getPropertyValue('--board-width')),fontVariable:parseFloat(style.getPropertyValue('--cell-font')),numberVariable:parseFloat(style.getPropertyValue('--number-font')),cell:first.box,font:first.font,numberFont:number?.font,rows};
+ });}
+function problems(m){const out=[];if(Math.abs(m.board.width-m.board.height)>.8)out.push('board is not square');for(const r of m.rows){if(Math.abs(r.box.width-r.box.height)>.8)out.push('cell not square');if(Math.abs(r.font-r.content*.58)>.15)out.push('letter font does not track actual content');if(r.glyph&&r.glyph.width>r.content+.3)out.push('glyph exceeds content');if(r.number){const n=r.number;if(Math.abs(n.font-r.content*.17)>.15)out.push('number font does not track actual content');if(Math.abs(n.line-n.font)>.1)out.push('number line-height is not one');if(n.box.x<r.box.x-.1||n.box.y<r.box.y-.1||n.box.right>r.box.right+.1||n.box.bottom>r.box.bottom+.1)out.push('number exceeds cell');}}if(Math.abs(m.font-m.fontVariable)>.1||Math.abs(m.numberFont-m.numberVariable)>.1)out.push('CSS variables differ from rendered font');return[...new Set(out)];}
+for(const size of[5,10,15,20])test(`joined board ${size} font follows cells across aspect ratios and zoom`,async({browser,request},info)=>{
+ const options=info.project.use,guestContext=await browser.newContext({...options,viewport:{width:1280,height:900}}),hostContext=await browser.newContext({...options,viewport:{width:1280,height:900}}),host=await hostContext.newPage(),guest=await guestContext.newPage();let session;
+ const metrics=[],violations=[];
+ try{
+  session=await(await request.post('/api/rooms',{data:{config:{mode:'submit',content:'korean',level:'easy',size},profile:{name:'QA host'}}})).json();expect(session.player?.token).toBeTruthy();const peer=await(await request.post(`/api/rooms/${session.room.code}/join`,{data:{profile:{name:'QA guest'}}})).json();expect(peer.player?.token).toBeTruthy();
+  for(let index=0;index<session.room.words.length;index++)expect((await request.post(`/api/rooms/${session.room.code}/action`,{data:{token:session.player.token,action:{type:'answer',index,cells:Array(session.room.words[index].a.length).fill('힣')}}})).ok()).toBeTruthy();
+  await Promise.all([ready(host,{code:session.room.code,...session.player,host:true}),ready(guest,{code:session.room.code,...peer.player,host:false})]);let baseline;await guest.locator('#zoom-in').click();await expect(guest.locator('#zoom-label')).toHaveText('125%');
+  for(const[step,[width,height]]of viewports.entries()){
+   await Promise.all([host.setViewportSize({width,height}),guest.setViewportSize({width,height})]);
+   for(const factor of[100,125,400]){
+    await Promise.all([zoom(host,factor),zoom(guest,factor)]);const[h,g]=await Promise.all([measure(host),measure(guest)]);metrics.push({step,width,height,requestedZoom:factor,suspended:h.viewport.height===0||g.viewport.height===0,host:h,guest:g});
+    const hp=problems(h),gp=problems(g);if(Math.abs(h.font/h.rows[0].content-g.font/g.rows[0].content)>.03)gp.push('host/guest font ratio differs');
+    if(step===0&&factor===100)baseline=g;if(step===viewports.length-1&&factor===100)for(const key of['font','numberFont','base'])if(Math.abs(g[key]-baseline[key])>.6)gp.push('returning wide viewport leaves stale '+key);
+    if(hp.length||gp.length)violations.push({step,viewport:[width,height],zoom:factor,host:hp,guest:gp});
+    if(step===3&&factor===125)await guest.screenshot({path:info.outputPath('guest-mobile-125.png'),animations:'disabled'});
+   }
+  }
+  if(size===10){await guestContext.setOffline(true);await guest.setViewportSize({width:390,height:844});await zoom(guest,125);const offline=await measure(guest);metrics.push({offline:true,guest:offline});if(problems(offline).length)violations.push({offline:true,problems:problems(offline)});await guestContext.setOffline(false);await guest.reload();await expect(guest.locator('#game')).toBeVisible();await zoom(guest,100);const restored=await measure(guest);metrics.push({restored:true,guest:restored});if(problems(restored).length)violations.push({restored:true,problems:problems(restored)});}
+  require('node:fs').writeFileSync(info.outputPath('measurements.json'),JSON.stringify({size,metrics,violations},null,2));expect(violations).toEqual([]);
+ }finally{if(session?.player)await request.post(`/api/rooms/${session.room.code}/action`,{data:{token:session.player.token,action:{type:'leave'}}});await hostContext.close();await guestContext.close();}
+});

@@ -29,7 +29,7 @@ async function launch(page,{mode='instant',size=10,content='korean',level='easy'
 async function action(page,session,action){const response=await page.request.post(`/api/rooms/${session.room.code}/action`,{data:{token:session.player.token,action}});expect(response.ok()).toBeTruthy();return response.json();}
 async function close(page,session){if(session){const state=await action(page,session,{type:'leave'});expect(state.phase).toBe('ended');}}
 function validBoard(room,pool,size){
- const expected=new Map(pool.map(w=>[w.a,w.q]));expect(room.words.length).toBeGreaterThanOrEqual(({5:2,10:6,20:17})[size]);expect(room.words.length).toBeLessThanOrEqual(({5:5,10:10,20:22})[size]);
+ const expected=new Map(pool.map(w=>[w.a,w.q]));expect(room.words.length).toBeGreaterThanOrEqual(({5:3,10:10,20:20})[size]);expect(room.words.length).toBeLessThanOrEqual(({5:6,10:18,20:48})[size]);
  expect(new Set(room.words.map(w=>w.a)).size).toBe(room.words.length);
  for(const word of room.words){expect(expected.get(word.a),`eligible source clue for ${word.a}`).toBe(word.q);expect([...word.a].length).toBeGreaterThanOrEqual(2);expect([...word.a].length).toBeLessThanOrEqual(5);}
 }

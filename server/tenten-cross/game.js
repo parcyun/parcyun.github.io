@@ -1,5 +1,5 @@
 import {createSubmissionFeedback} from './submit-feedback.js?v=20261208-summit-states';
-import {createLetterEntry} from './letter-entry.js?v=20261208-cells-rank';
+import {createLetterEntry} from './letter-entry.js?v=20261209-tablet-ime';
 import {openTenTenRanking} from './ranking-ui.js?v=20261208-cells-rank';
 import {createMusicPlayer} from './music.js';
 import {createCooperative} from './cooperative.js';

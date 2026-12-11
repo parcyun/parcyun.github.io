@@ -133,7 +133,7 @@ test('spell drill applies scoring helpers and magnitude effects without explaini
   assert.match(page, /기본점수 \+ 속도점수 \+ 콤보 횟수 × 10점/);
   assert.match(page, /pointPop\('\+'\+gain,false,gain\)/);
   assert.match(page, /SpellScoring\.takePass\(state\)/);
-  assert.match(page, /if\(state\.locked \|\| spam\.blocked\) return/);
+  assert.match(page, /if\((?:soloPauseAt !== null \|\| )?state\.locked \|\| spam\.blocked\) return/);
   assert.doesNotMatch(page, /function skip\(\)\{[^}]*registerRapid\(\)/);
   assert.match(page, /passesRemaining:3/);
   assert.match(page, /SpellScoring\.addEarnedScore\(state,gain\)/);

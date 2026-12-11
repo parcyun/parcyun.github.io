@@ -1,0 +1,6 @@
+import{test}from'node:test';import assert from'node:assert/strict';import{readFileSync}from'node:fs';import{runInNewContext}from'node:vm';
+for(const reduced of[false,true])test(`brand intro releases controls within ${reduced?100:800}ms and restores interaction`,()=>{
+ const intro={hidden:false,getAnimations:()=>[]},content={inert:false,tagName:'MAIN'},delays=[],listeners=new Map(),events=[];const document={getElementById:()=>intro,body:{children:[intro,content]},documentElement:{dataset:{}},addEventListener:(name,fn)=>listeners.set(name,fn),removeEventListener:name=>listeners.delete(name),querySelector:()=>null,dispatchEvent:e=>events.push(e.type)};
+ runInNewContext(readFileSync('public/game-intro.js','utf8'),{document,matchMedia:()=>({matches:reduced}),performance:{now:()=>0},setTimeout:(fn,delay)=>{delays.push({fn,delay});},CustomEvent:class{constructor(type){this.type=type;}}});
+ assert.equal(content.inert,true);assert.equal(delays.length,1);assert.ok(delays[0].delay<=(reduced?100:800),`unnecessary ${delays[0].delay}ms interaction block`);delays[0].fn();assert.equal(content.inert,false);assert.equal(intro.hidden,true);assert.equal(document.documentElement.dataset.gameIntro,'complete');assert.deepEqual(events,['ps-game-intro-complete']);assert.equal(listeners.has('keydown'),false);
+});

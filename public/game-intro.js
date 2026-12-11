@@ -19,5 +19,5 @@
  const animation=intro.getAnimations().find(a=>a.animationName==='psIntroVeil');
  if(animation)animation.finished.then(finish).catch(finish);
  const elapsed=animation?.currentTime??performance.now()-started;
- setTimeout(finish,Math.max(0,(reduced?100:2000)-Number(elapsed)));
+ setTimeout(finish,Math.max(0,(reduced?100:800)-Number(elapsed)));
 })();

@@ -18,5 +18,5 @@ for(const [path,file,image] of [['spell-drill','public/spell-drill/index.html','
 }
 test('intro is bounded and motion preference is respected without blocking game boot',()=>{
  const css=readFileSync('public/game-intro.css','utf8'),js=readFileSync('public/game-intro.js','utf8');
- assert.match(css,/psIntroVeil 2s/);assert.match(css,/prefers-reduced-motion/);assert.match(js,/2000/);assert.match(js,/el.inert=false/);assert.doesNotMatch(js,/localStorage|fetch\(/);
+ assert.match(css,/psIntroVeil \.8s/);assert.match(css,/prefers-reduced-motion/);assert.match(js,/800/);assert.match(js,/el.inert=false/);assert.doesNotMatch(js,/localStorage|fetch\(/);
 });

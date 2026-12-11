@@ -127,7 +127,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
       popover.setAttribute('aria-label', destination.pageLabel + ' QR 코드');
       popover.hidden = true;
       popover.innerHTML = '<div class="ps-qr-head"><div class="ps-qr-tools"><button type="button" class="ps-qr-pin" aria-label="QR 코드 고정" aria-pressed="false" title="QR 코드 고정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-4 4v2h12v-2l-4-4V3M12 15v6"/></svg></button><button type="button" class="ps-qr-close" aria-label="QR 코드 닫기">×</button></div></div>'
-        + '<div class="ps-qr-art"><img class="ps-qr-code" src="/qr/' + destination.page + '.svg?v=20261208-qr4" alt="' + destination.pageLabel + ' 페이지 QR 코드" width="240" height="240"></div>';
+        + '<div class="ps-qr-art"><img class="ps-qr-code" loading="lazy" decoding="async" src="/qr/' + destination.page + '.svg?v=20261208-qr4" alt="' + destination.pageLabel + ' 페이지 QR 코드" width="240" height="240"></div>';
       document.body.appendChild(popover);
       var storageKey = 'ps-game-qr-window-v1';
       var savedWindow = {};

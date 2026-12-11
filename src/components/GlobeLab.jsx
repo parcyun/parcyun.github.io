@@ -403,21 +403,22 @@ export default function GlobeLab(){
   const musicControls=useGeoMusic();
   const {musicEnabled,toggleMusic}=musicControls;
 
+  const issueLayerRef=useRef(null),issuePrevious=useRef(null);
+  const [issueCategory,setIssueCategory]=useState(null);
+  const [issueArticles,setIssueArticles]=useState([]);
+  const [issuesEnabled,setIssuesEnabled]=useState(false),[selectedIssue,setSelectedIssue]=useState(null);
+  useEffect(()=>{if(!issuesEnabled||issueArticles.length)return;const controller=new AbortController();fetch('/geoweb-issues/articles.json?v=20261203-photo-review-1',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[issuesEnabled,issueArticles.length]);
+  useEffect(()=>{if(!selectedIssue)return;const close=event=>{if(event.key==='Escape')setSelectedIssue(null);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[selectedIssue]);
+  const mountRef=useRef(null),labelRef=useRef(null),api=useRef({}),toolsRef=useRef(null),toolsSize=useRef(null),toolsAnimation=useRef(null);
+  const [gameActive,setGameActive]=useState(false),[gameWipe,setGameWipe]=useState(false),[gamePools,setGamePools]=useState(null);
   useEffect(()=>{
+    if(!gamePools)return;
     let cancelled=false,timer;const images=[];const urls=[...new Set(COUNTRIES.map(country=>country.flag).filter(Boolean))];
     const loadNext=()=>{if(cancelled||!urls.length)return;const image=new Image();images.push(image);image.decoding='async';image.fetchPriority='low';image.onload=image.onerror=()=>{if(!cancelled)timer=setTimeout(loadNext,0);};image.src=urls.shift();};
     const start=()=>{for(let i=0;i<4;i++)loadNext();};
     const idle=window.requestIdleCallback?.(start,{timeout:1500});if(idle===undefined)timer=setTimeout(start,500);
     return()=>{cancelled=true;clearTimeout(timer);if(idle!==undefined)window.cancelIdleCallback(idle);for(const image of images)image.onload=image.onerror=null;};
-  },[]);
-  const issueLayerRef=useRef(null),issuePrevious=useRef(null);
-  const [issueCategory,setIssueCategory]=useState(null);
-  const [issueArticles,setIssueArticles]=useState([]);
-  useEffect(()=>{const controller=new AbortController();fetch('/geoweb-issues/articles.json?v=20261203-photo-review-1',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[]);
-  const [issuesEnabled,setIssuesEnabled]=useState(false),[selectedIssue,setSelectedIssue]=useState(null);
-  useEffect(()=>{if(!selectedIssue)return;const close=event=>{if(event.key==='Escape')setSelectedIssue(null);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[selectedIssue]);
-  const mountRef=useRef(null),labelRef=useRef(null),api=useRef({}),toolsRef=useRef(null),toolsSize=useRef(null),toolsAnimation=useRef(null);
-  const [gameActive,setGameActive]=useState(false),[gameWipe,setGameWipe]=useState(false),[gamePools,setGamePools]=useState(null);
+  },[gamePools]);
   useEffect(()=>gamePools?preloadPhotoCatalog(gamePools):undefined,[gamePools]);
   const gameSnapshot=useRef(null),gameTimers=useRef([]);
   const S=useRef({view:'flat',country:false,dayNight:false,dnPlay:true,month:6,grat:true,eq:true,prime:true,dateline:true,step:20,sunLon:-90,climate:false,climateZones:ALL_CLIMATE_SELECTION,terrain:false,terrainLayers:EMPTY_LANDFORM_SELECTION});
@@ -561,15 +562,14 @@ export default function GlobeLab(){
       const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTexture(),transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,opacity:0.9}));glow.scale.set(2.7,2.7,1);glow.renderOrder=-1;scene.add(glow);
 
       setStatus('지형 데이터 로딩…');
-      const [world,oceans,oceansFill,climateImage,landforms,populationData,densityData]=await Promise.all([fetch('/lab-data/world.json').then(r=>r.json()),fetch('/lab-data/oceans.json').then(r=>r.json()),fetch('/lab-data/oceans-fill.json').then(r=>r.json()).catch(()=>({})),loadTileImg(CLIMATE_TEXTURE_URL),fetch(LANDFORM_DATA_URL).then(r=>r.json()),fetch(POPULATION_CARTOGRAM_URL).then(r=>{if(!r.ok)throw Error('Population data unavailable');return r.json();}).catch(()=>null),loadTileImg(DENSITY_TEXTURE_URL).catch(()=>null)]);
+      const [world,oceans,oceansFill,climateImage,landforms,populationData]=await Promise.all([fetch('/lab-data/world.json').then(r=>r.json()),fetch('/lab-data/oceans.json').then(r=>r.json()),fetch('/lab-data/oceans-fill.json').then(r=>r.json()).catch(()=>({})),loadTileImg(CLIMATE_TEXTURE_URL),fetch(LANDFORM_DATA_URL).then(r=>r.json()),fetch(POPULATION_CARTOGRAM_URL).then(r=>{if(!r.ok)throw Error('Population data unavailable');return r.json();}).catch(()=>null)]);
       if(disposed)return;
-      setDensityReady(!!densityData);
       const countryIndices=new Map([...new Set(world.features.map(f=>f.properties.n))].map((name,i)=>[name,i+1]));
       const renderWorld=populationData?.features?.length?populationData:world;setPopulationReady(renderWorld!==world);if(populationData)setPopulationStats(Object.fromEntries(populationData.features.map(f=>[f.properties?.n||f.name,{population:f.properties?.population??f.population,year:2023}])));
       const gameData=buildGamePools(world,landforms);
       if(disposed)return;
       const vDay=buildBase({world,night:false}),vNight=buildBase({world,night:true});
-      const densityTex={value:rawTex(densityData||document.createElement('canvas'))};
+      const densityTex={value:rawTex(document.createElement('canvas'))};
       const U={uDensity:{value:0},uPopulation:{value:0},morph:{value:VIEW.flat.morph},lens:{value:VIEW.flat.lens},uRotY:{value:VIEW.flat.rotY},uRotX:{value:0},uLon0:{value:0},uLat0:{value:0},uLonC:{value:0}}; // uLonC=메르카토 중앙자오선(rad, seam=uLonC+π)
       const uRes={value:new THREE.Vector2(mount.clientWidth,mount.clientHeight)}; // 화면공간 fat-line용(CSS px)
       const uScreen={value:new THREE.Vector2(renderer.domElement.width,renderer.domElement.height)}; // gl_FragCoord용(디바이스 px) — 화면공간 oceanGrad
@@ -1062,6 +1062,8 @@ export default function GlobeLab(){
           gl.el.style.display='block';gl.el.style.left=((p.x*0.5+0.5)*mount.clientWidth)+'px';gl.el.style.top=((-p.y*0.5+0.5)*mount.clientHeight)+'px';}
       };
       goView(S.current.view);applySel(S.current.sel);loop();setStatus('');
+      // The optional density layer must not hold the first interactive map behind its image.
+      loadTileImg(DENSITY_TEXTURE_URL).then(image=>{if(disposed)return;densityTex.value.dispose();densityTex.value=rawTex(image);setDensityReady(true);}).catch(()=>{});
       cleanupFn=()=>{window.removeEventListener('pointerup',endGhostDrag);sizeObserver.disconnect();cancelAnimationFrame(raf);controls.dispose();renderer.dispose();if(dom.parentNode)dom.parentNode.removeChild(dom);if(labelRef.current)labelRef.current.innerHTML='';};
       if(disposed)cleanupFn();
     })().catch(e=>{console.error('GLOBE_MOUNT_ERROR',e);});

@@ -1,0 +1,124 @@
+{
+  "version": "20261211",
+  "baseline": {
+    "total": 7519,
+    "uniqueUnion": 6744
+  },
+  "current": {
+    "total": 24558,
+    "uniqueUnion": 20849
+  },
+  "requiredMinimum": {
+    "total": 22557,
+    "uniqueUnion": 20232
+  },
+  "banks": {
+    "general": {
+      "baseline": 1349,
+      "total": 15400,
+      "newUnique": 14052,
+      "removed": [
+        "포르노"
+      ],
+      "levels": {
+        "easy": 350,
+        "med": 14014,
+        "hard": 625,
+        "challenge": 411
+      },
+      "newLevels": {
+        "challenge": 211,
+        "hard": 277,
+        "med": 13564
+      }
+    },
+    "english": {
+      "baseline": 1300,
+      "total": 4200,
+      "newUnique": 2900,
+      "removed": [],
+      "levels": {
+        "easy": 250,
+        "med": 446,
+        "hard": 1661,
+        "challenge": 1843
+      },
+      "newLevels": {
+        "hard": 1161,
+        "med": 146,
+        "challenge": 1593
+      }
+    },
+    "korean-subject": {
+      "baseline": 1123,
+      "total": 1123,
+      "newUnique": 0,
+      "removed": [],
+      "levels": {
+        "med": 292,
+        "easy": 169,
+        "hard": 304,
+        "challenge": 358
+      },
+      "newLevels": {}
+    },
+    "math": {
+      "baseline": 1380,
+      "total": 1380,
+      "newUnique": 0,
+      "removed": [],
+      "levels": {
+        "easy": 230,
+        "med": 338,
+        "hard": 165,
+        "challenge": 647
+      },
+      "newLevels": {}
+    },
+    "science": {
+      "baseline": 1204,
+      "total": 1292,
+      "newUnique": 88,
+      "removed": [],
+      "levels": {
+        "easy": 379,
+        "hard": 483,
+        "med": 194,
+        "challenge": 236
+      },
+      "newLevels": {
+        "challenge": 88
+      }
+    },
+    "social": {
+      "baseline": 1163,
+      "total": 1163,
+      "newUnique": 0,
+      "removed": [],
+      "levels": {
+        "med": 472,
+        "challenge": 128,
+        "easy": 242,
+        "hard": 321
+      },
+      "newLevels": {}
+    }
+  },
+  "newDifficultyTotals": {
+    "challenge": 1892,
+    "hard": 1438,
+    "med": 13710
+  },
+  "quarantine": {
+    "file": "quarantine-20261211.json",
+    "answers": [
+      "포르노"
+    ],
+    "reason": "학교용 일반 어휘에서 비필수 성인 용어 제외; 기존 원문 레코드는 별도 보존"
+  },
+  "review": {
+    "dictionary": "신규 일반 어휘는 원문 표제어·뜻 식별자를 자동 대조. 신규 과학은 공식 사전 상세·2022 성취기준 코드/본문을 자동 대조.",
+    "difficulty": "편집 규칙과 모델 표본 검토. 전체 수동 검수 또는 교육부 승인 아님.",
+    "remaining": "모든 단어의 대표 용례와 학생 체감 난이도는 별도 교사·학생 검수가 필요합니다."
+  }
+}

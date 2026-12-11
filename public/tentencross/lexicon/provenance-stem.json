@@ -30,26 +30,26 @@
       "singleSemesterCount": 44
     },
     "science": {
-      "total": 1204,
-      "coreCount": 0,
-      "contextCount": 1204,
+      "total": 1292,
+      "coreCount": 50,
+      "contextCount": 1242,
       "alignment": {
-        "supporting": 1116,
-        "direct": 88
+        "supporting": 1154,
+        "direct": 138
       },
       "levels": {
         "easy": 379,
         "hard": 483,
         "med": 194,
-        "challenge": 148
+        "challenge": 236
       },
       "grades": {
         "초3-6": 573,
         "중": 483,
-        "고": 148
+        "고": 236
       },
       "semesters": {
-        "[1, 2]": 1168,
+        "[1, 2]": 1256,
         "[1]": 18,
         "[2]": 18
       },
@@ -106,5 +106,17 @@
     "초등 과학은 별책9의 초3~6 성취기준에 연결된다. 초1~2 과학 성취기준을 만들지 않았다.",
     "학기 분류는 확인한 EBS3·6학년 강좌의 어휘 근거 범위이며, 모든 출판사·학교의 진도나 전체 학년의 학기 배정과 일치한다고 주장하지 않는다.",
     "사전의 출전 있는 용례와 이미지·음원 등 멀티미디어를 재사용하지 않았다."
-  ]
+  ],
+  "modifiedAt": "2026-12-11",
+  "dataVersion": "20261211",
+  "expansion20261211": {
+    "addedScience": 88,
+    "direct": 50,
+    "supporting": 38,
+    "level": "challenge",
+    "scope": "2022 고등학교 과학 성취기준의 직접 개념과 명시적 지원 개념",
+    "dictionaryCheck": "공식 표준국어대사전 wordId/senseId/표제어·원뜻 자동 대조",
+    "curriculumCheck": "공식 Kordoc 추출 성취기준 코드·영역·본문 자동 대조; direct는 명칭 본문 대조",
+    "reviewLimitation": "전체 수동 검수 아님. 난도는 편집 판단이고 대표 표본만 별도 모델 검토. 전국 공통 학기 배당 주장 없음."
+  }
 }

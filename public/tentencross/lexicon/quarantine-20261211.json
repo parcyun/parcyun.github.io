@@ -1,0 +1,28 @@
+{
+  "reason": "Explicit parent-authorized school-use exclusion; retained source archive, excluded from runtime",
+  "records": [
+    {
+      "id": "general-krdict-83355-s1",
+      "a": "포르노",
+      "q": "인간의 성적 행위를 주로 표현한 책, 영화, 그림 등을 통틀어 이르는 말.",
+      "level": "hard",
+      "gradeBand": "중",
+      "semesters": [
+        1,
+        2
+      ],
+      "subject": "korean",
+      "source": {
+        "title": "국립국어원 한국어기초사전",
+        "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=83355",
+        "license": "CC-BY-SA-2.0-KR",
+        "entryId": "83355",
+        "senseId": "1"
+      },
+      "review": {
+        "meaning": "source-checked",
+        "difficulty": "editorial"
+      }
+    }
+  ]
+}

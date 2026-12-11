@@ -42,7 +42,8 @@ test('current grade and semester metadata are explicit and internally consistent
       assert.ok(['초1-2', '초3-6', '중', '고'].includes(row.gradeBand), `${subject}/${row.a}`);
       assert.ok(['1', '2', '1,2'].includes(row.semesters.join(',')), `${subject}/${row.a}`);
       if (!row.curriculum) continue;
-      assert.equal(row.review.curriculum, 'reviewed', `${subject}/${row.a}`);
+      assert.ok(['reviewed', 'source-code-checked'].includes(row.review.curriculum), `${subject}/${row.a}`);
+      if (row.review.curriculum === 'source-code-checked') assert.equal(row.review.humanReview, 'not-reviewed', `${subject}/${row.a}`);
       if (row.curriculum.semesterBasis === 'textbook-unit') {
         const evidence = Array.isArray(row.curriculum.semesterEvidence) ? row.curriculum.semesterEvidence : [row.curriculum.semesterEvidence];
         assert.ok(evidence.length && evidence.every(item => item?.url?.startsWith('https://')), `${subject}/${row.a}: missing semester source`);

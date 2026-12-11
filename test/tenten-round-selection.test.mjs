@@ -16,3 +16,25 @@ test('rooms retain rotation history across checkpoints without broadcasting it',
 test('legacy room checkpoints seed rotation from the current words',async()=>{
  const{Rooms}=await import('../server/tenten-cross/room-engine.mjs');const rooms=new Rooms(),created=rooms.create({mode:'submit',size:5,level:'easy',content:'korean'}),room=rooms.rooms.get(created.room.code),first=room.words.map(w=>w.a);delete room.wordHistory;rooms.newRound(room);assert.ok(room.words.every(w=>!first.includes(w.a)));assert.deepEqual(room.wordHistory[0],first);
 });
+
+test('large candidate pools retain connected long anchors instead of spending the budget on isolated words',()=>{
+ const connected=Array.from({length:40},(_,i)=>({a:'가나'+String.fromCharCode(0xac00+i)+'다',q:'anchor'}));
+ const isolated=Array.from({length:500},(_,i)=>({a:Array.from({length:3},(_,j)=>String.fromCharCode(0xb500+i*3+j)).join(''),q:'isolated'}));
+ const pool=[...connected,...isolated],selected=selectRoundPool(pool,{size:20,maxCandidates:144,random:random(29)});
+ assert.equal(selected.length,144);assert.equal(selected.filter(w=>connected.includes(w)).length,40);
+ const fresh=selectRoundPool(pool,{size:20,maxCandidates:144,history:[connected.map(w=>w.a)],random:random(29)});
+ assert.ok(fresh.every(w=>!connected.includes(w)),'connectivity must not override unseen-word rotation');
+});
+test('a small remainder of unseen long words is not starved by stronger used anchors',()=>{
+ const used=Array.from({length:200},(_,i)=>({a:'가나'+String.fromCharCode(0xac00+i)+'다',q:'used anchor'}));
+ const unseen=Array.from({length:60},(_,i)=>({a:Array.from({length:3},(_,j)=>String.fromCharCode(0xc500+i*3+j)).join(''),q:'unseen'}));
+ const selected=selectRoundPool([...used,...unseen],{size:20,maxCandidates:144,history:[used.map(w=>w.a)],random:random(31)});
+ assert.equal(selected.filter(w=>unseen.includes(w)).length,unseen.length);
+});
+test('hard 20×20 selections keep enough clues after the corpus expansion',()=>{
+ for(const[content,level,subject,minimum]of[['korean','challenge','mix',35],['subject','challenge','과학',30],['subject','expert','mix',40]]){
+  const pool=selectRoundPool(poolFor(content,level,subject),{size:20,maxCandidates:256,random:random(1)}),original=Math.random;let words;
+  try{Math.random=random(1);words=buildPuzzle(pool,20,'branching',256);}finally{Math.random=original;}
+  assert.ok(words.length>=minimum,`${content}/${level}/${subject}: ${words.length} clues`);
+ }
+});

@@ -1,5 +1,5 @@
 {
-  "version": "20261209",
+  "version": "20261211",
   "scope": "Vocabulary data and adapted clues; separate from the game code, interface and character artwork.",
   "sources": [
     {
@@ -55,7 +55,7 @@
       "localSource": "/Users/parcyun/Downloads/Codex/Artifacts/tenten-corpus-20261209/sources/[별책14] 영어과 교육과정.hwp",
       "sourceSha256": "0e006d706ba2666ec32135ce2d8e739cd3748764559492e04fb7a3e04b77aeb6",
       "twoToFiveLetterCandidates": 1470,
-      "role": "영어 정답 표제어 선택 및 난도 보조 근거. 어휘 목록에서 영어 뜻풀이를 복사하지 않았습니다."
+      "role": "기존 영어1300개 선정의 기본 어휘 근거. 20261211 일반 영어 추가분 전체가 공식 기본 어휘에 속한다는 주장은 하지 않습니다."
     }
   ],
   "recordFiles": {
@@ -84,7 +84,132 @@
       "fields": "Per-word source, selected meaning, school difficulty, semester and curriculum evidence where applicable."
     }
   },
+  "expansion": {
+    "version": "20261211",
+    "baseline": {
+      "total": 7519,
+      "uniqueUnion": 6744
+    },
+    "current": {
+      "total": 24558,
+      "uniqueUnion": 20849
+    },
+    "requiredMinimum": {
+      "total": 22557,
+      "uniqueUnion": 20232
+    },
+    "banks": {
+      "general": {
+        "baseline": 1349,
+        "total": 15400,
+        "newUnique": 14052,
+        "removed": [
+          "포르노"
+        ],
+        "levels": {
+          "easy": 350,
+          "med": 14014,
+          "hard": 625,
+          "challenge": 411
+        },
+        "newLevels": {
+          "challenge": 211,
+          "hard": 277,
+          "med": 13564
+        }
+      },
+      "english": {
+        "baseline": 1300,
+        "total": 4200,
+        "newUnique": 2900,
+        "removed": [],
+        "levels": {
+          "easy": 250,
+          "med": 446,
+          "hard": 1661,
+          "challenge": 1843
+        },
+        "newLevels": {
+          "hard": 1161,
+          "med": 146,
+          "challenge": 1593
+        }
+      },
+      "korean-subject": {
+        "baseline": 1123,
+        "total": 1123,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "med": 292,
+          "easy": 169,
+          "hard": 304,
+          "challenge": 358
+        },
+        "newLevels": {}
+      },
+      "math": {
+        "baseline": 1380,
+        "total": 1380,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "easy": 230,
+          "med": 338,
+          "hard": 165,
+          "challenge": 647
+        },
+        "newLevels": {}
+      },
+      "science": {
+        "baseline": 1204,
+        "total": 1292,
+        "newUnique": 88,
+        "removed": [],
+        "levels": {
+          "easy": 379,
+          "hard": 483,
+          "med": 194,
+          "challenge": 236
+        },
+        "newLevels": {
+          "challenge": 88
+        }
+      },
+      "social": {
+        "baseline": 1163,
+        "total": 1163,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "med": 472,
+          "challenge": 128,
+          "easy": 242,
+          "hard": 321
+        },
+        "newLevels": {}
+      }
+    },
+    "newDifficultyTotals": {
+      "challenge": 1892,
+      "hard": 1438,
+      "med": 13710
+    },
+    "quarantine": {
+      "file": "quarantine-20261211.json",
+      "answers": [
+        "포르노"
+      ],
+      "reason": "학교용 일반 어휘에서 비필수 성인 용어 제외; 기존 원문 레코드는 별도 보존"
+    },
+    "review": {
+      "dictionary": "신규 일반 어휘는 원문 표제어·뜻 식별자를 자동 대조. 신규 과학은 공식 사전 상세·2022 성취기준 코드/본문을 자동 대조.",
+      "difficulty": "편집 규칙과 모델 표본 검토. 전체 수동 검수 또는 교육부 승인 아님.",
+      "remaining": "모든 단어의 대표 용례와 학생 체감 난이도는 별도 교사·학생 검수가 필요합니다."
+    }
+  },
   "provenanceFiles": [
+    "https://parcyun.github.io/tentencross/lexicon/expansion-20261211.json",
     "https://parcyun.github.io/tentencross/lexicon/provenance-general.json",
     "https://parcyun.github.io/tentencross/lexicon/curriculum-humanities/provenance-humanities.json",
     "https://parcyun.github.io/tentencross/lexicon/provenance-stem.json"
@@ -100,8 +225,8 @@
     ]
   },
   "classification": {
-    "meaning": "Dictionary source and subject-specific meaning checked; not a claim of Ministry approval.",
-    "difficulty": "Editorial school difficulty. Dictionary foreign-learner level is not a Korean school grade. Science/social studies begin from Grade3; easy is a difficulty tier within the actual grade band.",
+    "meaning": "Dictionary source and subject-specific meaning linked. New 20261211 meanings are automatically dictionary-matched with separate model sample checks; not a claim of complete human review or Ministry approval.",
+    "difficulty": "Editorial school difficulty; new general/English extension uses explicit editorial rules and does not claim teacher/student validation. Dictionary foreign-learner level is not a Korean school grade. Science/social studies begin from Grade3; easy is a difficulty tier within the actual grade band.",
     "curriculum": "2022 revised curriculum standards, separating direct concepts from supporting reading/inquiry/problem-solving vocabulary.",
     "semester": "Exact EBS 2022 revised textbook-course keyword evidence where available; remaining or shared words appear in both semesters. Publishers and grades differ; this is not a nationwide fixed semester allocation."
   }

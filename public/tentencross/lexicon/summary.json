@@ -1,35 +1,35 @@
 {
-  "version": "20261209",
+  "version": "20261211",
   "subjects": {
     "korean": {
-      "unique": 1349,
+      "unique": 15400,
       "levels": {
         "easy": 350,
-        "med": 450,
-        "hard": 349,
-        "challenge": 200
+        "med": 14014,
+        "hard": 625,
+        "challenge": 411
       },
       "semesters": {
-        "1": 1349,
-        "2": 1349,
-        "common": 1349
+        "1": 15400,
+        "2": 15400,
+        "common": 15400
       },
-      "added": 1305
+      "added": 15280
     },
     "english": {
-      "unique": 1300,
+      "unique": 4200,
       "levels": {
         "easy": 250,
-        "med": 300,
-        "hard": 500,
-        "challenge": 250
+        "med": 446,
+        "hard": 1661,
+        "challenge": 1843
       },
       "semesters": {
-        "1": 1300,
-        "2": 1300,
-        "common": 1300
+        "1": 4200,
+        "2": 4200,
+        "common": 4200
       },
-      "added": 1236
+      "added": 4132
     },
     "국어": {
       "unique": 1123,
@@ -70,23 +70,23 @@
       "added": 1342
     },
     "과학": {
-      "unique": 1204,
+      "unique": 1292,
       "levels": {
         "easy": 379,
         "med": 194,
         "hard": 483,
-        "challenge": 148
+        "challenge": 236
       },
       "semesters": {
-        "1": 1186,
-        "2": 1186,
-        "common": 1168
+        "1": 1274,
+        "2": 1274,
+        "common": 1256
       },
       "alignment": {
-        "direct": 88,
-        "supporting": 1116
+        "direct": 138,
+        "supporting": 1154
       },
-      "added": 1171
+      "added": 1259
     },
     "사회": {
       "unique": 1163,
@@ -108,5 +108,5 @@
       "added": 1137
     }
   },
-  "allUnique": 6744
+  "allUnique": 20849
 }

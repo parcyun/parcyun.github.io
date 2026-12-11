@@ -5,9 +5,9 @@
   "files": {
     "general": {
       "existingUnique": 152,
-      "total": 1349,
-      "overlap": 44,
-      "newUnique": 1305,
+      "total": 15400,
+      "overlap": 120,
+      "newUnique": 15280,
       "overlappingAnswers": [
         "아이스크림",
         "작은아버지",
@@ -52,28 +52,104 @@
         "소나무",
         "실험",
         "해석",
-        "죄책감"
+        "죄책감",
+        "출발",
+        "누나",
+        "미술",
+        "표정",
+        "학습",
+        "상자",
+        "관찰",
+        "관객",
+        "일기",
+        "기차",
+        "감기",
+        "실내",
+        "리듬",
+        "기상",
+        "습관",
+        "합리",
+        "통로",
+        "나비",
+        "장갑",
+        "정답",
+        "우체국",
+        "퍼즐",
+        "리본",
+        "거미",
+        "계승",
+        "무지개",
+        "비누",
+        "답장",
+        "기념일",
+        "연필",
+        "국물",
+        "대나무",
+        "기린",
+        "객실",
+        "수박",
+        "화합",
+        "슬기",
+        "이슬",
+        "나뭇잎",
+        "바닷물",
+        "담장",
+        "물감",
+        "찰나",
+        "기차역",
+        "일기장",
+        "물방울",
+        "나침반",
+        "승화",
+        "구급차",
+        "식물원",
+        "생일날",
+        "어버이",
+        "본보기",
+        "운동회",
+        "일출",
+        "독서실",
+        "봄바람",
+        "개나리",
+        "고무줄",
+        "종이컵",
+        "필기구",
+        "빗방울",
+        "종이접기",
+        "고무신",
+        "외할아버지",
+        "험담",
+        "사과나무",
+        "색연필",
+        "가을바람",
+        "기상대",
+        "기차표",
+        "기찻길",
+        "나무꾼",
+        "눈사람",
+        "도서실",
+        "말놀이"
       ],
       "file": "general.json",
       "levels": {
         "easy": 350,
-        "med": 450,
-        "hard": 349,
-        "challenge": 200
+        "med": 14014,
+        "hard": 625,
+        "challenge": 411
       },
       "lengthHistogram": {
-        "2": 819,
-        "3": 434,
-        "4": 62,
-        "5": 34
+        "2": 9205,
+        "3": 4927,
+        "4": 1117,
+        "5": 151
       },
-      "sha256": "0bcd9fe53f7fac03ab427bcc1f2699619545d7e1b61905874cb618d36a6e1db6"
+      "sha256": "146b857bc00357e0fd039b95f1b038f37fa70d445227494fed61970a1395d99f"
     },
     "english": {
       "existingUnique": 68,
-      "total": 1300,
-      "overlap": 64,
-      "newUnique": 1236,
+      "total": 4200,
+      "overlap": 68,
+      "newUnique": 4132,
       "overlappingAnswers": [
         "NEW",
         "YEAR",
@@ -138,22 +214,26 @@
         "IDEAL",
         "VALID",
         "LOGIC",
-        "YIELD"
+        "YIELD",
+        "YOUTH",
+        "ECHO",
+        "ANT",
+        "INFER"
       ],
       "file": "english.json",
       "levels": {
         "easy": 250,
-        "med": 300,
-        "hard": 500,
-        "challenge": 250
+        "med": 446,
+        "hard": 1661,
+        "challenge": 1843
       },
       "lengthHistogram": {
         "2": 10,
-        "3": 179,
-        "4": 566,
-        "5": 545
+        "3": 569,
+        "4": 1543,
+        "5": 2078
       },
-      "sha256": "00e85d91b662431bcded4c41e110d4441d51d1931291648012f6ecc584a15e23"
+      "sha256": "26817aab1c6dfa84f705892728e0f2f37db524bac6099f4e6de38f1dc63a43c0"
     }
   },
   "sources": [
@@ -210,12 +290,12 @@
       "localSource": "/Users/parcyun/Downloads/Codex/Artifacts/tenten-corpus-20261209/sources/[별책14] 영어과 교육과정.hwp",
       "sourceSha256": "0e006d706ba2666ec32135ce2d8e739cd3748764559492e04fb7a3e04b77aeb6",
       "twoToFiveLetterCandidates": 1470,
-      "role": "영어 정답 표제어 선택 및 난도 보조 근거. 어휘 목록에서 영어 뜻풀이를 복사하지 않았습니다."
+      "role": "기존 영어1300개 선정의 기본 어휘 근거. 20261211 일반 영어 추가분 전체가 공식 기본 어휘에 속한다는 주장은 하지 않습니다."
     }
   ],
   "editorialMethod": {
-    "meaning": "general.json은 공식 한국어기초사전의 실제 entryId/senseId와 뜻풀이를 대조합니다. english.json은 WordNet3.0 실제 lemma/synset에 연결하며 모든 정답이 영어과 기본 어휘 목록의 2~5글자 항목입니다.",
-    "difficulty": "학교급·학기 메타데이터는 편집 기준입니다. 한국어기초사전의 초급/중급/고급은 외국어 학습자를 위한 등급이며 한국 학교 학년과 동일하지 않습니다. 빈도는 후보 우선순위에만 참고하며 다의어의 실제 뜻풀이를 따로 골랐습니다.",
+    "meaning": "general.json은 공식 한국어기초사전의 실제 표제어·entryId·senseId·뜻풀이를 자동 대조합니다. english.json은 WordNet3.0의 정확한 lemma/synset에 연결합니다. 기존 영어 1300개는 2022 기본 어휘 목록 기반이며 이번 추가 2900개는 그 목록에 한정되지 않는 일반 영어 확장입니다.",
+    "difficulty": "학교급 메타데이터는 편집 기준입니다. 한국어기초사전의 외국어 학습자 등급은 한국 학교 학년과 같지 않습니다. 신규 우리말의 일반·생활 명사는 중급을 기본으로 하며, 명시적인 전문·추상 개념 근거가 있는 어휘만 고급·도전으로 배정합니다. 신규 영어는 빈도와 의미 범주를 보조 기준으로 삼습니다. 빈도만으로 공식 학년을 주장하지 않습니다.",
     "englishEarlyBand": "초1-2는 정규 영어 교과 성취기준을 뜻하지 않는 쉬운 어휘 입문용 편집 단계입니다. 정규 초등 영어는 초3부터입니다.",
     "semesters": "우리말·영어 일반 어휘는 특정 학기로 공식 배당된 자료가 아니므로 [1,2]로 표기합니다.",
     "distribution": "동일 정답은 한 난도에 한 번만 있습니다. 공통 extra를 모든 난도에 복제하지 않았습니다.",
@@ -248,6 +328,138 @@
       "ARE의 면적 단위 뜻",
       "비필수 성인 성행위 어휘는 학교용 일반 낱말 선정에서 제외"
     ],
-    "sampleReviewLimitation": "모든 표제어·뜻풀이는 사전 원문 연결로 검사했으나 모든 난도 배정이 교사 집단·학생 사용성 검수를 마친 것은 아닙니다."
+    "sampleReviewLimitation": "신규 우리말·영어의 사전 연결과 뜻은 자동 대조했습니다. 난이도는 편집 규칙이며 전체 수동 검수·교사 집단 검수·학생 검수를 마쳤다고 주장하지 않습니다. 독립 표본 검토에서 발견한 동형어·약자·자기설명 힌트·교육용 부적합 어휘를 수정·제외했으나 대표 의미와 체감 난이도의 추가 검토가 필요합니다.",
+    "automaticReviewLabels": {
+      "meaning": "dictionary-match-automated",
+      "difficulty": "editorial-rule",
+      "humanReview": "not-reviewed",
+      "note": "자동 원문 대조와 실제 표본 검토를 구분합니다. 기존 자료의 review는 원문 그대로 보존합니다."
+    }
+  },
+  "modifiedAt": "2026-12-11",
+  "dataVersion": "20261211",
+  "expansion20261211": {
+    "version": "20261211",
+    "baseline": {
+      "total": 7519,
+      "uniqueUnion": 6744
+    },
+    "current": {
+      "total": 24558,
+      "uniqueUnion": 20849
+    },
+    "requiredMinimum": {
+      "total": 22557,
+      "uniqueUnion": 20232
+    },
+    "banks": {
+      "general": {
+        "baseline": 1349,
+        "total": 15400,
+        "newUnique": 14052,
+        "removed": [
+          "포르노"
+        ],
+        "levels": {
+          "easy": 350,
+          "med": 14014,
+          "hard": 625,
+          "challenge": 411
+        },
+        "newLevels": {
+          "challenge": 211,
+          "hard": 277,
+          "med": 13564
+        }
+      },
+      "english": {
+        "baseline": 1300,
+        "total": 4200,
+        "newUnique": 2900,
+        "removed": [],
+        "levels": {
+          "easy": 250,
+          "med": 446,
+          "hard": 1661,
+          "challenge": 1843
+        },
+        "newLevels": {
+          "hard": 1161,
+          "med": 146,
+          "challenge": 1593
+        }
+      },
+      "korean-subject": {
+        "baseline": 1123,
+        "total": 1123,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "med": 292,
+          "easy": 169,
+          "hard": 304,
+          "challenge": 358
+        },
+        "newLevels": {}
+      },
+      "math": {
+        "baseline": 1380,
+        "total": 1380,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "easy": 230,
+          "med": 338,
+          "hard": 165,
+          "challenge": 647
+        },
+        "newLevels": {}
+      },
+      "science": {
+        "baseline": 1204,
+        "total": 1292,
+        "newUnique": 88,
+        "removed": [],
+        "levels": {
+          "easy": 379,
+          "hard": 483,
+          "med": 194,
+          "challenge": 236
+        },
+        "newLevels": {
+          "challenge": 88
+        }
+      },
+      "social": {
+        "baseline": 1163,
+        "total": 1163,
+        "newUnique": 0,
+        "removed": [],
+        "levels": {
+          "med": 472,
+          "challenge": 128,
+          "easy": 242,
+          "hard": 321
+        },
+        "newLevels": {}
+      }
+    },
+    "newDifficultyTotals": {
+      "challenge": 1892,
+      "hard": 1438,
+      "med": 13710
+    },
+    "quarantine": {
+      "file": "quarantine-20261211.json",
+      "answers": [
+        "포르노"
+      ],
+      "reason": "학교용 일반 어휘에서 비필수 성인 용어 제외; 기존 원문 레코드는 별도 보존"
+    },
+    "review": {
+      "dictionary": "신규 일반 어휘는 원문 표제어·뜻 식별자를 자동 대조. 신규 과학은 공식 사전 상세·2022 성취기준 코드/본문을 자동 대조.",
+      "difficulty": "편집 규칙과 모델 표본 검토. 전체 수동 검수 또는 교육부 승인 아님.",
+      "remaining": "모든 단어의 대표 용례와 학생 체감 난이도는 별도 교사·학생 검수가 필요합니다."
+    }
   }
 }

@@ -103,3 +103,26 @@ test('players receive independent decks, stable previews and no deck disclosure'
  assert.equal(battle.questionPreview(room,one).id,preview.id);
  assert.ok(battle.view(room,'host').players.every(p=>!('deck' in p)));
 });
+
+test('lobby team count changes redistribute all active participants evenly, as in Spell Drill',()=>{
+ const battle=new Battle(corpus),room=battle.create(identity('host'),2);for(let i=0;i<79;i++)battle.join(room.code,identity('p'+i));
+ const ids=room.players.map(p=>p.id).sort(),names=[...room.teamNames];
+ for(const count of[3,10,4,2,9]){
+  for(const p of room.players)if(!p.isHost){p.team=0;p.ready=true;}
+  battle.resize(room.code,'host',count);
+  const members=room.players.filter(p=>!p.isHost&&!p.left),counts=Array.from({length:count},(_,team)=>members.filter(p=>p.team===team).length);
+  assert.ok(Math.max(...counts)-Math.min(...counts)<=1,`${count} teams: ${counts}`);assert.ok(counts.every(n=>n>0));
+  assert.deepEqual(room.players.map(p=>p.id).sort(),ids);assert.deepEqual(room.teamNames,names);assert.ok(room.players.every(p=>!p.ready));assert.equal(room.players.find(p=>p.isHost).team,null);
+  for(const p of members){const view=battle.view(room,p.id);assert.equal(view.myTeam,p.team);assert.ok(view.players.every(peer=>peer.team===p.team));}
+ }
+});
+test('Geo resize excludes departed members and retains disconnected members with valid rejoin teams',()=>{
+ const battle=new Battle(corpus),room=battle.create(identity('host'),10);for(let i=0;i<8;i++)battle.join(room.code,identity('p'+i));
+ battle.member(room,'p7').team=9;battle.leave(room.code,'p7');battle.member(room,'p6').connected=false;battle.resize(room.code,'host',3);
+ const members=room.players.filter(p=>!p.isHost&&!p.left),counts=[0,1,2].map(team=>members.filter(p=>p.team===team).length);
+ assert.ok(Math.max(...counts)-Math.min(...counts)<=1);assert.equal(battle.member(room,'p6').connected,false);battle.join(room.code,identity('p7'));assert.ok(battle.member(room,'p7').team>=0&&battle.member(room,'p7').team<3);
+});
+test('Geo same-count updates preserve manual placement and readiness',()=>{
+ const battle=new Battle(corpus),room=battle.create(identity('host'),2);for(let i=0;i<3;i++)battle.join(room.code,identity('p'+i));battle.move(room.code,'host','p0',1);battle.ready(room.code,'p0',true);
+ const before=JSON.stringify(room.players);battle.resize(room.code,'host',2);assert.equal(JSON.stringify(room.players),before);
+});

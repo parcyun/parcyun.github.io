@@ -115,3 +115,28 @@ test('each participant has a private persistent question order and refreshed Web
  assert.deepEqual(a.deck,original);assert.equal(a.photo,'data:image/webp;base64,dGVzdA==');
  const view=game.view(r,'2');assert.ok(view.players.every(p=>!('deck' in p)));assert.equal(view.question.wrong,pool[a.deck[0]].wrong);
 });
+
+test('changing lobby team count redistributes every active participant evenly in both directions',()=>{
+ const g=new Battle(corpus),r=g.create(person(1),2);for(let id=2;id<=80;id++)g.join(r.code,person(id));
+ const ids=r.players.map(p=>p.id).sort(),names=[...r.teamNames];
+ for(const count of[3,10,4,2,9]){
+  for(const p of r.players)if(!p.isHost){p.team=0;p.ready=true;}
+  g.resize(r.code,'1',count);
+  const members=r.players.filter(p=>!p.isHost&&!p.left),counts=Array.from({length:count},(_,team)=>members.filter(p=>p.team===team).length);
+  assert.ok(Math.max(...counts)-Math.min(...counts)<=1,`${count} teams: ${counts}`);
+  assert.ok(counts.every(n=>n>0));assert.deepEqual(r.players.map(p=>p.id).sort(),ids);assert.deepEqual(r.teamNames,names);
+  assert.ok(r.players.every(p=>!p.ready));assert.equal(r.players.find(p=>p.isHost).team,null);
+  for(const p of members){assert.equal(g.view(r,p.id).myTeam,p.team);assert.ok(g.view(r,p.id).players.every(peer=>peer.team===p.team));}
+ }
+});
+test('resize excludes departed players, retains disconnected players and keeps rejoin teams valid',()=>{
+ const g=new Battle(corpus),r=g.create(person(1),10);for(let id=2;id<=9;id++)g.join(r.code,person(id));
+ g.member(r,'9').team=9;g.leave(r.code,'9');g.member(r,'8').connected=false;g.resize(r.code,'1',3);
+ const members=r.players.filter(p=>!p.isHost&&!p.left),counts=[0,1,2].map(team=>members.filter(p=>p.team===team).length);
+ assert.ok(Math.max(...counts)-Math.min(...counts)<=1);assert.equal(g.member(r,'8').connected,false);
+ g.join(r.code,person(9));assert.ok(g.member(r,'9').team>=0&&g.member(r,'9').team<3);
+});
+test('an unchanged team count preserves manual placement and readiness',()=>{
+ const g=new Battle(corpus),r=g.create(person(1),2);for(const id of[2,3,4])g.join(r.code,person(id));g.move(r.code,'1','2',1);g.ready(r.code,'2',true);
+ const before=JSON.stringify(r.players);g.resize(r.code,'1',2);assert.equal(JSON.stringify(r.players),before);
+});

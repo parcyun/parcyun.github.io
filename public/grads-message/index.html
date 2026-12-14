@@ -1,4 +1,18 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>졸업 메시지 라이브 · parcyun studio</title>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://parcyun.github.io/grads-message/">
+<meta name="description" content="우리 학교 졸업식에 모인 축하 메시지와 이모티콘을 실시간으로 함께 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="parcyun studio">
+<meta property="og:title" content="졸업 메시지 라이브 · parcyun studio">
+<meta property="og:description" content="우리 학교 졸업식에 모인 축하 메시지와 이모티콘을 실시간으로 함께 보세요.">
+<meta property="og:url" content="https://parcyun.github.io/grads-message/">
+<meta property="og:image" content="https://parcyun.github.io/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://parcyun.github.io/images/og-card.png">
+<title>졸업 메시지 라이브 · parcyun studio</title>
 <style>
 @font-face{font-family:P;src:url(./GradUI.woff2);font-display:swap}*{box-sizing:border-box}body{margin:0;color:white;background:#16191d;font:500 17px P,sans-serif;word-break:keep-all;letter-spacing:-.025em}h1,h2,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:3px solid #ffb11a}
 .wall{position:fixed;inset:0;overflow:hidden;background:linear-gradient(120deg,#473952,#80644b);isolation:isolate}
@@ -69,6 +83,28 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 @media(max-width:760px){.code input:placeholder-shown,.code input::placeholder{font-size:15px}}
 .gate h2{line-height:42px}.gate p{line-height:22px}.gate #notice{line-height:20px}#create{line-height:20px}.code input{transform:translateY(.5px)}
 .code input:placeholder-shown{transform:none}
+.wall .floatIcon{z-index:0;pointer-events:none}
+.wall .bubble{z-index:1;background-color:#16131e45;backdrop-filter:blur(26px) saturate(95%);-webkit-backdrop-filter:blur(26px) saturate(95%)}
+.gate form.glass{width:min(100%,450px);padding:32px 30px 25px}
+.school:not([hidden]){display:block;margin-top:22px}
+.school input{display:block;text-align:center;width:100%;height:54px;padding:0 16px;border:0;border-radius:32px;font:600 18px/40px P;color:#211f1d;background:#fffc}
+.school input::placeholder{color:#726f6b;font:550 17px/40px P}
+.school input:focus{outline:3px solid #ffb11a80;background:white}
+.gate .code{margin:12px 0 0;padding:6px}
+.gate #guide{padding-top:17px;margin-top:18px;border-top:1px solid #fff4}
+.gate #guide p{font-size:14px;line-height:1.55;color:#fffffff2;text-wrap:pretty}
+.gate #guide p:last-child{font-size:13px;color:#fffd}
+.gate #create{background:#ffb11a;color:#261800;font-weight:700;margin:14px auto;padding:13px 24px}
+.gate #notice{color:#fff;font-size:14px;line-height:1.5}
+.gate #notice:empty{display:none}
+.gate #old{font-size:13px;color:#fffd;margin-top:14px;text-decoration:underline;text-underline-offset:4px;padding:6px}
+.wall:not(.demo) #status{font-size:clamp(14px,1.3vw,24px);letter-spacing:0;overflow-wrap:anywhere}
+@media(max-width:500px){.gate form.glass{padding:24px 18px 16px}.gate #guide br{display:none}.gate #guide p{font-size:13px}.school input::placeholder{font-size:15px}.school input{height:49px}}
+@media(max-height:780px){.demo header,.demo footer{display:none}.gate{place-items:safe center}}
+.gate #guide p{line-height:22px;text-wrap:balance}
+.gate #old{line-height:20px}
+.school input{height:54px}
+.gate #notice{line-height:22px}
 @font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}</style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
@@ -78,20 +114,47 @@ const room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation
 window.onhashchange=()=>location.reload()
 function gate(wall){
  const gate=document.createElement('div');gate.className='gate'
- gate.innerHTML='<form class="glass"><h2>졸업 메시지 라이브</h2><p>반드시 진행자가 생성한 코드를 입력해주세요.</p><div class="code"><input maxlength="6" inputmode="numeric" autocomplete="off" aria-label="개인 코드" placeholder="개인 코드 6자리"><button id="enter" aria-label="입장" disabled><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div><button type="button" id="create">개인 코드 생성하기</button><p id="notice" role="status">처음이라면 개인 코드를 생성해 주세요.</p></form>'
+ gate.innerHTML=`<form class="glass">
+ <h2>졸업 메시지 라이브</h2>
+ <p>반드시 진행자가 생성한 코드를 입력해주세요.</p>
+ <label class="school"><input id="school" aria-label="학교 이름" autocomplete="off" maxlength="40" placeholder="학교 이름"></label>
+ <div class="code"><input id="number" maxlength="3" inputmode="numeric" autocomplete="off" aria-label="세 자리 숫자" placeholder="숫자 3자리"><button id="enter" aria-label="입장" disabled><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+ <p id="notice" role="status"></p>
+ <section id="guide"><p>진행자는 학교 이름과 원하는 세 자리 숫자를 입력한 뒤<br>아래 버튼을 눌러 주세요.</p>
+ <button type="button" id="create">우리 학교 코드 만들기</button>
+ <p>다시 입장할 수 있도록 학교 이름과 숫자를 적어 두세요.</p></section>
+ <button id="old" type="button">기존 6자리 코드로 입장</button>
+ </form>`
  wall.append(gate)
- const input=$('.code input'),create=$('#create'),enter=$('#enter'),msg=$('#notice')
- input.oninput=()=>{input.value=input.value.replace(/\D/g,'').slice(0,6);enter.disabled=input.value.length!==6;msg.textContent=''}
+ const input=$('#number'),school=$('#school'),create=$('#create'),enter=$('#enter'),msg=$('#notice'),old=$('#old')
+ let legacy=false,busy=false
+ function update(){
+ input.value=input.value.replace(/\D/g,'').slice(0,input.maxLength)
+ enter.disabled=busy||input.value.length!==input.maxLength||(!legacy&&!school.value.trim())
+ msg.textContent=''
+ }
+ school.oninput=input.oninput=update
+ old.onclick=()=>{
+ legacy=!legacy;school.parentElement.hidden=$('#guide').hidden=legacy
+ input.maxLength=legacy?6:3;input.value=''
+ input.placeholder=legacy?'개인 코드 6자리':'숫자 3자리'
+ input.setAttribute('aria-label',input.placeholder)
+ old.textContent=legacy?'학교 이름과 숫자로 입장':'기존 6자리 코드로 입장'
+ update()
+ }
  async function action(op){
- create.disabled=enter.disabled=input.disabled=true;msg.textContent=op==='join'?'입장하고 있어요…':'코드를 만들고 있어요…'
+ if(busy)return
+ if(enter.disabled){msg.textContent='학교 이름과 숫자 세 자리를 모두 입력해 주세요.';return}
+ busy=true;create.disabled=old.disabled=enter.disabled=input.disabled=school.disabled=true
+ msg.textContent=op==='join'?'입장하고 있어요…':'코드를 만들고 있어요…'
  try{
- const r=await api({op,code:input.value})
- if(!r.ok){msg.textContent=r.status===404?'코드를 다시 확인해 주세요.':r.status===429?'잠시 후 다시 시도해 주세요.':'연결할 수 없어요. 다시 시도해 주세요.';return}
+ const r=await api({op,code:input.value,...(legacy?{}:{school:school.value.trim()})})
+ if(!r.ok){msg.textContent=({400:'학교 이름과 숫자를 확인해 주세요.',404:'등록된 코드가 없어요. 입력 내용을 확인해 주세요.',409:'이미 사용 중인 코드입니다. 다른 숫자를 선택하거나 화살표로 입장해 주세요.',429:'잠시 후 다시 시도해 주세요.'})[r.status]||'연결할 수 없어요. 다시 시도해 주세요.';return}
  const result=await r.json()
- if(op==='create'){input.value=result.code;msg.textContent='다시 입장할 때 필요해요. 코드를 따로 적어 두세요.'}
+ if(op==='create'){school.value=result.school;input.value=result.code;msg.textContent='코드를 만들었어요. 적어 둔 뒤 화살표로 입장해 주세요.'}
  else{sessionStorage.setItem('graduation-view',JSON.stringify(result));if(location.hash==='#live')location.reload();else location.hash='live'}
  }catch{msg.textContent='인터넷 연결을 확인해 주세요.'}
- finally{input.disabled=create.disabled=false;enter.disabled=input.value.length!==6}
+ finally{busy=false;school.disabled=input.disabled=create.disabled=enter.disabled=old.disabled=false}
  }
  create.onclick=()=>action('create')
  gate.querySelector('form').onsubmit=e=>{e.preventDefault();if(!enter.disabled)action('join')}
@@ -255,7 +318,7 @@ async function poll(){
  if(first&&!seed){start()}
  else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }
- $('#status').textContent=count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
+ $('#status').textContent=room.school?room.school+' · '+room.code:count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
  }catch{idle++;$('#status').textContent='다시 연결 중'}
  seed=false;inflight=false
  if(!document.hidden)sleepTimer=setTimeout(poll,idle<8?1100:idle<20?2600:6000)
@@ -265,7 +328,7 @@ if(!room){
  start();gate(wall)
 }else{
  document.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
- notes=[];poll().then(start)
+ if(room.school)$('#status').textContent=room.school+' · '+room.code;notes=[];poll().then(start)
 }
 }
 </script></body></html>

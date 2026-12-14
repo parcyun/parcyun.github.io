@@ -1,8 +1,8 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>졸업을 축하해!</title>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>졸업 메시지 라이브 · parcyun studio</title>
 <style>
 @font-face{font-family:P;src:url(./Pretendard.woff2)}*{box-sizing:border-box}body{margin:0;color:white;background:#16191d;font:500 17px P,sans-serif;word-break:keep-all;letter-spacing:-.025em}h1,h2,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:3px solid #ffb11a}
 .wall{position:fixed;inset:0;overflow:hidden;background:linear-gradient(120deg,#473952,#80644b);isolation:isolate}
-.bg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(clamp(35px,5.8vw,100px)) saturate(145%);transition:opacity 2s;z-index:-3}
+.bg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(10px) saturate(145%);transition:opacity 2s;z-index:-3}
 .wall:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#16132372,#25170424,#15121d75);z-index:-1}
 .glass,.bubble{background:linear-gradient(135deg,#fff3,#ffffff12 50%,#ffffff25);border:1px solid #ffffff54;box-shadow:inset 0 1px 1px #ffffff72,inset 0 -1px 2px #fff2,0 12px 38px #12132623;backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%)}
 header,footer{position:absolute;z-index:3;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -36,15 +36,180 @@ dialog .qr{width:min(70vw,58vh,550px)}dialog h2{font-size:23px;letter-spacing:-.
 dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#dismiss{position:absolute;right:13px;top:13px;color:#222;background:#eee;font-size:24px;padding:0;width:38px;height:38px}
 .clean #full{width:42px;height:42px;font:300 29px/1 Arial;padding:0;animation:push .35s ease-out}
 @keyframes push{from{transform:translateY(-14px) scale(.75);opacity:0}70%{transform:scale(1.09)}}
-@media print{.wall:has(dialog[open])>*:not(dialog){display:none!important}dialog[open]{position:static;box-shadow:none;margin:45mm auto}dialog button{display:none}dialog::backdrop{display:none}dialog .qr{width:125mm}.wall:before{display:none}.wall{position:static;background:white}}
-</style><body><script>
+@media print{body{background:white}.wall:has(dialog[open])>*:not(dialog){display:none!important}dialog[open]{position:static;box-shadow:none;margin:45mm auto}dialog button{display:none}dialog::backdrop{display:none}dialog .qr{width:125mm}.wall:before{display:none}.wall{position:static;background:white}}
+.demo nav,.demo aside{display:none}
+.demo .bubble,.demo .floatIcon{filter:blur(1.3px);z-index:0}
+.demo:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,#16101b88,#12121c38);pointer-events:none}
+.gate{position:absolute;inset:0;display:grid;place-items:center;padding:20px;overflow:auto;z-index:4}
+.gate form.glass{margin:0;width:min(100%,430px);padding:38px 34px 29px;background:linear-gradient(150deg,#ffffff32,#ffffff13),#17151f50;border:1px solid #ffffff61;text-align:center;box-shadow:0 30px 80px #0002,inset 0 1px 0 #fff5;backdrop-filter:blur(35px) saturate(145%);-webkit-backdrop-filter:blur(35px) saturate(145%)}
+.gate h2{font-size:clamp(27px,4vw,35px);letter-spacing:-.05em;margin:0 0 11px}
+.gate p{font-size:15px;color:#fffd;line-height:1.5}
+.code{margin:26px 0 16px;display:flex;align-items:center;background:#fffc;border-radius:40px;padding:7px;box-shadow:inset 0 1px 2px #0002;transition:box-shadow .2s}
+.code:focus-within{box-shadow:0 0 0 3px #ffb11a88;background:white}
+.code input{width:100%;min-width:0;flex:1;font:700 26px P;letter-spacing:.24em;text-align:center;padding-left:14px;background:none;border:none;outline:none;color:#221e1b;user-select:text}
+.code input::placeholder{font:550 17px P;letter-spacing:-.03em;color:#726f6b}
+.code button{background:#ffb11a;width:50px;height:50px;color:#211e1a;border-radius:100%;display:grid;place-items:center;transition:transform .16s}
+.code button:active{transform:scale(.92)}.code button:disabled{background:#d9d6d3;color:#827d79}
+#create{padding:10px 17px;font-size:16px;font-weight:650;letter-spacing:-.03em;border-radius:25px}
+#create:hover{background:#ffffff22}
+#notice{font-size:13px;color:#ffffffce;min-height:20px;margin-top:8px}
+.demo header{z-index:2}.demo footer{z-index:2}
+.qr svg{width:100%;height:auto;display:block}
+@media(max-width:760px){.wall:not(.demo) aside{display:block;font-size:11px;border-radius:14px;padding:3px 3px 9px}.wall:not(.demo) aside .qr{width:98px}.wall:not(.demo) .bubble{max-width:calc(100vw - 172px);font-size:15px}.gate form.glass{padding:30px 20px 24px}.code input{font-size:21px;padding-left:8px}.code input::placeholder{font-size:15px}dialog h2{font-size:18px}.gate{padding:14px}.demo header{top:3%}}
+@media print{.wall:not(.demo) aside{display:none!important}}
+.code:before{content:'';width:50px;flex:none}.code input{padding:0 0 0 .24em}.code input:placeholder-shown{padding:0}
+.gate p{word-break:keep-all;text-wrap:balance}
+@media(max-width:400px){.code button,.code:before{width:42px}.code button{height:42px}.gate p{font-size:14px}}
+</style><body><script src="./photos.js"></script><script src="./dexter-qr.js"></script><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
+const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
+const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+const qr='<div class="qr" role="img" aria-label="졸업 축하 메시지 QR"></div>'
+const room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation-view')||'null'):null
+window.onhashchange=()=>location.reload()
+function gate(wall){
+ const gate=document.createElement('div');gate.className='gate'
+ gate.innerHTML='<form class="glass"><h2>졸업 메시지 라이브</h2><p>반드시 진행자가 생성한 코드를 입력해주세요.</p><div class="code"><input maxlength="6" inputmode="numeric" autocomplete="off" aria-label="개인 코드" placeholder="개인 코드 6자리"><button id="enter" aria-label="입장" disabled><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div><button type="button" id="create">개인 코드 생성하기</button><p id="notice" role="status">처음이라면 개인 코드를 생성해 주세요.</p></form>'
+ wall.append(gate)
+ const input=$('.code input'),create=$('#create'),enter=$('#enter'),msg=$('#notice')
+ input.oninput=()=>{input.value=input.value.replace(/\D/g,'').slice(0,6);enter.disabled=input.value.length!==6;msg.textContent=''}
+ async function action(op){
+ create.disabled=enter.disabled=input.disabled=true;msg.textContent=op==='join'?'입장하고 있어요…':'코드를 만들고 있어요…'
+ try{
+ const r=await api({op,code:input.value})
+ if(!r.ok){msg.textContent=r.status===404?'코드를 다시 확인해 주세요.':r.status===429?'잠시 후 다시 시도해 주세요.':'연결할 수 없어요. 다시 시도해 주세요.';return}
+ const result=await r.json()
+ if(op==='create'){input.value=result.code;msg.textContent='다시 입장할 때 필요해요. 코드를 따로 적어 두세요.'}
+ else{sessionStorage.setItem('graduation-view',JSON.stringify(result));if(location.hash==='#live')location.reload();else location.hash='live'}
+ }catch{msg.textContent='인터넷 연결을 확인해 주세요.'}
+ finally{input.disabled=create.disabled=false;enter.disabled=input.value.length!==6}
+ }
+ create.onclick=()=>action('create')
+ gate.querySelector('form').onsubmit=e=>{e.preventDefault();if(!enter.disabled)action('join')}
+}
+const cutoff=Date.parse('2027-01-20T00:00:00+09:00')
+function closing(){
+ if(Date.now()<cutoff)return
+ if(!sessionStorage.getItem('closed-grads')){sessionStorage.setItem('closed-grads','1');location.reload()}
+}
+setInterval(closing,1000)
 function send(){
-body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>연락처 등 개인정보는 적지 마세요.</p><div style="text-align:center;font-size:12px;margin-top:28px">Designed by parcyun studio</div></main>'
+body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>연락처 등 개인정보는 적지 마세요.</p></main>'
 let icon=0;const field=$('textarea'),btn=$('.submit')
 icons.forEach((v,i)=>{let el=document.createElement('button');el.type='button';el.textContent=v;el.setAttribute('aria-label',names[i]);el.setAttribute('aria-pressed',!i);el.onclick=()=>{icon=i;[...$('#icons').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};$('#icons').append(el)})
 field.oninput=()=>{$('#count').textContent=field.value.length+' / 80';btn.disabled=!field.value.trim()}
-$('form').onsubmit=async e=>{e.preventDefault();btn.disabled=true;try{let r=await fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({icon,body:field.value})});if(!r.ok)throw Error();$('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>';$('.again').onclick=send}catch{$('#info').textContent='전송되지 않았어요. 잠시 후 다시 보내 주세요.';btn.disabled=false}}
+$('form').onsubmit=async e=>{e.preventDefault();btn.disabled=true;try{let r=await api({op:'post',id:dest,icon,body:field.value});if(!r.ok)throw Error();$('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>';$('.again').onclick=send}catch{$('#info').textContent='전송되지 않았어요. 참여 주소를 확인하고 잠시 후 다시 보내 주세요.';btn.disabled=false}}
 }
-send()
+if(Date.now()>=cutoff){body.className='send';body.innerHTML='<main style="text-align:center"><h1>졸업을 축하해!</h1><p>졸업 메시지 라이브가 종료되었습니다.</p></main>'}
+else if(dest)send()
+else live()
+async function live(){
+body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
+const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
+dialog.innerHTML='<button id="dismiss" aria-label="닫기">×</button><h2>축하 메시지 보내기</h2>'+qr+'<button id="printQr">인쇄하기</button>'
+wall.append(dialog)
+$('aside').onclick=()=>dialog.showModal()
+$('aside').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();dialog.showModal()}}
+$('#dismiss').onclick=()=>dialog.close()
+$('#printQr').onclick=()=>window.print()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+function mode(on){wall.classList.toggle('clean',on);full.textContent=on?'×':'전체 화면';full.setAttribute('aria-label',on?'전체 화면 취소':'전체 화면')}
+full.onclick=async()=>{if(document.fullscreenElement)return document.exitFullscreen();if(wall.classList.contains('clean'))return mode(false);try{await wall.requestFullscreen()}catch{mode(true)}}
+document.onfullscreenchange=()=>mode(!!document.fullscreenElement)
+document.onkeydown=e=>{if(dialog.open||!room)return;if(e.key==='Escape')mode(false);if(e.key==='h'){wall.classList.toggle('hiddenqr');start()}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let stack=[],last
+async function photo(){
+ if(!stack.length)stack=shuffle(Array.from({length:299},(_,i)=>i))
+ let img=new Image();img.className='bg';img.src=photos[stack.pop()]
+ try{await img.decode();img.style.opacity=last?'0':'1';wall.append(img);img.offsetWidth;img.style.opacity=1;let old=last;last=img;if(old)setTimeout(()=>old.remove(),2200)}catch{}
+ setTimeout(photo,7600)
+}
+photo()
+let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],fresh=[],count=0,previous,seed=true
+const rnd=(a,b)=>a+Math.random()*(b-a)
+function next(){
+ if(fresh.length)return fresh.shift()
+ if(!queue.length){queue=shuffle([...notes]);if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())}
+ return queue.shift()
+}
+const active=new Set()
+function avoid(x,dx,w,h){
+ const rect=$('aside').getBoundingClientRect(),width=innerWidth
+ const max=width-w-16,clamp=u=>Math.max(16,Math.min(max,u))
+ const crossing=rect.width?Math.min(1,(innerHeight+h-rect.top+22)/(innerHeight+h)):0
+ const limit=rect.width?rect.left-w-22:max
+ x=clamp(Math.min(x,limit))
+ dx=clamp(x+dx)-x
+ if(crossing&&x+dx*crossing>limit){x=clamp(limit-dx*crossing);dx=Math.min(dx,(limit-x)/crossing)}
+ return [x,dx]
+}
+let iconBag=[],emojiTick,iconFresh=[]
+function floatIcon(offset=0){
+ if(!iconBag.length)iconBag=shuffle(notes.map(n=>n.icon))
+ const el=document.createElement('div');el.className='floatIcon';el.textContent=icons[iconFresh.length?iconFresh.shift():iconBag.shift()]
+ el.style.fontSize=rnd(32,Math.min(78,innerWidth*.105))+'px';wall.append(el)
+ const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth
+ let [x,dx]=avoid(rnd(20,W-w-20),rnd(-.24,.24)*W,w,h)
+ const anim=el.animate([0,.14,.68,.87,1].map(t=>({offset:t,opacity:t===0||t>=.87?0:.94,transform:'translate3d('+(x+t*dx)+'px,'+(H-t*(H+h))+'px,0) rotate('+(-13+t*26)+'deg)'})),{duration:rnd(14500,21500),fill:'both'})
+ anim.currentTime=offset*anim.effect.getTiming().duration
+ anim.onfinish=()=>el.remove()
+}
+function spawn(offset=0){
+ let data=next();previous=data
+ const el=document.createElement('div');el.className='bubble'
+ el.textContent=data.body;wall.append(el)
+ const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth,space=Math.max(0,W-w-32),duration=22000
+ let best,score=-1
+ for(let i=0;i<160;i++){
+ let x=rnd(16,16+space),dx=rnd(-.16,.16)*W
+ dx=Math.max(16-x,Math.min(16+space-x,dx))
+ ;[x,dx]=avoid(x,dx,w,h)
+ let quality=Infinity
+ for(let p of active){
+ const age=p.anim.currentTime/duration
+ for(let u=0;u<=1-offset;u+=.1){
+ let dy=Math.abs((H+h)*(1-offset-u)-h/2-((H+p.h)*(1-age-u)-p.h/2))
+ let dist=Math.abs(x+dx*(offset+u)+w/2-(p.x+p.dx*(age+u)+p.w/2))
+ quality=Math.min(quality,Math.max(dy/((h+p.h)/2+9),dist/((w+p.w)/2+14)))
+ }}
+ if(quality>score){best={x,dx};score=quality}if(score>1.15)break
+ }
+ const {x,dx}=best
+ const anim=el.animate([0,.14,.68,.86,1].map(t=>({transform:'translate3d('+(x+t*dx)+'px,'+(H-t*(H+h))+'px,0)',opacity:t===0||t>=.86?0:1,offset:t})),{duration,fill:'both',easing:'linear'})
+ anim.currentTime=offset*duration;let item={anim,x,dx,w,h};active.add(item);anim.onfinish=()=>{el.remove();active.delete(item)}
+}
+function clear(){for(const p of active)p.anim.cancel();active.clear();document.querySelectorAll('.bubble').forEach(n=>n.remove())}
+let tick
+function start(){
+ clear();clearInterval(tick);clearInterval(emojiTick);document.querySelectorAll('.floatIcon').forEach(el=>el.remove())
+ iconBag=[]
+ for(let i=0;i<Math.min(innerWidth<760?3:6,notes.length);i++)floatIcon(.08+i*.115)
+ emojiTick=setInterval(()=>{if(!document.hidden&&notes.length)floatIcon()},innerWidth<760?5400:3200)
+ let n=innerWidth<760?8:16
+ for(let i=0;i<Math.min(n,notes.length);i++)spawn(notes.length===1?.075:.73-i*.73/n)
+ tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,notes.length))spawn()},22000/n)
+}
+let timer;window.onresize=()=>{clearTimeout(timer);timer=setTimeout(start,250)}
+async function poll(){
+ try{
+ const response=await api({op:'read',...room,after:count});if(!response.ok)throw Error();const additions=await response.json();const rows=count?notes.concat(additions):additions
+ if(rows.length<count){location.reload();return}
+ if(rows.length>count){
+ let first=!count;notes=rows;iconBag=[];iconFresh.push(...rows.slice(count).map(n=>n.icon));fresh.push(...rows.slice(count));queue=[];count=rows.length
+ if(first&&!seed){start()}
+ else if(active.size<(innerWidth<760?8:16))spawn(.04)
+ }
+ $('#status').textContent=count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
+ }catch{$('#status').textContent='다시 연결 중'}
+ seed=false;setTimeout(poll,2200)
+}
+if(!room){
+ wall.classList.add('demo');$('#status').textContent='LIVE  ·  미리보기'
+ start();gate(wall)
+}else{
+ document.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
+ notes=[];poll().then(start)
+}
+}
 </script></body></html>

@@ -1,6 +1,6 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>졸업 메시지 라이브 · parcyun studio</title>
 <style>
-@font-face{font-family:P;src:url(./Pretendard.woff2)}*{box-sizing:border-box}body{margin:0;color:white;background:#16191d;font:500 17px P,sans-serif;word-break:keep-all;letter-spacing:-.025em}h1,h2,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:3px solid #ffb11a}
+@font-face{font-family:P;src:url(./GradUI.woff2);font-display:swap}*{box-sizing:border-box}body{margin:0;color:white;background:#16191d;font:500 17px P,sans-serif;word-break:keep-all;letter-spacing:-.025em}h1,h2,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:3px solid #ffb11a}
 .wall{position:fixed;inset:0;overflow:hidden;background:linear-gradient(120deg,#473952,#80644b);isolation:isolate}
 .bg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(10px) saturate(145%);transition:opacity 2s;z-index:-3}
 .wall:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#16132372,#25170424,#15121d75);z-index:-1}
@@ -64,7 +64,12 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 .wall:not(.demo) header>div{flex:1;padding-top:8px}
 .wall:not(.demo) header aside{flex:none;box-shadow:0 8px 24px #0001}
 @media(max-width:760px){.wall:not(.demo) header{gap:10px}.wall:not(.demo) header small{font-size:10px;letter-spacing:0;line-height:1.45}.wall:not(.demo) header h1{font-size:16px}.wall:not(.demo) nav button{white-space:nowrap}.wall:not(.demo) header>div{padding-top:0}}
-</style><body><script src="./photos.js"></script><script src="./dexter-qr.js"></script><script>
+.code input{appearance:none;-webkit-appearance:none;display:block;height:40px;line-height:40px;margin:0;padding-block:0}
+.code input:placeholder-shown,.code input::placeholder{font:550 17px/40px P,sans-serif;letter-spacing:-.03em;opacity:1}
+@media(max-width:760px){.code input:placeholder-shown,.code input::placeholder{font-size:15px}}
+.gate h2{line-height:42px}.gate p{line-height:22px}.gate #notice{line-height:20px}#create{line-height:20px}.code input{transform:translateY(.5px)}
+.code input:placeholder-shown{transform:none}
+@font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}</style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
 const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:12000),body:JSON.stringify(data)})
@@ -137,7 +142,10 @@ try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&
 }
 if(Date.now()>=cutoff){body.className='send';body.innerHTML='<main style="text-align:center"><h1>졸업을 축하해!</h1><p>졸업 메시지 라이브가 종료되었습니다.</p></main>'}
 else if(dest)send()
-else live()
+else {
+ const asset=file=>new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=file;el.onload=resolve;el.onerror=reject;document.head.append(el)})
+ Promise.all([asset('./photos.js'),room?asset('./dexter-qr.js'):null]).then(live).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
+}
 async function live(){
 body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
 const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
@@ -156,6 +164,7 @@ function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()
 let stack=[],last
 async function photo(){
  if(!stack.length)stack=shuffle(Array.from({length:299},(_,i)=>i))
+ if(document.hidden){setTimeout(photo,7600);return}
  let img=new Image();img.className='bg';img.src=photos[stack.pop()]
  try{await img.decode();img.style.opacity=last?'0':'1';wall.append(img);img.offsetWidth;img.style.opacity=1;let old=last;last=img;if(old)setTimeout(()=>old.remove(),2200)}catch{}
  setTimeout(photo,7600)
@@ -230,9 +239,16 @@ function start(){
  tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,notes.length))spawn()},22000/n)
 }
 let timer;window.onresize=()=>{clearTimeout(timer);timer=setTimeout(start,250)}
+let sleepTimer,inflight=false,idle=0
+document.addEventListener('visibilitychange',()=>{
+ clearTimeout(sleepTimer)
+ if(!document.hidden&&room)poll()
+})
 async function poll(){
+ if(inflight||document.hidden)return
+ inflight=true
  try{
- const response=await api({op:'read',...room,after:count});if(!response.ok)throw Error();const additions=await response.json();const rows=count?notes.concat(additions):additions
+ const response=await api({op:'read',...room,after:count});if(!response.ok)throw Error();const additions=await response.json();idle=additions.length?0:idle+1;const rows=additions.length&&count?notes.concat(additions):count?notes:additions
  if(rows.length<count){location.reload();return}
  if(rows.length>count){
  let first=!count;notes=rows;iconBag=[];iconFresh.push(...rows.slice(count).map(n=>n.icon));fresh.push(...rows.slice(count));queue=[];count=rows.length
@@ -240,8 +256,9 @@ async function poll(){
  else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }
  $('#status').textContent=count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
- }catch{$('#status').textContent='다시 연결 중'}
- seed=false;setTimeout(poll,2200)
+ }catch{idle++;$('#status').textContent='다시 연결 중'}
+ seed=false;inflight=false
+ if(!document.hidden)sleepTimer=setTimeout(poll,idle<8?1100:idle<20?2600:6000)
 }
 if(!room){
  wall.classList.add('demo');$('#status').textContent='LIVE  ·  미리보기'

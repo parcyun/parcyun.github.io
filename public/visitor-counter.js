@@ -26,7 +26,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
   if (path === '') path = '/';
   // 상위 페이지도 원본 page_visits만 합산한다. 이미 계산한 상위 합계나
   // 외부 링크 클릭 수를 다시 더하면 같은 방문이 중복되므로 포함하지 않는다.
-  var atlasPaths = ['/atlas-gears/', '/spell-drill/', '/world-map/', '/satury/', '/math-solid-volume/'];
+  var atlasPaths = ['/atlas-gears/', '/spell-drill/', '/world-map/', '/satury/', '/math-solid-volume/', '/grads-message/', '/tentencross/'];
   var lecturePaths = ['/academica/', '/academica-parcyun-studio/', '/llm-fundamentals/'];
   var worksPaths = ['/works/', '/works/002-i-am-serif/', '/works/masterclass/', '/works/mdbf/'];
   var dexterityPaths = ['/dexterity/', '/dexterity/hyangmisa/', '/dexterity/guidebook/geoweb/', '/dexterity/guidebook/spell-drill/', '/dexterity/guidebook/satury/'];

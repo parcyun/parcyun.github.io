@@ -10,14 +10,14 @@ const spellMergeMigrationUrl = new URL('../supabase/migrations/0024_merge_spell_
 async function executeCounter({ hostname, pathname = '/', storage }) {
   const calls = [];
   const document = {
-    readyState: 'complete',
+    readyState: 'complete',querySelector(){return null},documentElement:{style:{setProperty(){}}},
     createElement() { return {}; },
     getElementById() { return null; },
     head: { appendChild() {} },
     body: { appendChild() {} },
   };
   const context = {
-    window: {},
+    window: {addEventListener(){},},
     document,
     location: { hostname, pathname },
     localStorage: storage,
@@ -76,7 +76,7 @@ test('Spell Drill visit history is merged into the canonical short path without 
 test('ATLAS GEARS renders the total for its configured internal pages', async () => {
   const elements = new Map();
   const document = {
-    readyState: 'complete',
+    readyState: 'complete',querySelector(){return null},documentElement:{style:{setProperty(){}}},
     createElement() { return {}; },
     getElementById(id) { return elements.get(id) ?? null; },
     head: { appendChild(node) { if (node.id) elements.set(node.id, node); } },
@@ -84,7 +84,7 @@ test('ATLAS GEARS renders the total for its configured internal pages', async ()
   };
   const calls = [];
   const context = {
-    window: {
+    window: {addEventListener(){},
       __psVisitorScopePaths: [
         '/atlas-gears/',
         '/spell-drill/',
@@ -111,7 +111,7 @@ test('ATLAS GEARS renders the total for its configured internal pages', async ()
   await new Promise((resolve) => setImmediate(resolve));
 
   assert.equal(calls.length, 2);
-  assert.deepEqual(calls[1].body, { p_paths: ['/atlas-gears/', '/spell-drill/', '/world-map/', '/satury/', '/math-solid-volume/'] });
+  assert.deepEqual(calls[1].body, { p_paths: ['/atlas-gears/', '/spell-drill/', '/world-map/', '/satury/', '/math-solid-volume/', '/grads-message/', '/tentencross/'] });
   assert.match(elements.get('visitor-stats').innerHTML, /오늘 <b>7<\/b>/);
   assert.match(elements.get('visitor-stats').innerHTML, /전체 <b>42<\/b>/);
 });

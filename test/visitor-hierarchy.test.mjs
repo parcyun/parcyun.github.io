@@ -6,9 +6,9 @@ import {readFile} from 'node:fs/promises';
 async function run(pathname, returning=false) {
   const calls=[];
   const nodes=new Map();
-  const context={window:{},location:{hostname:'parcyun.github.io',pathname},
+  const context={window:{addEventListener(){},},location:{hostname:'parcyun.github.io',pathname},
     localStorage:{getItem:()=>returning?'1':null,setItem(){}},
-    document:{readyState:'complete',createElement:()=>({}),getElementById:id=>nodes.get(id),
+    document:{readyState:'complete',querySelector(){return null},documentElement:{style:{setProperty(){}}},createElement:()=>({}),getElementById:id=>nodes.get(id),
       head:{appendChild:n=>nodes.set(n.id,n)},body:{appendChild:n=>nodes.set(n.id,n)}},
     fetch:async(url,options)=>{calls.push({url,...JSON.parse(options.body)});return {ok:true,json:async()=>url.endsWith('bump_visit')?{page_today:1,page_total:64,all_today:999,all_total:99999}:{today:10,total:197}}}};
   vm.runInNewContext(await readFile(new URL('../public/visitor-counter.js',import.meta.url),'utf8'),context);
@@ -20,7 +20,7 @@ async function run(pathname, returning=false) {
 for(const returning of [false,true]) {
   for(const [parent,children] of Object.entries({
     '/':['/satury/','/atlas-gears/','/works/masterclass/','/dexterity/hyangmisa/'],
-    '/atlas-gears/':['/atlas-gears/','/satury/','/world-map/','/spell-drill/','/math-solid-volume/'],
+    '/atlas-gears/':['/atlas-gears/','/satury/','/world-map/','/spell-drill/','/math-solid-volume/', '/grads-message/', '/tentencross/'],
     '/academica/':['/academica/','/llm-fundamentals/','/academica-parcyun-studio/'],
     '/works/':['/works/','/works/masterclass/','/works/mdbf/','/works/002-i-am-serif/'],
     '/dexterity/':['/dexterity/','/dexterity/hyangmisa/','/dexterity/guidebook/geoweb/','/dexterity/guidebook/spell-drill/','/dexterity/guidebook/satury/'],

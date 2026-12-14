@@ -105,12 +105,55 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 .gate #old{line-height:20px}
 .school input{height:54px}
 .gate #notice{line-height:22px}
-@font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}</style><body><script>
+@font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}.wall footer>span{display:none}
+body .ps-service-actions{bottom:58px!important;right:20px!important;align-items:flex-end!important;gap:8px;pointer-events:auto}
+body .ps-service-actions :is(.ps-service-qr,.ps-service-menu-toggle,.ps-share-fab),body #visitor-stats:not(:empty){background:linear-gradient(140deg,#ffffff27,#ffffff09),#17171f77!important;color:white!important;border:1px solid #fff5!important;box-shadow:0 4px 22px #0001,inset 0 1px #fff4!important;backdrop-filter:blur(15px);border-radius:30px!important}
+body .ps-service-row{gap:8px}
+body .ps-service-row button{width:43px!important;height:43px!important;min-width:43px!important}
+body .ps-service-row button:hover{transform:scale(1.06)}
+body #visitor-stats{display:flex;align-items:center;gap:14px;white-space:nowrap;font-size:12px;line-height:1.3}
+body #visitor-stats:not(:empty){padding:7px 14px}
+body #visitor-stats b{color:#fff;margin-left:3px}
+body #visitor-stats:empty{display:none}
+body #ps-footer-root .ps-brand-fixed{color:white;left:auto;right:20px;background:#17171f5c;border-radius:24px;padding:8px 14px;backdrop-filter:blur(14px);max-width:calc(100vw - 34px);--ps-footer-color:#fff;--ps-footer-muted:#fff}
+body #ps-footer-root .ps-brand-fixed :is(a,button,.ps-brand-text){color:#fff!important}
+body .ps-studio-dialog header{position:static;pointer-events:auto}
+body .ps-studio-dialog h2{padding:0}
+body .ps-services-menu{inset:auto 0 calc(100% + 12px) auto}
+body:has(.clean) :is(.ps-service-actions,#ps-footer-root){display:none}
+@media(max-width:760px),(max-height:690px){
+ body .gate{padding-bottom:118px;padding-top:88px;align-items:safe center}
+
+ body .ps-service-actions{bottom:46px!important;right:12px!important;flex-direction:row!important;align-items:center!important;flex-wrap:wrap;justify-content:flex-end}
+ body .ps-service-actions .ps-share-fab{width:43px;height:43px;padding:0;justify-content:center}
+ body .ps-share-fab span,body #ps-footer-root .ps-brand-fixed>:not(.ps-brand-text){display:none!important}
+ body #ps-footer-root .ps-brand-fixed{right:12px;left:auto;bottom:6px;padding:5px 12px}
+ body #visitor-stats:not(:empty){padding:6px 9px;gap:6px;font-size:11px}
+ body:has(.gate input:focus) :is(.ps-service-actions,#ps-footer-root){visibility:hidden}
+}
+@media(max-width:370px){body .gate{padding-bottom:154px}}
+@media print{.ps-service-actions,#ps-footer-root,.ps-qr-popover{display:none!important}}
+.demo .bubble,.demo .floatIcon,.demo header,.demo .bubble.glass{filter:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.demo .bubble,.demo .floatIcon{opacity:.7;contain:layout paint;pointer-events:none}
+.demo .bubble{color:#fffb;background:linear-gradient(135deg,#ffffff29,#ffffff0c),#201c2c44;text-shadow:none}
+.gate form.glass{transform:translateZ(0)}
+.gate{pointer-events:none}
+.gate form{pointer-events:auto}
+@media(max-width:760px),(max-height:690px){.gate{pointer-events:auto}}
+.demo .bg{filter:none}
+@font-face{font-family:'Covered By Your Grace';src:url('./CoveredByYourGrace.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
+body #ps-footer-root .ps-brand-text .ps-signature,.ps-studio-wordmark{font-family:'Covered By Your Grace',cursive!important;font-weight:400!important;letter-spacing:0}
+body #ps-footer-root .ps-brand-text .ps-signature{font-size:19px;line-height:1}
+body #visitor-stats .ps-visits-item{font:500 12px/1.35 P,sans-serif;color:#fff}
+body #visitor-stats .ps-visits-item b{color:#fff}
+@media(max-width:530px){body #visitor-stats:not(:empty){gap:7px}body #visitor-stats .ps-visits-item{font-size:11px}.gate form.glass{padding:24px 18px 16px}}
+</style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
 const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:12000),body:JSON.stringify(data)})
 const qr='<div class="qr" role="img" aria-label="졸업 축하 메시지 QR"></div>'
-const room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation-view')||'null'):null
+let room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation-view')||'null'):null
+if(room&&!room.school){sessionStorage.removeItem('graduation-view');room=null;history.replaceState(null,'',location.pathname)}
 window.onhashchange=()=>location.reload()
 function gate(wall){
  const gate=document.createElement('div');gate.className='gate'
@@ -120,41 +163,33 @@ function gate(wall){
  <label class="school"><input id="school" aria-label="학교 이름" autocomplete="off" maxlength="40" placeholder="학교 이름"></label>
  <div class="code"><input id="number" maxlength="3" inputmode="numeric" autocomplete="off" aria-label="세 자리 숫자" placeholder="숫자 3자리"><button id="enter" aria-label="입장" disabled><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  <p id="notice" role="status"></p>
- <section id="guide"><p>진행자는 학교 이름과 원하는 세 자리 숫자를 입력한 뒤<br>아래 버튼을 눌러 주세요.</p>
+ <section id="guide"><p>진행자는 학교 이름과 원하는 세 자리 숫자를 입력한 뒤 <br>아래 버튼을 눌러 주세요.</p>
  <button type="button" id="create">우리 학교 코드 만들기</button>
  <p>다시 입장할 수 있도록 학교 이름과 숫자를 적어 두세요.</p></section>
- <button id="old" type="button">기존 6자리 코드로 입장</button>
+
  </form>`
  wall.append(gate)
- const input=$('#number'),school=$('#school'),create=$('#create'),enter=$('#enter'),msg=$('#notice'),old=$('#old')
- let legacy=false,busy=false
+ const input=$('#number'),school=$('#school'),create=$('#create'),enter=$('#enter'),msg=$('#notice')
+ let busy=false
  function update(){
  input.value=input.value.replace(/\D/g,'').slice(0,input.maxLength)
- enter.disabled=busy||input.value.length!==input.maxLength||(!legacy&&!school.value.trim())
+ enter.disabled=busy||input.value.length!==input.maxLength||!school.value.trim()
  msg.textContent=''
  }
  school.oninput=input.oninput=update
- old.onclick=()=>{
- legacy=!legacy;school.parentElement.hidden=$('#guide').hidden=legacy
- input.maxLength=legacy?6:3;input.value=''
- input.placeholder=legacy?'개인 코드 6자리':'숫자 3자리'
- input.setAttribute('aria-label',input.placeholder)
- old.textContent=legacy?'학교 이름과 숫자로 입장':'기존 6자리 코드로 입장'
- update()
- }
  async function action(op){
  if(busy)return
  if(enter.disabled){msg.textContent='학교 이름과 숫자 세 자리를 모두 입력해 주세요.';return}
- busy=true;create.disabled=old.disabled=enter.disabled=input.disabled=school.disabled=true
+ busy=true;create.disabled=enter.disabled=input.disabled=school.disabled=true
  msg.textContent=op==='join'?'입장하고 있어요…':'코드를 만들고 있어요…'
  try{
- const r=await api({op,code:input.value,...(legacy?{}:{school:school.value.trim()})})
+ const r=await api({op,code:input.value,school:school.value.trim()})
  if(!r.ok){msg.textContent=({400:'학교 이름과 숫자를 확인해 주세요.',404:'등록된 코드가 없어요. 입력 내용을 확인해 주세요.',409:'이미 사용 중인 코드입니다. 다른 숫자를 선택하거나 화살표로 입장해 주세요.',429:'잠시 후 다시 시도해 주세요.'})[r.status]||'연결할 수 없어요. 다시 시도해 주세요.';return}
  const result=await r.json()
  if(op==='create'){school.value=result.school;input.value=result.code;msg.textContent='코드를 만들었어요. 적어 둔 뒤 화살표로 입장해 주세요.'}
  else{sessionStorage.setItem('graduation-view',JSON.stringify(result));if(location.hash==='#live')location.reload();else location.hash='live'}
  }catch{msg.textContent='인터넷 연결을 확인해 주세요.'}
- finally{busy=false;school.disabled=input.disabled=create.disabled=enter.disabled=old.disabled=false}
+ finally{busy=false;school.disabled=input.disabled=create.disabled=enter.disabled=false}
  }
  create.onclick=()=>action('create')
  gate.querySelector('form').onsubmit=e=>{e.preventDefault();if(!enter.disabled)action('join')}
@@ -204,10 +239,10 @@ try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&
 
 }
 if(Date.now()>=cutoff){body.className='send';body.innerHTML='<main style="text-align:center"><h1>졸업을 축하해!</h1><p>졸업 메시지 라이브가 종료되었습니다.</p></main>'}
-else if(dest)send()
+else if(dest){send();const counter=document.createElement('div');counter.hidden=true;counter.id='visitor-stats';body.append(counter);const js=document.createElement('script');js.src='/visitor-counter.js?v=20261215-grad';document.head.append(js)}
 else {
  const asset=file=>new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=file;el.onload=resolve;el.onerror=reject;document.head.append(el)})
- Promise.all([asset('./photos.js'),room?asset('./dexter-qr.js'):null]).then(live).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
+ Promise.all([asset('./photos.js'),room?asset('./dexter-qr.js'):null]).then(live).then(studioDock).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
 }
 async function live(){
 body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
@@ -272,13 +307,13 @@ function spawn(offset=0){
  el.textContent=data.body;wall.append(el)
  const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth,space=Math.max(0,W-w-32),duration=22000
  let best,score=-1
- for(let i=0;i<160;i++){
+ for(const p of active)p.age=p.anim.currentTime/duration;for(let i=0;i<64;i++){
  let x=rnd(16,16+space),dx=rnd(-.16,.16)*W
  dx=Math.max(16-x,Math.min(16+space-x,dx))
 
  let quality=Infinity
  for(let p of active){
- const age=p.anim.currentTime/duration
+ const age=p.age
  for(let u=0;u<=1-offset;u+=.1){
  let dy=Math.abs((H+h)*(1-offset-u)-h/2-((H+p.h)*(1-age-u)-p.h/2))
  let dist=Math.abs(x+dx*(offset+u)+w/2-(p.x+p.dx*(age+u)+p.w/2))
@@ -301,7 +336,7 @@ function start(){
  for(let i=0;i<Math.min(n,notes.length);i++)spawn(notes.length===1?.075:.73-i*.73/n)
  tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,notes.length))spawn()},22000/n)
 }
-let timer;window.onresize=()=>{clearTimeout(timer);timer=setTimeout(start,250)}
+let timer,savedWidth=innerWidth;window.onresize=()=>{if(!room&&Math.abs(savedWidth-innerWidth)<4)return;savedWidth=innerWidth;clearTimeout(timer);timer=setTimeout(start,250)}
 let sleepTimer,inflight=false,idle=0
 document.addEventListener('visibilitychange',()=>{
  clearTimeout(sleepTimer)
@@ -311,7 +346,7 @@ async function poll(){
  if(inflight||document.hidden)return
  inflight=true
  try{
- const response=await api({op:'read',...room,after:count});if(!response.ok)throw Error();const additions=await response.json();idle=additions.length?0:idle+1;const rows=additions.length&&count?notes.concat(additions):count?notes:additions
+ const response=await api({op:'read',...room,after:count});if(response.status===404||response.status===403){sessionStorage.removeItem('graduation-view');location.replace(location.pathname);return}if(!response.ok)throw Error();const additions=await response.json();idle=additions.length?0:idle+1;const rows=additions.length&&count?notes.concat(additions):count?notes:additions
  if(rows.length<count){location.reload();return}
  if(rows.length>count){
  let first=!count;notes=rows;iconBag=[];iconFresh.push(...rows.slice(count).map(n=>n.icon));fresh.push(...rows.slice(count));queue=[];count=rows.length
@@ -330,5 +365,27 @@ if(!room){
  document.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
  if(room.school)$('#status').textContent=room.school+' · '+room.code;notes=[];poll().then(start)
 }
+}
+async function studioDock(){
+ const load=src=>new Promise((ok,no)=>{const script=document.createElement('script');script.src=src;script.onload=ok;script.onerror=no;document.head.append(script)})
+ const host=document.createElement('div')
+ host.dataset.psFooter='';host.dataset.showLinks='false'
+ body.append(host)
+ window.PSServiceActions={href:'/atlas-gears/',label:'교육 활동 자료',page:'grads-message',pageLabel:'졸업 메시지 라이브',showGuide:false,serviceId:'grads-message'}
+ await load('/share-widget.js?v=20261211-lazy-qr')
+ const dock=$('.ps-service-actions'),row=$('.ps-service-row')
+ if(!row)return
+ const avatar=document.createElement('button');avatar.dataset.studioMenu='';avatar.type='button';row.prepend(avatar)
+ const counter=document.createElement('div');counter.id='visitor-stats';counter.className='ps-visits';counter.innerHTML='<span class="ps-visits-item">오늘 <b>–</b></span><span class="ps-visits-item">전체 <b>–</b></span>';dock.append(counter)
+ if(room){
+ const trigger=$('.ps-service-qr')
+ trigger.setAttribute('aria-label','축하 메시지 QR 크게 보기')
+ trigger.addEventListener('click',event=>{event.stopImmediatePropagation();$('aside').click()},true)
+ }
+ await Promise.all([load('/visitor-counter.js?v=20261215-grad'),import('/game-footer.js?v=20261215-grad'),load('/service-context.js?v=20261208-tenten-scope-1')])
+ await load('/ps-footer.js?v=20261209-cloud-data-1')
+ const {createStudioMenu}=await import('/studio-menu.js')
+ createStudioMenu({aboutHref:'/atlas-gears/',mascot:'/grads-message/dexter.png'})
+ const about=$('.ps-studio-about');if(about)about.textContent='교육 활동 자료'
 }
 </script></body></html>

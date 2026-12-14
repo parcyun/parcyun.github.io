@@ -1,0 +1,50 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>졸업을 축하해!</title>
+<style>
+@font-face{font-family:P;src:url(./Pretendard.woff2)}*{box-sizing:border-box}body{margin:0;color:white;background:#16191d;font:500 17px P,sans-serif;word-break:keep-all;letter-spacing:-.025em}h1,h2,p{margin:0}a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer;border:0;background:none}button:focus-visible,a:focus-visible{outline:3px solid #ffb11a}
+.wall{position:fixed;inset:0;overflow:hidden;background:linear-gradient(120deg,#473952,#80644b);isolation:isolate}
+.bg{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;filter:blur(clamp(35px,5.8vw,100px)) saturate(145%);transition:opacity 2s;z-index:-3}
+.wall:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#16132372,#25170424,#15121d75);z-index:-1}
+.glass,.bubble{background:linear-gradient(135deg,#fff3,#ffffff12 50%,#ffffff25);border:1px solid #ffffff54;box-shadow:inset 0 1px 1px #ffffff72,inset 0 -1px 2px #fff2,0 12px 38px #12132623;backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%)}
+header,footer{position:absolute;z-index:3;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{top:4%;pointer-events:none}header>*{pointer-events:auto}header h1{font-size:clamp(22px,2.6vw,52px);letter-spacing:-.05em}small{display:block;font-size:12px;letter-spacing:.14em;margin-bottom:9px;font-weight:700}small:before{content:'';display:inline-block;width:8px;height:8px;background:#ffb11a;border-radius:50%;margin-right:8px}
+nav{border-radius:50px;display:flex;padding:5px;font-size:14px}nav>*{padding:12px 15px;border-radius:28px}nav>*:hover{background:#fff2}
+footer{bottom:4%;pointer-events:none;align-items:end}footer span{font-size:12px;opacity:.78;letter-spacing:0}
+aside{background:white;border-radius:24px;color:#222;padding:8px 8px 16px;text-align:center;font-weight:700;font-size:15px}
+.qr{position:relative;width:clamp(138px,13vw,220px);aspect-ratio:1;margin:auto}.qr img{display:block;width:100%}.bubble{background:linear-gradient(135deg,#fff3,#ffffff12 50%,#ffffff25);border:1px solid #ffffff54;box-shadow:inset 0 1px 1px #ffffff72,inset 0 -1px 2px #fff2,0 12px 38px #12132623;backdrop-filter:blur(24px) saturate(125%);-webkit-backdrop-filter:blur(24px) saturate(125%)}
+header,footer{position:absolute;z-index:3;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{top:4%;pointer-events:none}header>*{pointer-events:auto}header h1{font-size:clamp(22px,2.6vw,52px);letter-spacing:-.05em}small{display:block;font-size:12px;letter-spacing:.14em;margin-bottom:9px;font-weight:700}small:before{content:'';display:inline-block;width:8px;height:8px;background:#ffb11a;border-radius:50%;margin-right:8px}
+nav{border-radius:50px;display:flex;padding:5px;font-size:14px}nav>*{padding:12px 15px;border-radius:28px}nav>*:hover{background:#fff2}
+footer{bottom:4%;pointer-events:none;align-items:end}footer span{font-size:12px;opacity:.78;letter-spacing:0}
+aside{background:white;border-radius:24px;color:#222;padding:8px 8px 16px;text-align:center;font-weight:700;font-size:15px}
+.qr{position:relative;width:clamp(138px,13vw,220px);aspect-ratio:1;margin:auto}.qr img{display:block;width:100%}.qr img+img{position:absolute;width:20%;top:40%;left:40%;border-radius:22%;background:white;padding:2%}
+.bubble{position:absolute;display:flex;align-items:center;gap:.65em;max-width:min(39vw,780px);padding:.85em 1.15em .85em .9em;border-radius:1.35em;font-weight:650;line-height:1.32;z-index:1;background-color:#10101624;font-size:clamp(19px,1.85vw,42px);text-shadow:0 2px 10px #0005;overflow-wrap:anywhere;will-change:transform,opacity}
+.floatIcon{position:absolute;line-height:1.2;filter:drop-shadow(0 4px 8px #21140926);will-change:transform,opacity}.bubble{padding:.65em 1em;font-size:clamp(16px,1.65vw,38px)}
+.hiddenqr aside{display:none}
+.send{background:radial-gradient(85% 75% at 5% 0,#ffe3aa,transparent),radial-gradient(90% 65% at 98% 91%,#f3c8bc,transparent),#fff9ef;min-height:100svh;color:#25221f;display:grid;place-items:center;padding:28px 18px}
+main{width:min(100%,460px);min-width:0}main h1{font-size:clamp(32px,8vw,43px);letter-spacing:-.06em;margin:18px 0 12px}main p{color:#695e55;line-height:1.6;font-size:16px}
+form.glass{margin:28px 0 20px;padding:20px;border-radius:32px;background:#ffffffad;border-color:white;box-shadow:0 20px 60px #79541413}
+textarea{font:550 21px/1.55 P,sans-serif;background:none;border:none;outline:none;resize:none;width:100%;height:155px;color:inherit}textarea::placeholder{color:#968d83}
+#icons,.actions{display:flex;align-items:center;justify-content:space-between;gap:4px}#icons{border-top:1px solid #0001;padding:18px 0}
+#icons button{border-radius:50%;width:18%;max-width:60px;aspect-ratio:1;font-size:clamp(23px,7vw,31px);padding:0;transition:.2s}#icons [aria-pressed=true]{background:#ffeac0;box-shadow:inset 0 0 0 2px #ffb11a;transform:scale(1.07)}
+.actions{color:#766d63;font-size:14px}.submit{width:56px;height:56px;border-radius:50%;background:#ffb11a;color:#1e1914;display:grid;place-items:center}.submit:disabled{background:#ddd6cb;color:white}
+.paper{color:#151515;background:white;text-align:center;min-height:100vh;padding:10vh 5vw}.paper h1{font-size:clamp(32px,5vw,64px)}.paper p{margin:22px auto;line-height:1.6}.paper .qr{width:min(76vw,410px)}.paper button,.again{background:#222;color:white;padding:16px 26px;border-radius:40px;margin:18px}
+@media(max-width:760px){.bubble{max-width:85vw;font-size:16px}header{align-items:start}nav{font-size:12px}nav>*{padding:9px 7px}header h1{font-size:18px}small{font-size:10px}aside{display:none}}
+@page{size:A4;margin:0}@media print{.paper{min-height:0;padding:48mm 10mm}.paper h1{font-size:33pt}.paper button{display:none}.paper .qr{width:124mm}}
+aside{pointer-events:auto;cursor:zoom-in}
+dialog{border:0;padding:22px;border-radius:30px;text-align:center;background:white;color:#222;box-shadow:0 16px 60px #0004}dialog::backdrop{background:#0007;backdrop-filter:blur(12px)}
+dialog .qr{width:min(70vw,58vh,550px)}dialog h2{font-size:23px;letter-spacing:-.04em;padding:8px 30px}
+dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#dismiss{position:absolute;right:13px;top:13px;color:#222;background:#eee;font-size:24px;padding:0;width:38px;height:38px}
+.clean #full{width:42px;height:42px;font:300 29px/1 Arial;padding:0;animation:push .35s ease-out}
+@keyframes push{from{transform:translateY(-14px) scale(.75);opacity:0}70%{transform:scale(1.09)}}
+@media print{.wall:has(dialog[open])>*:not(dialog){display:none!important}dialog[open]{position:static;box-shadow:none;margin:45mm auto}dialog button{display:none}dialog::backdrop{display:none}dialog .qr{width:125mm}.wall:before{display:none}.wall{position:static;background:white}}
+</style><body><script>
+const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
+function send(){
+body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>연락처 등 개인정보는 적지 마세요.</p><div style="text-align:center;font-size:12px;margin-top:28px">Designed by parcyun studio</div></main>'
+let icon=0;const field=$('textarea'),btn=$('.submit')
+icons.forEach((v,i)=>{let el=document.createElement('button');el.type='button';el.textContent=v;el.setAttribute('aria-label',names[i]);el.setAttribute('aria-pressed',!i);el.onclick=()=>{icon=i;[...$('#icons').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};$('#icons').append(el)})
+field.oninput=()=>{$('#count').textContent=field.value.length+' / 80';btn.disabled=!field.value.trim()}
+$('form').onsubmit=async e=>{e.preventDefault();btn.disabled=true;try{let r=await fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/messages',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({icon,body:field.value})});if(!r.ok)throw Error();$('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>';$('.again').onclick=send}catch{$('#info').textContent='전송되지 않았어요. 잠시 후 다시 보내 주세요.';btn.disabled=false}}
+}
+send()
+</script></body></html>

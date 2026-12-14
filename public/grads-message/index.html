@@ -60,6 +60,10 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 .code:before{content:'';width:50px;flex:none}.code input{padding:0 0 0 .24em}.code input:placeholder-shown{padding:0}
 .gate p{word-break:keep-all;text-wrap:balance}
 @media(max-width:400px){.code button,.code:before{width:42px}.code button{height:42px}.gate p{font-size:14px}}
+.wall:not(.demo) header{display:flex;align-items:flex-start;gap:clamp(16px,2vw,40px)}
+.wall:not(.demo) header>div{flex:1;padding-top:8px}
+.wall:not(.demo) header aside{flex:none;box-shadow:0 8px 24px #0001}
+@media(max-width:760px){.wall:not(.demo) header{gap:10px}.wall:not(.demo) header small{font-size:10px;letter-spacing:0;line-height:1.45}.wall:not(.demo) header h1{font-size:16px}.wall:not(.demo) nav button{white-space:nowrap}.wall:not(.demo) header>div{padding-top:0}}
 </style><body><script src="./photos.js"></script><script src="./dexter-qr.js"></script><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
@@ -107,7 +111,7 @@ async function live(){
 body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
 const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
 dialog.innerHTML='<button id="dismiss" aria-label="닫기">×</button><h2>축하 메시지 보내기</h2>'+qr+'<button id="printQr">인쇄하기</button>'
-wall.append(dialog)
+wall.append(dialog);$('header').prepend($('aside'))
 $('aside').onclick=()=>dialog.showModal()
 $('aside').onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();dialog.showModal()}}
 $('#dismiss').onclick=()=>dialog.close()
@@ -137,11 +141,16 @@ const active=new Set()
 function avoid(x,dx,w,h){
  const rect=$('aside').getBoundingClientRect(),width=innerWidth
  const max=width-w-16,clamp=u=>Math.max(16,Math.min(max,u))
- const crossing=rect.width?Math.min(1,(innerHeight+h-rect.top+22)/(innerHeight+h)):0
- const limit=rect.width?rect.left-w-22:max
- x=clamp(Math.min(x,limit))
+ x=clamp(x)
  dx=clamp(x+dx)-x
- if(crossing&&x+dx*crossing>limit){x=clamp(limit-dx*crossing);dx=Math.min(dx,(limit-x)/crossing)}
+ if(rect.width){
+ const t=Math.max(0,(innerHeight-rect.bottom-22)/(innerHeight+h))
+ const bound=Math.min(max,rect.right+22)
+ const target=x+dx<bound?rnd(bound,Math.min(max,bound+.23*width)):x+dx
+ const startMin=t>=1?16:(bound-t*target)/(1-t)
+ x=clamp(Math.max(x,startMin))
+ dx=target-x
+ }
  return [x,dx]
 }
 let iconBag=[],emojiTick,iconFresh=[]

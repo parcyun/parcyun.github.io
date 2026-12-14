@@ -106,7 +106,7 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 .school input{height:54px}
 .gate #notice{line-height:22px}
 @font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}.wall footer>span{display:none}
-body .ps-service-actions{bottom:58px!important;right:20px!important;align-items:flex-end!important;gap:8px;pointer-events:auto}
+body .ps-service-actions{align-items:flex-end!important;gap:8px;pointer-events:auto}
 body .ps-service-actions :is(.ps-service-qr,.ps-service-menu-toggle,.ps-share-fab),body #visitor-stats:not(:empty){background:linear-gradient(140deg,#ffffff27,#ffffff09),#17171f77!important;color:white!important;border:1px solid #fff5!important;box-shadow:0 4px 22px #0001,inset 0 1px #fff4!important;backdrop-filter:blur(15px);border-radius:30px!important}
 body .ps-service-row{gap:8px}
 body .ps-service-row button{width:43px!important;height:43px!important;min-width:43px!important}
@@ -115,24 +115,24 @@ body #visitor-stats{display:flex;align-items:center;gap:14px;white-space:nowrap;
 body #visitor-stats:not(:empty){padding:7px 14px}
 body #visitor-stats b{color:#fff;margin-left:3px}
 body #visitor-stats:empty{display:none}
-body #ps-footer-root .ps-brand-fixed{color:white;left:auto;right:20px;background:#17171f5c;border-radius:24px;padding:8px 14px;backdrop-filter:blur(14px);max-width:calc(100vw - 34px);--ps-footer-color:#fff;--ps-footer-muted:#fff}
+body #ps-footer-root .ps-brand-fixed{color:white;background:#17171f5c;border-radius:24px;backdrop-filter:blur(14px);--ps-footer-color:#fff;--ps-footer-muted:#fff}
 body #ps-footer-root .ps-brand-fixed :is(a,button,.ps-brand-text){color:#fff!important}
 body .ps-studio-dialog header{position:static;pointer-events:auto}
 body .ps-studio-dialog h2{padding:0}
 body .ps-services-menu{inset:auto 0 calc(100% + 12px) auto}
-body:has(.clean) :is(.ps-service-actions,#ps-footer-root){display:none}
-@media(max-width:760px),(max-height:690px){
- body .gate{padding-bottom:118px;padding-top:88px;align-items:safe center}
+body:has(.clean) :is(.ps-service-actions,#ps-footer-root,.ps-visits-float){display:none}
+@media(max-width:760px){
+ body .gate{top:65px;bottom:88px;padding:14px;align-items:safe center}
 
- body .ps-service-actions{bottom:46px!important;right:12px!important;flex-direction:row!important;align-items:center!important;flex-wrap:wrap;justify-content:flex-end}
+ body .ps-service-actions{top:calc(12px + env(safe-area-inset-top,0px));bottom:auto;right:12px;flex-direction:row;align-items:center;gap:4px}
  body .ps-service-actions .ps-share-fab{width:43px;height:43px;padding:0;justify-content:center}
  body .ps-share-fab span,body #ps-footer-root .ps-brand-fixed>:not(.ps-brand-text){display:none!important}
- body #ps-footer-root .ps-brand-fixed{right:12px;left:auto;bottom:6px;padding:5px 12px}
+
  body #visitor-stats:not(:empty){padding:6px 9px;gap:6px;font-size:11px}
- body:has(.gate input:focus) :is(.ps-service-actions,#ps-footer-root){visibility:hidden}
+ body:has(.gate input:focus) :is(.ps-service-actions,#ps-footer-root,.ps-visits-float){visibility:hidden}
 }
 @media(max-width:370px){body .gate{padding-bottom:154px}}
-@media print{.ps-service-actions,#ps-footer-root,.ps-qr-popover{display:none!important}}
+@media print{.ps-service-actions,#ps-footer-root,.ps-qr-popover,.ps-visits-float{display:none!important}}
 .demo .bubble,.demo .floatIcon,.demo header,.demo .bubble.glass{filter:none;backdrop-filter:none;-webkit-backdrop-filter:none}
 .demo .bubble,.demo .floatIcon{opacity:.7;contain:layout paint;pointer-events:none}
 .demo .bubble{color:#fffb;background:linear-gradient(135deg,#ffffff29,#ffffff0c),#201c2c44;text-shadow:none}
@@ -147,6 +147,19 @@ body #ps-footer-root .ps-brand-text .ps-signature{font-size:19px;line-height:1}
 body #visitor-stats .ps-visits-item{font:500 12px/1.35 P,sans-serif;color:#fff}
 body #visitor-stats .ps-visits-item b{color:#fff}
 @media(max-width:530px){body #visitor-stats:not(:empty){gap:7px}body #visitor-stats .ps-visits-item{font-size:11px}.gate form.glass{padding:24px 18px 16px}}
+body .ps-visits-float{position:fixed;left:var(--ps-brand-left,20px);bottom:calc(var(--ps-footer-h,0px) + var(--ps-brand-h,25px) + 18px);z-index:9989}
+body .ps-service-row>[data-studio-menu]{order:0}
+@media(max-width:760px){
+ body .wall header{top:calc(68px + env(safe-area-inset-top,0px))}
+ body .wall.clean header{top:4%}
+ body .ps-service-row>[data-studio-menu]{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:12px}
+ body:has(.gate input:focus) .gate{bottom:0}
+ body .ps-service-actions .ps-service-row{gap:4px}
+ body .ps-visits-float{left:var(--ps-brand-left,14px)}
+}
+@media(min-width:761px) and (max-height:700px){
+ body .gate{padding-bottom:110px;place-items:safe center}
+}
 </style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
@@ -376,7 +389,7 @@ async function studioDock(){
  const dock=$('.ps-service-actions'),row=$('.ps-service-row')
  if(!row)return
  const avatar=document.createElement('button');avatar.dataset.studioMenu='';avatar.type='button';row.prepend(avatar)
- const counter=document.createElement('div');counter.id='visitor-stats';counter.className='ps-visits';counter.innerHTML='<span class="ps-visits-item">오늘 <b>–</b></span><span class="ps-visits-item">전체 <b>–</b></span>';dock.append(counter)
+ const counter=document.createElement('div');counter.id='visitor-stats';counter.className='ps-visits ps-visits-float';counter.innerHTML='<span class="ps-visits-item">오늘 <b>–</b></span><span class="ps-visits-item">전체 <b>–</b></span>';body.append(counter)
  if(room){
  const trigger=$('.ps-service-qr')
  trigger.setAttribute('aria-label','축하 메시지 QR 크게 보기')

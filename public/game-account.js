@@ -2,7 +2,7 @@ import {accountRecords} from './personal-records.js';
 import './modal-motion.js?v=20261030-2';
 import {createStudioMenu} from './studio-menu.js?v=20261122-music-2';
 const CONFIG = { apiKey: 'AIzaSyBjkzvcIjyfnOU0TBF5VasoaQz3Xgw1C9I', authDomain: 'parcyun.firebaseapp.com', projectId: 'parcyun', appId: '1:1093702239224:web:021018208e667b21e7cc0d' };
-const MASCOT = '/images/dexter-base-character-01.png';
+const MASCOT = document.querySelector('.ps-intro-map-name')?.parentElement.querySelector('img')?.src || '/images/dexter-base-character-01.png';
 import {createLeaderboard,rankingAffiliation,isReservedNickname,isDeveloperUser,compareRankingEfficiency} from './spell-leaderboard.js?v=20261118-account-record';
 import {createBrowserProfileStore,normalizeSchool} from './browser-profile.js?v=20261117-logout-1';
 import {searchSchools,schoolMark,SCHOOL_REGIONS} from './school-directory.js?v=20261029-1';
@@ -27,7 +27,7 @@ function dialog(title) {
   header.append(img, h, close); el.append(header); document.body.append(el);
   return window.psModalMotion.bindDialog(el);
 }
-const studio = createStudioMenu();
+const studio = createStudioMenu({mascot:MASCOT});
 const account = dialog('내 프로필');
 const body = document.createElement('div'); account.append(body);
 const legalDialog = dialog('이용약관');

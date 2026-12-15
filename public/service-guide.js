@@ -23,7 +23,7 @@
     if (!title || !start) return;
     var originalTitle = title.textContent;
     var heading = document.createElement('div'); heading.className = 'ps-guide-heading';
-    var avatar = document.createElement('img'); avatar.src = '/images/dexter-base-character-01.png'; avatar.alt = 'Dexter'; avatar.width = 48; avatar.height = 48;
+    var avatar = document.createElement('img'); avatar.src = document.querySelector('.ps-intro-map-name')?.parentElement.querySelector('img')?.src || '/images/dexter-base-character-01.png'; avatar.alt = 'Dexter'; avatar.width = 48; avatar.height = 48;
     title.before(heading); heading.append(avatar, title);
     var intro = document.createElement('section'); intro.className = 'ps-guide-intro';
     var node = heading.nextSibling;

@@ -1,3 +1,4 @@
+import {GeoGameLoading} from './GeoLoading.jsx';
 import {useLayoutEffect,useRef} from 'react';
 import GeoAnswerArea from './GeoAnswerArea.jsx';
 import GeoPhotoCarousel from './GeoPhotoCarousel.jsx';
@@ -9,6 +10,7 @@ import {formatTime} from './geoGameRecords.js';
 export default function GeoGamePlay({question,questionKey,mode,expert,practice=false,summary=false,busy,countdown,result,stats,tier,formula,setFormula,elapsed=0,leaving=false,mediaReady,mediaError,mediaLoaded,mediaFailed,skip,submit,input,answer,setAnswer,composing,nextButton,finish,config,tools,onTarget}){
  useLayoutEffect(()=>{if(question)onTarget?.(question,mode);},[questionKey,mode]);
  return <>
+    {busy&&!summary&&!mediaError&&!leaving&&<GeoGameLoading label={['flag','landmark','nature'].includes(mode)?'문제 사진 준비 중…':'게임 지도 준비 중…'}/>}
     {mode==='flag'&&<div className="geo-game-blur"/>}
     {expert&&!practice&&!summary&&!busy&&countdown>0&&<div className="gg-expert-countdown" role="timer" aria-label={`${countdown}초 남음`}><span key={`${question?.id}-${countdown}`} style={{'--gg-clock-color':['','#ff263b','#ff514d','#ff7844','#ff9638','#ffb11a'][countdown]}}>{countdown}</span></div>}
     {!practice&&!summary&&result?.gain&&<GeoScoreEffect key={result.id} gain={result.gain} combo={result.combo}/>}

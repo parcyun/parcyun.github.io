@@ -10,3 +10,10 @@
 @keyframes psIntroLockup{0%{opacity:0;transform:translateY(6px)}22%,70%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-4px)}}
 @keyframes psIntroVeil{0%,78%{opacity:1}99%{opacity:0;visibility:visible}100%{opacity:0;visibility:hidden;pointer-events:none}}
 @media(prefers-reduced-motion:reduce){#ps-game-intro{animation:psIntroVeil .1s linear both}.ps-intro-lockup{animation:none}}
+
+#ps-game-intro[data-wait-for-geo],#ps-game-intro[data-wait-for-geo] .ps-intro-lockup{animation:none}
+.ps-geo-loading{width:220px;color:#d6d8df;font:400 13px/1.5 Pretendard,sans-serif;word-break:keep-all}
+.ps-geo-loading progress{width:100%;height:4px;accent-color:#ffb11a;border:0;border-radius:4px;overflow:hidden;background:#252525}
+.ps-geo-loading progress::-webkit-progress-bar{background:#252525}
+.ps-geo-loading progress::-webkit-progress-value{background:#ffb11a;transition:width .2s}
+.ps-geo-loading p{margin:8px 0 0}.ps-geo-loading button{margin-top:12px;padding:8px 16px;border:1px solid #ffb11a;border-radius:16px;background:#151515;color:#ffb11a}

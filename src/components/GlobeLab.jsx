@@ -1,5 +1,23 @@
+import packed from './globePacked.json';
+async function mapData(url){
+  const path=packed[url.split('?')[0]];
+  if(path&&typeof DecompressionStream==='function'){
+    try{
+      const response=await fetch(path);
+      if(response.ok)return await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).json();
+    }catch{/* Older tablets and stale caches can use the original JSON. */}
+  }
+  const response=await fetch(url);
+  if(!response.ok)throw Error('Map data unavailable: '+url);
+  return response.json();
+}
+function mapImage(url){
+  return packed[url]?loadTileImg(packed[url]).catch(()=>loadTileImg(url)):loadTileImg(url);
+}
+import {GeoLoadingSpinner,GeoGameLoading} from './GeoLoading.jsx';
+function bootProgress(value,label){document.documentElement.dataset.geoBoot=String(value);document.dispatchEvent(new CustomEvent('geoweb-boot-progress',{detail:{value,label}}));}
 import {DENSITY_TEXTURE_URL,DENSITY_CLASSES,DENSITY_MISSING_COLOR} from './globeDensity.js';
-import {POPULATION_CARTOGRAM_URL,populationPoint,populationFeature,densifyPopulation,populationVertexKey,populationContains} from './globePopulation.js';
+import {POPULATION_CARTOGRAM_URL,populationFeature,populationContains} from './globePopulation.js';
 import useGeoMusic from "./useGeoMusic.js";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import GeoGame from './GeoGame.jsx';
@@ -11,6 +29,9 @@ import GeoMobileNavigation from './GeoMobileNavigation.jsx';
 import { buildGamePools } from './geoGameData.js';
 import { STARDUST_FRAGMENT } from './globeStarlight.js';
 import * as THREE from 'three';
+import baseAssets from './globeBaseAssets.json';
+import {createGlobeFrameGate} from './globeFrameGate.js';
+import {loadGlobeGeometry} from './globeGeometryLoader.js';
 import { TessellateModifier } from 'three/addons/modifiers/TessellateModifier.js';
 import { countryInfo } from './globeCountryData.js';
 import { COUNTRIES, countryByBoundaryName, formatPopulation, searchCountryMatches, SYSTEM_EXPLANATIONS, SYSTEM_LABELS } from './globeCountries.js';
@@ -404,21 +425,23 @@ export default function GlobeLab(){
   const {musicEnabled,toggleMusic}=musicControls;
 
   const issueLayerRef=useRef(null),issuePrevious=useRef(null);
+  const [issuesBusy,setIssuesBusy]=useState(false),[overlayBusy,setOverlayBusy]=useState(false),[densityError,setDensityError]=useState(false);
   const [issueCategory,setIssueCategory]=useState(null);
   const [issueArticles,setIssueArticles]=useState([]);
   const [issuesEnabled,setIssuesEnabled]=useState(false),[selectedIssue,setSelectedIssue]=useState(null);
-  useEffect(()=>{if(!issuesEnabled||issueArticles.length)return;const controller=new AbortController();fetch('/geoweb-issues/articles.json?v=20261203-photo-review-1',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{});return()=>controller.abort();},[issuesEnabled,issueArticles.length]);
+  useEffect(()=>{if(!issuesEnabled||issueArticles.length)return;const controller=new AbortController();setIssuesBusy(true);fetch('/geoweb-issues/articles.json?v=20261203-photo-review-1',{signal:controller.signal}).then(response=>response.ok?response.json():null).then(data=>{if(!data?.articles?.length)return;const loaded=data.articles.map(article=>({...WORLD_ISSUE_DEMOS.find(category=>category.id===article.category),...article,lon:article.coordinates[0],lat:article.coordinates[1],name:article.country}));setIssueArticles(loaded);}).catch(()=>{}).finally(()=>{if(!controller.signal.aborted)setIssuesBusy(false);});return()=>{controller.abort();setIssuesBusy(false);};},[issuesEnabled,issueArticles.length]);
   useEffect(()=>{if(!selectedIssue)return;const close=event=>{if(event.key==='Escape')setSelectedIssue(null);};window.addEventListener('keydown',close);return()=>window.removeEventListener('keydown',close);},[selectedIssue]);
   const mountRef=useRef(null),labelRef=useRef(null),api=useRef({}),toolsRef=useRef(null),toolsSize=useRef(null),toolsAnimation=useRef(null);
   const [gameActive,setGameActive]=useState(false),[gameWipe,setGameWipe]=useState(false),[gamePools,setGamePools]=useState(null);
   useEffect(()=>{
     if(!gamePools)return;
-    let cancelled=false,timer;const images=[];const urls=[...new Set(COUNTRIES.map(country=>country.flag).filter(Boolean))];
-    const loadNext=()=>{if(cancelled||!urls.length)return;const image=new Image();images.push(image);image.decoding='async';image.fetchPriority='low';image.onload=image.onerror=()=>{if(!cancelled)timer=setTimeout(loadNext,0);};image.src=urls.shift();};
-    const start=()=>{for(let i=0;i<4;i++)loadNext();};
-    const idle=window.requestIdleCallback?.(start,{timeout:1500});if(idle===undefined)timer=setTimeout(start,500);
+    if(navigator.connection?.saveData)return;
+    let cancelled=false,timer,idle;const images=new Set();const urls=[...new Set(COUNTRIES.map(country=>country.flag).filter(Boolean))].slice(0,gameActive?195:24);
+    const loadNext=()=>{if(cancelled||!urls.length)return;const image=new Image();images.add(image);image.decoding='async';image.fetchPriority='low';image.onload=image.onerror=()=>{images.delete(image);if(!cancelled)timer=setTimeout(loadNext,0);};image.src=urls.shift();};
+    const start=()=>{for(let i=0;i<2;i++)loadNext();};
+    const defer=()=>{if(window.requestIdleCallback)idle=window.requestIdleCallback(start);else start();};timer=setTimeout(defer,gameActive?0:10000);
     return()=>{cancelled=true;clearTimeout(timer);if(idle!==undefined)window.cancelIdleCallback(idle);for(const image of images)image.onload=image.onerror=null;};
-  },[gamePools]);
+  },[gamePools,gameActive]);
   useEffect(()=>gamePools?preloadPhotoCatalog(gamePools):undefined,[gamePools]);
   const gameSnapshot=useRef(null),gameTimers=useRef([]);
   const S=useRef({view:'flat',country:false,dayNight:false,dnPlay:true,month:6,grat:true,eq:true,prime:true,dateline:true,step:20,sunLon:-90,climate:false,climateZones:ALL_CLIMATE_SELECTION,terrain:false,terrainLayers:EMPTY_LANDFORM_SELECTION});
@@ -504,10 +527,10 @@ export default function GlobeLab(){
   useEffect(()=>{S.current.sel=sel;api.current.applySel&&api.current.applySel(sel);},[sel]);
   useEffect(()=>{if(api.current.onDN)api.current.onDN(dayNight);},[dayNight]);
   useEffect(()=>{S.current.sat=sat;if(api.current.applySat)api.current.applySat(sat);},[sat]);
-  useEffect(()=>{S.current.climate=climate;S.current.climateZones=climateZones;if(api.current.applySel)api.current.applySel(S.current.sel);},[climate,climateZones]);
+  useEffect(()=>{S.current.climate=climate;S.current.climateZones=climateZones;if(api.current.applySel){setOverlayBusy(true);api.current.applySel(S.current.sel);}},[climate,climateZones]);
   useEffect(()=>{S.current.density=density;if(api.current.applySel)api.current.applySel(S.current.sel);},[density]);
   useEffect(()=>{S.current.population=population;S.current.populationCompare=populationCompare;},[population,populationCompare]);
-  useEffect(()=>{S.current.terrain=terrain;S.current.terrainLayers=terrainLayers;if(api.current.applySel)api.current.applySel(S.current.sel);},[terrain,terrainLayers]);
+  useEffect(()=>{S.current.terrain=terrain;S.current.terrainLayers=terrainLayers;if(api.current.applySel){setOverlayBusy(true);api.current.applySel(S.current.sel);}},[terrain,terrainLayers]);
   useEffect(()=>{S.current.trueSize=trueSize;if(api.current.refreshTrueSize)api.current.refreshTrueSize();},[trueSize,sel,view]);
   useEffect(()=>{S.current.northUp=issuesEnabled||northUp;if(api.current.applyNorthUp)api.current.applyNorthUp(issuesEnabled||northUp);},[northUp,view,issuesEnabled]);
   useEffect(()=>{S.current.lang=lang;if(api.current.setMapLang)api.current.setMapLang(lang);},[lang]); // #3 지도 라벨 언어 동기화
@@ -561,14 +584,24 @@ export default function GlobeLab(){
       sg.setAttribute('position',new THREE.BufferAttribute(spp,3));scene.add(new THREE.Points(sg,new THREE.PointsMaterial({color:0x555a68,size:0.12,sizeAttenuation:true})));
       const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTexture(),transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,opacity:0.9}));glow.scale.set(2.7,2.7,1);glow.renderOrder=-1;scene.add(glow);
 
-      setStatus('지형 데이터 로딩…');
-      const [world,oceans,oceansFill,climateImage,landforms,populationData]=await Promise.all([fetch('/lab-data/world.json').then(r=>r.json()),fetch('/lab-data/oceans.json').then(r=>r.json()),fetch('/lab-data/oceans-fill.json').then(r=>r.json()).catch(()=>({})),loadTileImg(CLIMATE_TEXTURE_URL),fetch(LANDFORM_DATA_URL).then(r=>r.json()),fetch(POPULATION_CARTOGRAM_URL).then(r=>{if(!r.ok)throw Error('Population data unavailable');return r.json();}).catch(()=>null)]);
+      bootProgress(10,'지도 자료 불러오는 중…');setStatus('지형 데이터 로딩…');
+      const [world,oceans,oceansFill,climateImage,landforms,populationData]=await Promise.all([
+        mapData('/lab-data/world.json'),mapData('/lab-data/oceans.json'),
+        mapData('/lab-data/oceans-fill.json').catch(()=>({})),mapImage(CLIMATE_TEXTURE_URL),
+        mapData(LANDFORM_DATA_URL),mapData(POPULATION_CARTOGRAM_URL).catch(()=>null)
+      ]);
       if(disposed)return;
       const countryIndices=new Map([...new Set(world.features.map(f=>f.properties.n))].map((name,i)=>[name,i+1]));
       const renderWorld=populationData?.features?.length?populationData:world;setPopulationReady(renderWorld!==world);if(populationData)setPopulationStats(Object.fromEntries(populationData.features.map(f=>[f.properties?.n||f.name,{population:f.properties?.population??f.population,year:2023}])));
-      const gameData=buildGamePools(world,landforms);
+      bootProgress(45,'지도 모양 준비 중…');setStatus('지도 모양 준비 중…');
+      const geometryColors=Object.fromEntries(Object.entries(CONT).map(([key,value])=>[key,{color:value.color}]));
+      const baseTextures= Promise.all([false,true].map(async night=>{try{return rawTex(await loadTileImg(baseAssets[night?'night':'day']));}catch{return buildBase({world,night});}}));
+      const geometry=await loadGlobeGeometry(world,renderWorld,geometryColors);
       if(disposed)return;
-      const vDay=buildBase({world,night:false}),vNight=buildBase({world,night:true});
+      bootProgress(70,'지도 화면 준비 중…');const gameData=buildGamePools(world,landforms);
+      if(disposed)return;
+      const [vDay,vNight]=await baseTextures;
+      if(disposed)return;
       const densityTex={value:rawTex(document.createElement('canvas'))};
       const U={uDensity:{value:0},uPopulation:{value:0},morph:{value:VIEW.flat.morph},lens:{value:VIEW.flat.lens},uRotY:{value:VIEW.flat.rotY},uRotX:{value:0},uLon0:{value:0},uLat0:{value:0},uLonC:{value:0}}; // uLonC=메르카토 중앙자오선(rad, seam=uLonC+π)
       const uRes={value:new THREE.Vector2(mount.clientWidth,mount.clientHeight)}; // 화면공간 fat-line용(CSS px)
@@ -625,14 +658,7 @@ export default function GlobeLab(){
       // #4 줌 적응형 국경·해안선 디테일: 격자(applyGrid)와 동일한 log2 줌레벨 방식으로, 확대 단계가 오를 때마다
       // 세분 간격(maxStep)을 절반으로(=정점밀도 2배) 줄여 bg/fg geometry를 재생성 — geometry 객체 참조는 그대로 유지한 채
       // setAttribute만 교체하므로 bls/blsL/blsR/blsPatch 등 이를 공유하는 모든 메쉬가 자동으로 새 디테일을 반영.
-      const buildBorderArrays=(maxStep)=>{const pos=[],geo=[],geoB=[],popGeo=[],popGeoB=[],countryIndex=[];let featureId=0;const addRing=(ring)=>{for(let i=0;i<ring.length-1;i++){const a=ring[i],b=ring[i+1];if(Math.abs(a[0]-b[0])>180)continue;
-          const n=Math.max(1,Math.ceil(Math.max(Math.abs(b[0]-a[0]),Math.abs(b[1]-a[1]))/maxStep)); // 원본 정점 간격이 넓은 구간(사막 한가운데 직선 국경 등) 세분 — 딥줌에서 직선 각짐(저해상도) 방지
-          let pa=a;for(let j=1;j<=n;j++){const pb=j===n?b:a.map((v,k)=>v+(b[k]-v)*j/n);
-            const va=lonLatToVec3(pa[0],pa[1],1.0045),vb=lonLatToVec3(pb[0],pb[1],1.0045);pos.push(va.x,va.y,va.z,vb.x,vb.y,vb.z);geo.push(pa[0],pa[1],pb[0],pb[1]);geoB.push(pb[0],pb[1],pa[0],pa[1]);countryIndex.push(featureId,featureId);popGeo.push(...populationPoint(pa),...populationPoint(pb));popGeoB.push(...populationPoint(pb),...populationPoint(pa));pa=pb;}
-        }}; // aGeoB=짝 끝점 → seam 걸친 세그먼트 셰이더 붕괴(러시아·피지 등 lon180 횡단 스미어 방지)
-        for(const f of renderWorld.features){featureId=countryIndices.get(f.properties.n);const g=f.geometry,polys=g.type==='Polygon'?[g.coordinates]:g.coordinates;for(const poly of polys)for(const ring of poly)addRing(ring);}
-        return {pos,geo,geoB,popGeo,popGeoB,countryIndex};};
-      const borderMat=(()=>{const {pos,geo,geoB,popGeo,popGeoB,countryIndex}=buildBorderArrays(2);
+      const borderMat=(()=>{const {pos,geo,geoB,popGeo,popGeoB,countryIndex}=geometry.border;
         const bg=new THREE.BufferGeometry();bg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));bg.setAttribute('aGeo',new THREE.Float32BufferAttribute(geo,2));bg.setAttribute('aGeoB',new THREE.Float32BufferAttribute(geoB,2));
         bg.setAttribute('aCountryIndex',new THREE.Float32BufferAttribute(countryIndex,1));bg.setAttribute('aPopGeo',new THREE.Float32BufferAttribute(popGeo,2));bg.setAttribute('aPopGeoB',new THREE.Float32BufferAttribute(popGeoB,2));
         borderGeoRef=bg;
@@ -650,25 +676,7 @@ export default function GlobeLab(){
       // #4 국경과 동일하게 densify(maxStep)로 링을 먼저 세분한 뒤 삼각분할 — 이미 직선인 변을 나누는 것 자체는
       // 모양을 바꾸지 않지만, project()가 매 정점을 구면/렌즈로 휘게 투영하므로 정점이 촘촘할수록 그 곡률이 매끈해짐
       // (국경 라인과 같은 이유로 딥줌에서 해안선이 각지지 않게).
-      const buildFillArrays=(maxStep)=>{const aGeo=[],aCol=[],aTri=[],aTriLat=[],popGeo=[],popTri=[],popTriLat=[],populationKnown=[],countryIndex=[],tmp=new THREE.Color();
-        for(const f of renderWorld.features){const col=(CONT[f.properties.c]||{}).color||'#888';tmp.set(col);
-          const polys=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
-          for(const poly of polys){const outer0=poly[0];if(!outer0||outer0.length<4)continue;
-            let mn=180,mx=-180;for(const p of outer0){if(p[0]<mn)mn=p[0];if(p[0]>mx)mx=p[0];}
-            if(mx-mn>180&&!outer0.some(p=>Math.abs(p[1])===90))continue; // 반자오선 횡단 폴리곤 스킵(삼각분할 왜곡 방지 — 딥줌에선 텍스처 폴백)
-            const outer=densifyPopulation(outer0,maxStep),targets=new Map(outer.map(p=>[populationVertexKey(p[0],p[1]),populationPoint(p)]));
-            const shape=new THREE.Shape(outer.map(p=>new THREE.Vector2(p[0],p[1])));
-            for(let h=1;h<poly.length;h++){const r0=poly[h];if(r0&&r0.length>=4){const r=densifyPopulation(r0,maxStep);for(const p of r)targets.set(populationVertexKey(p[0],p[1]),populationPoint(p));shape.holes.push(new THREE.Path(r.map(p=>new THREE.Vector2(p[0],p[1]))));}}
-            let sg;try{sg=new THREE.ShapeGeometry(shape);}catch(e){continue;}
-            const ps=sg.attributes.position.array,ix=sg.index?sg.index.array:null;if(!ix){sg.dispose();continue;}
-            for(let i=0;i<ix.length;i+=3){const i0=ix[i],i1=ix[i+1],i2=ix[i+2],l0=ps[i0*3]*D2R,l1=ps[i1*3]*D2R,l2=ps[i2*3]*D2R; // aTriLon=삼각형 세 꼭짓점 경도(rad, 세 정점 동일) → straddle 붕괴
-              const a0=ps[i0*3+1]*D2R,a1=ps[i1*3+1]*D2R,a2=ps[i2*3+1]*D2R; // aTriLat=세 꼭짓점 위도(rad) → 렌즈 대척점 사전 붕괴(#4)
-              const pt=[i0,i1,i2].map(vi=>targets.get(populationVertexKey(ps[vi*3],ps[vi*3+1]))||[ps[vi*3],ps[vi*3+1]]);
-              let pi=0;for(const vi of [i0,i1,i2]){countryIndex.push(countryIndices.get(f.properties.n));populationKnown.push(f.properties.population===null?0:1);popGeo.push(...pt[pi++]);popTri.push(...pt.map(p=>p[0]*D2R));popTriLat.push(...pt.map(p=>p[1]*D2R));aGeo.push(ps[vi*3],ps[vi*3+1]);aCol.push(tmp.r,tmp.g,tmp.b);aTri.push(l0,l1,l2);aTriLat.push(a0,a1,a2);}}
-            sg.dispose();}}
-        const pos=new Float32Array(aGeo.length/2*3);for(let i=0;i<aGeo.length/2;i++){const v=lonLatToVec3(aGeo[i*2],aGeo[i*2+1],1);pos[i*3]=v.x;pos[i*3+1]=v.y;pos[i*3+2]=v.z;}
-        return {aGeo,aCol,aTri,aTriLat,pos,popGeo,popTri,popTriLat,populationKnown,countryIndex};};
-      (()=>{const {aGeo,aCol,aTri,aTriLat,pos,popGeo,popTri,popTriLat,populationKnown,countryIndex}=buildFillArrays(2);
+      (()=>{const {aGeo,aCol,aTri,aTriLat,pos,popGeo,popTri,popTriLat,populationKnown,countryIndex}=geometry.fill;
         const fg=new THREE.BufferGeometry();fg.setAttribute('aGeo',new THREE.Float32BufferAttribute(aGeo,2));fg.setAttribute('aColor',new THREE.Float32BufferAttribute(aCol,3));fg.setAttribute('aTriLon',new THREE.Float32BufferAttribute(aTri,3));fg.setAttribute('aTriLat',new THREE.Float32BufferAttribute(aTriLat,3));
         fg.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
         fg.setAttribute('aCountryIndex',new THREE.Float32BufferAttribute(countryIndex,1));fg.setAttribute('aPopulationKnown',new THREE.Float32BufferAttribute(populationKnown,1));fg.setAttribute('aPopGeo',new THREE.Float32BufferAttribute(popGeo,2));fg.setAttribute('aPopTriLon',new THREE.Float32BufferAttribute(popTri,3));fg.setAttribute('aPopTriLat',new THREE.Float32BufferAttribute(popTriLat,3));
@@ -704,11 +712,15 @@ export default function GlobeLab(){
       // 레벨당 정점 수가 기하급수로 늘어나므로(특히 채움 ShapeGeometry 삼각분할 비용) 최대 3레벨(0.25°)로 캡.
       const detailStep=()=>{const z0={flat:0.74,globe:0.92,lens:0.285}[S.current.view]||0.74;
         const lv=THREE.MathUtils.clamp(Math.floor(Math.log2(Math.max(1,camera.zoom/z0))),0,3);return 2/Math.pow(2,lv);};
-      const applyDetail=()=>{const d=detailStep();if(d===curDetailStep)return;curDetailStep=d;
-        if(borderGeoRef){const {pos,geo,geoB,popGeo,popGeoB,countryIndex}=buildBorderArrays(d);
+      let detailPending=false,geometryRevision=0;
+      const applyDetail=()=>{const d=detailStep();if(d===curDetailStep||detailPending)return;detailPending=true;
+        loadGlobeGeometry(world,renderWorld,geometryColors,d).then(next=>{if(disposed||d!==detailStep())return;curDetailStep=d;geometryRevision++;
+        borderGeoRef?.dispose();fillGeoRef?.dispose();
+        if(borderGeoRef){const {pos,geo,geoB,popGeo,popGeoB,countryIndex}=next.border;
           borderGeoRef.setAttribute('aCountryIndex',new THREE.Float32BufferAttribute(countryIndex,1));borderGeoRef.setAttribute('aPopGeo',new THREE.Float32BufferAttribute(popGeo,2));borderGeoRef.setAttribute('aPopGeoB',new THREE.Float32BufferAttribute(popGeoB,2));borderGeoRef.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));borderGeoRef.setAttribute('aGeo',new THREE.Float32BufferAttribute(geo,2));borderGeoRef.setAttribute('aGeoB',new THREE.Float32BufferAttribute(geoB,2));}
-        if(fillGeoRef){const {aGeo,aCol,aTri,aTriLat,pos,popGeo,popTri,popTriLat,populationKnown,countryIndex}=buildFillArrays(d);
-          fillGeoRef.setAttribute('aCountryIndex',new THREE.Float32BufferAttribute(countryIndex,1));fillGeoRef.setAttribute('aPopulationKnown',new THREE.Float32BufferAttribute(populationKnown,1));fillGeoRef.setAttribute('aPopGeo',new THREE.Float32BufferAttribute(popGeo,2));fillGeoRef.setAttribute('aPopTriLon',new THREE.Float32BufferAttribute(popTri,3));fillGeoRef.setAttribute('aPopTriLat',new THREE.Float32BufferAttribute(popTriLat,3));fillGeoRef.setAttribute('aGeo',new THREE.Float32BufferAttribute(aGeo,2));fillGeoRef.setAttribute('aColor',new THREE.Float32BufferAttribute(aCol,3));fillGeoRef.setAttribute('aTriLon',new THREE.Float32BufferAttribute(aTri,3));fillGeoRef.setAttribute('aTriLat',new THREE.Float32BufferAttribute(aTriLat,3));fillGeoRef.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));}};
+        if(fillGeoRef){const {aGeo,aCol,aTri,aTriLat,pos,popGeo,popTri,popTriLat,populationKnown,countryIndex}=next.fill;
+          fillGeoRef.setAttribute('aCountryIndex',new THREE.Float32BufferAttribute(countryIndex,1));fillGeoRef.setAttribute('aPopulationKnown',new THREE.Float32BufferAttribute(populationKnown,1));fillGeoRef.setAttribute('aPopGeo',new THREE.Float32BufferAttribute(popGeo,2));fillGeoRef.setAttribute('aPopTriLon',new THREE.Float32BufferAttribute(popTri,3));fillGeoRef.setAttribute('aPopTriLat',new THREE.Float32BufferAttribute(popTriLat,3));fillGeoRef.setAttribute('aGeo',new THREE.Float32BufferAttribute(aGeo,2));fillGeoRef.setAttribute('aColor',new THREE.Float32BufferAttribute(aCol,3));fillGeoRef.setAttribute('aTriLon',new THREE.Float32BufferAttribute(aTri,3));fillGeoRef.setAttribute('aTriLat',new THREE.Float32BufferAttribute(aTriLat,3));fillGeoRef.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));}
+        }).catch(error=>console.warn('Map detail preparation failed',error)).finally(()=>{detailPending=false;});};
 
       const comparisonIndex={value:-1},comparisonMorph={value:0},comparisonAlpha={value:0};let comparisonName=null;
       const comparisonFragment=fillFrag.replace('void main(){','varying float vCountryIndex;uniform float uCountryIndex,uComparisonAlpha;void main(){if(abs(vCountryIndex-uCountryIndex)>.1)discard;').replace('gl_FragColor=vec4(mix(base,ov.rgb,ov.a),uFillOpacity);','gl_FragColor=vec4(vec3(0.35,0.9,0.65),uComparisonAlpha*.62);');
@@ -722,7 +734,7 @@ export default function GlobeLab(){
       const paintSelection=(s)=>{buildOverlay({sel:s,world,oceans,oceansFill,climate:S.current.climate&&!S.current.density,climateImage,climateZones:S.current.climateZones,terrain:S.current.terrain&&!S.current.density,terrainLayers:S.current.terrainLayers,landforms,targetTexture:overlayTex});
         if(S.current.gameQuestion?.features){const q=S.current.gameQuestion;paintLandforms(overlayTex.image.getContext('2d'),{features:q.features},{[q.category]:true},false);overlayTex.needsUpdate=true;}
         const oc=!!s&&s.type==='ocean';
-        for(const {el,o} of oceanLblEls){el.classList.toggle('active',oc&&o===s.key);el.classList.toggle('dim',oc&&o!==s.key);}};
+        for(const {el,o} of oceanLblEls){el.classList.toggle('active',oc&&o===s.key);el.classList.toggle('dim',oc&&o!==s.key);}setOverlayBusy(false);};
       const applySel=(selection)=>{if(motionPreference.matches){pendingOverlay=null;paintSelection(selection);overlayOpacity.value=1;}else pendingOverlay=()=>paintSelection(selection);};
       const globeCenter=()=>vec3ToLonLat(rotY(rotX(camera.position.clone().sub(controls.target).normalize(),-U.uRotX.value),-U.uRotY.value));
       const centerLonRad=()=>U.lens.value>0.5?U.uLon0.value:(U.morph.value>0.5?controls.target.x/MS:globeCenter()[0]*D2R);
@@ -944,12 +956,12 @@ export default function GlobeLab(){
         if(S.current.view==='flat'&&!tr){const zs=flatSafeZmin();controls.minZoom=zs;if(camera.zoom<zs)camera.zoom=zs;} // 리사이즈로 aspect가 넓어지면 seam 안전 zmin도 즉시 재계산(#2)
         camera.updateProjectionMatrix();renderer.setSize(W,H);uRes.value.set(W,H);uScreen.value.set(renderer.domElement.width,renderer.domElement.height);};
       const sizeObserver=new ResizeObserver(onResize);sizeObserver.observe(mount);
-      const clock=new THREE.Clock(),v3=new THREE.Vector3();
+      const clock=new THREE.Clock(),v3=new THREE.Vector3(),needsFrame=createGlobeFrameGate();let renderedFrames=0;const reportFrames=new URLSearchParams(location.search).has('perf')&&['localhost','127.0.0.1'].includes(location.hostname);
       const reducedStars=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const issueMarkerFades=new WeakMap();
       let issueOffset=0,issueOffsetY=0;
-      const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const dt=clock.getDelta();const st=S.current;
-        const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0,offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;
+      const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),.1);if(document.hidden)return;const st=S.current;
+        const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0,offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;if(Math.abs(issueOffset-offsetTarget)<.0001)issueOffset=offsetTarget;if(Math.abs(issueOffsetY-offsetTargetY)<.0001)issueOffsetY=offsetTargetY;
         if(issueOffset>.0001||issueOffsetY>.0001)camera.setViewOffset(mount.clientWidth,mount.clientHeight,mount.clientWidth*issueOffset,mount.clientHeight*issueOffsetY,mount.clientWidth,mount.clientHeight);else if(camera.view?.enabled)camera.clearViewOffset();
         starBg.visible=U.morph.value<0.5&&U.lens.value<0.5;
         if(starBg.visible&&!reducedStars)starTime.value+=dt;
@@ -974,14 +986,13 @@ export default function GlobeLab(){
           if(nuAnim.t>=1){nuAnim=null;if(S.current.view==='globe')controls.enabled=true;} }
         const fade=motionPreference.matches?1:1-Math.exp(-dt*12);
         const targets={grat:st.grat&&!st.population,eq:st.eq&&!st.population,pm:st.prime&&!st.population,dl:st.dateline&&!st.population};
-        for(const key of Object.keys(gridFade))gridFade[key]+=(Number(targets[key])-gridFade[key])*fade;
-        setGridVis();
+        for(const key of Object.keys(gridFade)){const target=Number(targets[key]);gridFade[key]+=(target-gridFade[key])*fade;if(Math.abs(target-gridFade[key])<.001)gridFade[key]=target;}
         u.dayNightOn.value+=(Number(st.dayNight)-u.dayNightOn.value)*fade;
         if(pendingOverlay){overlayOpacity.value+=(0-overlayOpacity.value)*(motionPreference.matches?1:1-Math.exp(-dt*24));if(overlayOpacity.value<.025||motionPreference.matches){pendingOverlay();pendingOverlay=null;overlayOpacity.value=0;}}
         else overlayOpacity.value+=(1-overlayOpacity.value)*fade;
         for(let i=retiredGhosts.length-1;i>=0;i--){const old=retiredGhosts[i];old.alpha+=(0-old.alpha)*fade;if(old.alpha<.005||old.view!==st.view||motionPreference.matches){disposeGhost(old.group);retiredGhosts.splice(i,1);}else ghostOpacity(old.group,old.alpha);}
         if(tsGhost){tsFade+=((tr?0:1)-tsFade)*fade;ghostOpacity(tsGhost,tsFade);tsGhost.visible=!tr;if(!tr&&st.view!=='flat'&&tsCenter)updateGhost(...tsCenter);}
-        if(!tr){applyGrid();applyDetail();} // 줌 적응형 격자(#2)·국경/해안선 디테일(#4) 갱신, 둘 다 레벨 바뀔 때만 재빌드
+        if(!tr){applyDetail();} // 줌 적응형 격자(#2)·국경/해안선 디테일(#4) 갱신, 둘 다 레벨 바뀔 때만 재빌드
         // 클론 알파: 평면 정상상태에 "막 진입"했을 때만 짧게 페이드인(팝인 완화), 그 외(전환 도중 포함 다른 뷰로 나갈 때)엔 즉시 0 —
         // 예전엔 전환 중 morph≥0.8 구간에서 서서히 페이드했는데, 그 사이 카메라도 같이 움직여서 클론(월드 오프셋 사본)이
         // 화면을 가로질러 슬라이드해 지나가는 것처럼 보였음(평면↔렌즈 전환 시 특히 눈에 띔). 나갈 때는 여전히 즉시 0으로
@@ -1014,7 +1025,11 @@ export default function GlobeLab(){
           U.uLonC.value=controls.target.x/MS; // 정상상태 평면: seam을 항상 카메라(팬 중심) 반대편에 파킹 → 화면 시야각(<180°)보다 seam이 항상 더 멀리 있어 안 보임
         }
         uLonCPatch.value=U.uLonC.value+Math.PI; // patch를 매 프레임 "center uLonC + π"로 동기화 — 전환 중·정상상태 모두, seam이 어디로 움직이든 두 사본이 항상 서로의 빈틈을 덮음
-        renderer.render(scene,camera);
+        for(const [uniform,target] of [[u.dayNightOn,Number(st.dayNight)],[overlayOpacity,pendingOverlay?0:1],[uSat,satWant],[comparisonMorph,compareWant],[comparisonAlpha,compareWant]])if(Math.abs(uniform.value-target)<.001)uniform.value=target;
+        const frameValues=[curEff,overlayTex.version,retiredGhosts.length,geometryRevision,uCloneAmt.value,comparisonMorph.value,comparisonAlpha.value,comparisonIndex.value,st.country,st.overlay,st.labels,...camera.position.toArray(),...camera.quaternion.toArray(),camera.zoom,...camera.projectionMatrix.elements,...Object.values(U).map(uniform=>uniform.value),...Object.values(gridFade),u.sunLon.value,u.sunLat.value,u.dayNightOn.value,uSat.value,overlayOpacity.value,fillOpacity.value,starTime.value,u.overlayTex.value.uuid,densityTex.value.uuid,satTexU.value.uuid,st.sel,st.lang,mount.clientWidth,mount.clientHeight];
+        if(!needsFrame(frameValues,!!st.issuesEnabled||!!st.trueSize||retiredGhosts.length>0))return;
+        setGridVis();
+        renderer.render(scene,camera);renderedFrames++;if(reportFrames)renderer.domElement.dataset.geoFrames=String(renderedFrames);
         const globeish=U.morph.value<0.5&&U.lens.value<0.5;
         for(const key in labels){const {el,anchor}=labels[key];if(U.uPopulation.value>.1||U.uDensity.value>.1){el.style.display='none';continue;}const w3=projectJS(anchor[0],anchor[1]);let faceOk=true;
           if(globeish){const nrm=rotX(rotY(lonLatToVec3(anchor[0],anchor[1],1),U.uRotY.value),U.uRotX.value);faceOk=nrm.dot(v3.copy(camera.position).sub(w3).normalize())>0.02;}
@@ -1061,12 +1076,14 @@ export default function GlobeLab(){
           if(!faceOk||p.z>1||Math.abs(p.x)>1.02||Math.abs(p.y)>1.02){gl.el.style.display='none';continue;}
           gl.el.style.display='block';gl.el.style.left=((p.x*0.5+0.5)*mount.clientWidth)+'px';gl.el.style.top=((-p.y*0.5+0.5)*mount.clientHeight)+'px';}
       };
-      goView(S.current.view);applySel(S.current.sel);loop();setStatus('');
+      bootProgress(90,'첫 화면 준비 중…');
+      if(disposed)return;
+      goView(S.current.view);applySel(S.current.sel);loop();setStatus('');bootProgress(100,'준비 완료');
       // The optional density layer must not hold the first interactive map behind its image.
-      loadTileImg(DENSITY_TEXTURE_URL).then(image=>{if(disposed)return;densityTex.value.dispose();densityTex.value=rawTex(image);setDensityReady(true);}).catch(()=>{});
+      mapImage(DENSITY_TEXTURE_URL).then(image=>{if(disposed)return;densityTex.value.dispose();densityTex.value=rawTex(image);setDensityReady(true);}).catch(()=>{if(!disposed)setDensityError(true);});
       cleanupFn=()=>{window.removeEventListener('pointerup',endGhostDrag);sizeObserver.disconnect();cancelAnimationFrame(raf);controls.dispose();renderer.dispose();if(dom.parentNode)dom.parentNode.removeChild(dom);if(labelRef.current)labelRef.current.innerHTML='';};
       if(disposed)cleanupFn();
-    })().catch(e=>{console.error('GLOBE_MOUNT_ERROR',e);});
+    })().catch(e=>{console.error('GLOBE_MOUNT_ERROR',e);bootProgress(-1,'지도를 불러오지 못했어요. 새로고침해 주세요.');});
     return ()=>{disposed=true;cancelAnimationFrame(raf);if(cleanupFn)cleanupFn();};
   },[]);
 
@@ -1093,7 +1110,7 @@ export default function GlobeLab(){
 
   return (
     <div id="app" className={'gl-app'+(gameActive?' game-active':'')}>
-      {gameWipe&&<div className="gg-wipe" aria-hidden="true"/>}
+      {gameWipe&&<><div className="gg-wipe" aria-hidden="true"/><GeoGameLoading/></>}
       {gameActive&&gamePools&&<GeoGame musicControls={musicControls} pools={gamePools} onTarget={gameTarget} onExit={exitGame} onFinish={mode=>api.current.finishGame?.(mode)}/>}
       <GeoMobileNavigation musicControls={musicControls} english={EN} view={view} onView={setView} onZoom={factor=>api.current.dolly?.(factor)} onHome={()=>{setSel(null);S.current.homeReq=true;if(view==='flat')api.current.goView?.('flat');else setView('flat');}} northUp={issuesEnabled||northUp} northLocked={issuesEnabled} onNorthUp={()=>{if(!issuesEnabled)setNorthUp(value=>!value);}} gameActive={gameActive} gameDisabled={!gamePools||gameWipe} onGame={enterGame} onExit={exitGame} regions={[...CONT_ORDER.map(key=>({type:'continent',key,label:EN?CONT[key].en.split(' ')[0]:CONT[key].ko,color:CONT[key].color,selected:sel?.type==='continent'&&sel.key===key})),...OCEAN_ORDER.map(key=>({type:'ocean',key,label:EN?OCEAN[key].en.split(' ')[0]:OCEAN[key].ko,color:OCEAN[key].color,selected:sel?.type==='ocean'&&sel.key===key}))]} onRegion={(type,key)=>type==='continent'?api.current.pickContinent?.(key):api.current.pickOcean?.(key)} />
       <div className="topbar">
@@ -1102,7 +1119,7 @@ export default function GlobeLab(){
       </div>
       <div id="stage" onPointerDownCapture={()=>setHint(false)}><div ref={mountRef} className="gl-canvas" /><div ref={labelRef} className="gl-labels" /></div>
       <div ref={issueLayerRef} className="geo-issue-layer" aria-label="지구촌 문제 지역">{issueArticles.map(issue=><button key={issue.id} data-issue={issue.id} data-category={issue.category||issue.id} data-lon={issue.lon} data-lat={issue.lat} className="geo-issue-marker" style={{display:'none'}} title={`${issue.kind} · ${issue.country} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-label={`${issue.country} · ${issue.kind} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-pressed={selectedIssue?.id===issue.id} onClick={()=>openIssue(issue)}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg></button>)}</div>
-      {issuesEnabled&&<div className="geo-issue-mode-pill"><span>지구촌 문제 알아보기</span><button type="button" aria-label="지구촌 문제 뷰 닫기" onClick={closeIssues}>×</button></div>}
+      {issuesEnabled&&<div className="geo-issue-mode-pill"><span aria-busy={issuesBusy}>지구촌 문제 알아보기<GeoLoadingSpinner busy={issuesBusy}/></span><button type="button" aria-label="지구촌 문제 뷰 닫기" onClick={closeIssues}>×</button></div>}
       {issuesEnabled&&<details className="geo-issue-key" open><summary>지구촌 문제 분류 <span>7</span></summary><div>{WORLD_ISSUE_DEMOS.map(issue=><button type="button" className="geo-issue-key-item" key={issue.id} aria-pressed={issueCategory===issue.id} onClick={()=>{setIssueCategory(current=>current===issue.id?null:issue.id);setSelectedIssue(null);}}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg><span>{issue.kind}</span></button>)}</div><small>{issueCategory?'같은 분류를 다시 누르면 전체 표시':'분류를 누르면 해당 문제만 표시'}</small></details>}
       {selectedIssue&&issuesEnabled&&<GeoWorldIssueCard key={selectedIssue.id} issue={selectedIssue} onClose={()=>setSelectedIssue(null)}/>}
       {status && <div className="gl-status">{status}</div>}
@@ -1117,10 +1134,10 @@ export default function GlobeLab(){
         <label className="tg tg-sep"><input type="checkbox" checked={country} onChange={e=>{setCountry(e.target.checked);setPopulationCompare(false);setSel(current=>e.target.checked&&current?.name?{type:'country',name:current.name,key:current.key}:!e.target.checked&&current?.type==='country'?{type:'continent',key:current.key,name:current.name}:null);setSelectedCountry(null);setSearchQuery('');}} /><span>{T.pickCountry}</span></label>
         <label className="tg"><input type="checkbox" checked={trueSize} disabled={population||density} onChange={e=>setTrueSize(e.target.checked)} /><span>{T.trueSize}<button className="ts-info-btn" onClick={e=>{e.preventDefault();setTsInfo(v=>!v);}} title={T.tsTitle}>!</button></span></label>
         <div className="layer-toggle-row tg-sep">
-          <label className="tg"><input type="checkbox" checked={climate} onChange={e=>setClimate(e.target.checked)} /><span>{T.climate}</span></label>
-          <label className="tg"><input type="checkbox" checked={terrain} onChange={e=>setTerrain(e.target.checked)} /><span>{T.terrain}</span></label>
+          <label className="tg"><input type="checkbox" checked={climate} onChange={e=>setClimate(e.target.checked)} /><span aria-busy={climate&&overlayBusy}>{T.climate}<GeoLoadingSpinner busy={climate&&overlayBusy}/></span></label>
+          <label className="tg"><input type="checkbox" checked={terrain} onChange={e=>setTerrain(e.target.checked)} /><span aria-busy={terrain&&overlayBusy}>{T.terrain}<GeoLoadingSpinner busy={terrain&&overlayBusy}/></span></label>
         </div>
-        <div className="layer-toggle-row population-toggle-row"><label className="tg"><input type="checkbox" checked={population} disabled={!populationReady} onChange={e=>{setPopulation(e.target.checked);setPopulationCompare(false);setSel(null);if(e.target.checked){setTrueSize(false);setCountry(true);}}} /><span>{EN?'World population':'세계의 인구'}</span></label><label className="tg"><input type="checkbox" checked={density} disabled={!densityReady} onChange={e=>{setDensity(e.target.checked);if(e.target.checked){setTrueSize(false);setLegendCollapsed(false);}}}/><span>{EN?'Density':'인구 밀도'}</span></label></div>
+        <div className="layer-toggle-row population-toggle-row"><label className="tg"><input type="checkbox" checked={population} disabled={!populationReady} onChange={e=>{setPopulation(e.target.checked);setPopulationCompare(false);setSel(null);if(e.target.checked){setTrueSize(false);setCountry(true);}}} /><span aria-busy={!populationReady&&!!status}>{EN?'World population':'세계의 인구'}<GeoLoadingSpinner busy={!populationReady&&!!status}/></span></label><label className="tg"><input type="checkbox" checked={density} disabled={!densityReady} onChange={e=>{setDensity(e.target.checked);if(e.target.checked){setTrueSize(false);setLegendCollapsed(false);}}}/><span aria-busy={!densityReady&&!densityError} title={densityError?'인구 밀도 자료를 불러오지 못했어요. 새로고침해 주세요.':undefined}>{EN?'Density':'인구 밀도'}<GeoLoadingSpinner busy={!densityReady&&!densityError}/></span></label></div>
 
         {climate && <div className="climate-legend" role="region" aria-label={T.climateLegend}>
           <div className="climate-legend-title">{T.climateLegend}</div>
@@ -1142,9 +1159,9 @@ export default function GlobeLab(){
             </label>;
           })}</div>
         </div>}
-        <label className="tg tg-sep"><input type="checkbox" checked={sat} onChange={e=>setSat(e.target.checked)} /><span>{T.sat}</span></label>
+        <label className="tg tg-sep"><input type="checkbox" checked={sat} onChange={e=>setSat(e.target.checked)} /><span aria-busy={!!satBusy}>{T.sat}<GeoLoadingSpinner busy={!!satBusy}/></span></label>
         <label className="tg"><input type="checkbox" checked={dayNight} onChange={e=>setDayNight(e.target.checked)} /><span>{T.dayNight}</span></label>
-        <section className="geo-world-tools tg-sep"><h4>도구</h4><button type="button" aria-pressed={issuesEnabled} onClick={enterIssues}>◎ <span>지구촌 문제 알아보기</span></button></section>
+        <section className="geo-world-tools tg-sep"><h4>도구</h4><button type="button" aria-pressed={issuesEnabled} onClick={enterIssues}>◎ <span aria-busy={issuesBusy}>지구촌 문제 알아보기<GeoLoadingSpinner busy={issuesBusy}/></span></button></section>
         <div className="lang-seg tg-sep"><span className="lang-lbl">{T.langLabel}</span><div className="lang-btns"><button className={lang==='ko'?'on':''} onClick={()=>setLang('ko')}>한국어</button><button className={lang==='en'?'on':''} onClick={()=>setLang('en')}>ENG</button></div></div>
         <a className="earth-link tg-sep" href="https://earth.google.com/web/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18"/></svg><span>{T.earth}</span><span className="earth-ext">↗</span></a>
         </div>

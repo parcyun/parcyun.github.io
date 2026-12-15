@@ -12,7 +12,8 @@
     "astro": "astro",
     "generate:game-qr": "node scripts/generate-game-qr.mjs",
     "test:e2e:buttons": "node scripts/verify-public-buttons.mjs",
-    "test:e2e:world-issues": "node scripts/verify-world-issues.mjs && node scripts/verify-world-issues-guide.mjs"
+    "test:e2e:world-issues": "node scripts/verify-world-issues.mjs && node scripts/verify-world-issues-guide.mjs",
+    "prebuild": "node scripts/build-geoweb-base.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^6.0.1",

@@ -12,7 +12,9 @@ export default function useGeoMusic(active=true){
   function playMusic() {
     if (!music.current) {
       nextTrack.current = createMusicRotation(geoTracks);
-      const audio = new Audio(`/geoweb-battle/audio/${nextTrack.current()}.mp3`);
+      const audio = new Audio();
+      audio.preload = "none";
+      audio.src = `/geoweb-battle/audio/${nextTrack.current()}.mp3`;
       audio.volume = 0.24;
       audio.addEventListener("ended", () => {
         audio.src = `/geoweb-battle/audio/${nextTrack.current()}.mp3`;
@@ -31,7 +33,7 @@ export default function useGeoMusic(active=true){
   }
   useEffect(()=>{
     if (!active || !musicEnabled) return;
-    playMusic();
+    if(navigator.userActivation?.hasBeenActive)playMusic();
     const start=event=>{if(!event.target.closest?.('[data-music-toggle],.gb-sound')) playMusic();};
     document.addEventListener('click',start);
     return ()=>document.removeEventListener('click',start);

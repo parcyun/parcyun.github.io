@@ -173,6 +173,7 @@ function gate(wall){
  gate.innerHTML=`<form class="glass">
  <h2>졸업 메시지 라이브</h2>
  <p>반드시 진행자가 생성한 코드를 입력해주세요.</p>
+ <p>졸업 메시지 라이브는 2027년 2월 28일까지 운영합니다.</p>
  <label class="school"><input id="school" aria-label="학교 이름" autocomplete="off" maxlength="40" placeholder="학교 이름"></label>
  <div class="code"><input id="number" maxlength="3" inputmode="numeric" autocomplete="off" aria-label="세 자리 숫자" placeholder="숫자 3자리"><button id="enter" aria-label="입장" disabled><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
  <p id="notice" role="status"></p>
@@ -207,7 +208,7 @@ function gate(wall){
  create.onclick=()=>action('create')
  gate.querySelector('form').onsubmit=e=>{e.preventDefault();if(!enter.disabled)action('join')}
 }
-const cutoff=Date.parse('2027-01-20T00:00:00+09:00')
+const cutoff=Date.parse('2027-03-01T00:00:00+09:00')
 function closing(){
  if(Date.now()<cutoff)return
  if(!sessionStorage.getItem('closed-grads')){sessionStorage.setItem('closed-grads','1');location.reload()}

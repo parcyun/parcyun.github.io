@@ -3,6 +3,7 @@
  * GO_CART_PACKAGE=/path/to/extracted/package node scripts/build-population-cartogram.mjs /path/to/population.csv
  * Data: OWID population.csv, 2023 rows (UN World Population Prospects 2024).
  */
+import {regularizeGeoCartogram} from './regularize-geo-cartogram.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -46,6 +47,7 @@ const scale=Math.min(2*Math.PI/(xMax-xMin),1.98/(yMax-yMin)),cx=(xMin+xMax)/2,cy
 const round=n=>Math.round(n*1e6)/1e6;
 const outputFeatures=Array(world.features.length);
 for(let i=0;i<grouped.length;i++){const group=grouped[i],target=result.features[i];if(target.properties.originalGroup!==i)throw Error('Solver reordered features');const targetPolys=target.geometry.type==='Polygon'?[target.geometry.coordinates]:target.geometry.coordinates;if(targetPolys.length!==group.polygons.length)throw Error('Solver changed polygon count');for(const part of group.parts){const source=sources[part.index],polygons=source.polygons.map((p,pi)=>p.map((r,ri)=>{const dest=targetPolys[part.start+pi][ri];if(dest.length!==r.length)throw Error('Solver changed vertex correspondence');return r.map(([lon,lat],vi)=>[round(lon),round(lat),round((dest[vi][0]-cx)*scale/radians),round(Math.atan(Math.sinh((dest[vi][1]-cy)*scale))/radians)]);}));outputFeatures[part.index]={type:'Feature',index:part.index,properties:{...source.feature.properties,iso3:group.pop?.code??null,population:group.pop?.value??null,populationYear:group.pop?2023:null,populationEntity:group.pop?.entity??null,weightPolicy:group.pop?'observed-country-total':'background-area-not-population',areaError:target.properties.area_error},geometry:{type:source.feature.geometry.type,coordinates:source.feature.geometry.type==='Polygon'?polygons[0]:polygons}};}}
+regularizeGeoCartogram(outputFeatures);
 // Validate the final rounded geometry, not only the solver's unrounded targets.
 const areas=new Map();
 for(const f of outputFeatures){const polygons=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;const area=polygons.reduce((sum,p)=>sum+polygonArea(p.map(r=>r.map(q=>[q[2]*radians,Math.asinh(Math.tan(q[3]*radians))]))),0);areas.set(f.properties.n,(areas.get(f.properties.n)||0)+area);}

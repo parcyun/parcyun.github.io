@@ -29,3 +29,19 @@ for(const [name,continent,x,y] of [
   assert.deepEqual(morph.filter(f=>populationContains(f,[x,y],0)).map(ids),expected);
 }
 console.log('Eurasia map and morph source checks passed');
+
+// Check both sides of the remapped Ural and the two main Novaya Zemlya islands.
+const region=(name,c)=>morph.find(f=>f.properties.n===name&&f.properties.c===c);
+const [west,east]=['europe','asia'].map(c=>region('Kazakhstan',c).geometry.coordinates[0][0]);
+const bySource=new Map(east.map(p=>[p.slice(0,2).join(),p]));
+const shared=west.filter(p=>bySource.has(p.slice(0,2).join()));
+assert.ok(shared.length>50);
+for(const [i,p] of shared.entries()){
+  assert.deepEqual(p,bySource.get(p.slice(0,2).join()));
+  if(i)assert.ok(p[3]<shared[i-1][3]);
+}
+for(const point of [[44.70,46.21],[38.33,45.01]]){
+  assert.ok(populationContains(region('Russia','europe'),point,1));
+  assert.ok(!populationContains(region('Russia','asia'),point,1));
+}
+console.log('Population boundary and island checks passed');

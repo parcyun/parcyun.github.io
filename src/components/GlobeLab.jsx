@@ -775,7 +775,7 @@ export default function GlobeLab(){
         // 항상 180° 떨어져 서로의 빈틈을 덮음 — seam이 어디로 움직이든 화면엔 절대 안 보임(예전 검은선 버그 재발 안 함).
         const fromLonC=U.uLonC.value;let dLonC=clR-fromLonC;dLonC=Math.atan2(Math.sin(dLonC),Math.cos(dLonC));const toLonC=fromLonC+dLonC;
         // 평면행 카메라 타깃은 toLonC 기준(clR과 2πk 차이 가능) → 메쉬 중심과 일치, settle 후 isFlat 랩이 카메라와 함께 재중심화(무점프)
-        const tx=(v==='flat'?toLonC:clR)*MS,ty=Math.log(Math.tan(Math.PI/4+THREE.MathUtils.clamp(claR,-1.4,1.4)/2))*MS;
+        const tx=(v==='flat'?toLonC:clR)*MS,ty=Math.log(Math.tan(Math.PI/4+THREE.MathUtils.clamp(claR,-84*D2R,84*D2R)/2))*MS;
         // #1 자연 전환(스핀·지구본 생성 없음): 해당 항이 화면에 안 보이는 시점에 방향/중심을 즉시 세팅,
         //   보이는 상태로 전환될 땐 회전을 유지. 구는 morph=1(평면)·lens=1(렌즈)일 때 안 보이고, 렌즈 st는 lens=0일 때 안 보임.
         let fromRotY=U.uRotY.value,fromRotX=U.uRotX.value,fromLon0=U.uLon0.value,fromLat0=U.uLat0.value;
@@ -801,6 +801,12 @@ export default function GlobeLab(){
           if(v==='lens') toZoomv=THREE.MathUtils.clamp(srcScale*camera.zoom/STE,VIEW.lens.zmin,VIEW.lens.zmax);
           else if(v==='globe') toZoomv=THREE.MathUtils.clamp(srcScale*camera.zoom,VIEW.globe.zmin,VIEW.globe.zmax); // 지구본 월드스케일=1
           else toZoomv=THREE.MathUtils.clamp(srcScale*camera.zoom*cosLat/MS,flatSafeZmin(),VIEW.flat.zmax); }        // 평면 월드스케일=MS/cos
+        // Fit the half viewport between the requested latitude and the Mercator cap
+        // before settling, so the vertical pan limit cannot kick the focus south.
+        if(v==='flat'&&!home){
+          const room=Math.max(1/VIEW.flat.zmax,MAP_HALF-Math.abs(ty));
+          toZoomv=Math.max(toZoomv,1/room);
+        }
         if(S.current.game&&['landmark','nature'].includes(S.current.gameMode)&&v==='globe'){
           const shift=(S.current.gameMode==='nature' ? -.48 : .48)*(mount.clientWidth/mount.clientHeight)/toZoomv;
           toTgt.x=shift;toPos.x=shift;

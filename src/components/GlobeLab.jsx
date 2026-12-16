@@ -579,7 +579,7 @@ export default function GlobeLab(){
       // 빈 WebGL 프레임이 드러나며 번쩍일 수 있어, 지도 배경을 캔버스 안에서 항상 불투명하게 유지한다.
       scene.background=new THREE.Color(0x04060B);
       const aspect=w/h;const camera=new THREE.OrthographicCamera(-aspect,aspect,1,-1,0.01,100);camera.position.set(0,0,10);camera.zoom=VIEW.flat.zoom;camera.updateProjectionMatrix();
-      renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});renderer.setClearColor(0x04060B,1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(w,h);mount.appendChild(renderer.domElement);
+      renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});renderer.setClearColor(0x04060B,1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;const nativeRatio=Math.min(devicePixelRatio,2);renderer.setPixelRatio(nativeRatio);renderer.setSize(w,h);mount.appendChild(renderer.domElement);
       controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=0.08;controls.enablePan=false;controls.screenSpacePanning=true;controls.zoomSpeed=1.25;
 
       const sg=new THREE.BufferGeometry(),Ns=1100,spp=new Float32Array(Ns*3);
@@ -588,10 +588,11 @@ export default function GlobeLab(){
       const glow=new THREE.Sprite(new THREE.SpriteMaterial({map:glowTexture(),transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,opacity:0.9}));glow.scale.set(2.7,2.7,1);glow.renderOrder=-1;scene.add(glow);
 
       bootProgress(10,'지도 자료 불러오는 중…');setStatus('지형 데이터 로딩…');
-      const [world,oceans,oceansFill,climateImage,landforms,populationData]=await Promise.all([
+      let oceansFill=null,landforms=null;
+      const [world,oceans,climateImage,populationData]=await Promise.all([
         mapData('/lab-data/world.json'),mapData('/lab-data/oceans.json'),
-        mapData('/lab-data/oceans-fill.json').catch(()=>({})),mapImage(CLIMATE_TEXTURE_URL),
-        mapData(LANDFORM_DATA_URL),mapData(POPULATION_CARTOGRAM_URL).catch(()=>null)
+        mapImage(CLIMATE_TEXTURE_URL),
+        mapData(POPULATION_CARTOGRAM_URL).catch(()=>null)
       ]);
       if(disposed)return;
       const countryIndices=new Map([...new Set(world.features.map(f=>f.properties.n))].map((name,i)=>[name,i+1]));
@@ -601,7 +602,7 @@ export default function GlobeLab(){
       const baseTextures= Promise.all([false,true].map(async night=>{try{return rawTex(await loadTileImg(baseAssets[night?'night':'day']));}catch{return buildBase({world,night});}}));
       const geometry=await loadGlobeGeometry(world,renderWorld,geometryColors);
       if(disposed)return;
-      bootProgress(70,'지도 화면 준비 중…');const gameData=buildGamePools(world,landforms);
+      bootProgress(70,'지도 화면 준비 중…');
       if(disposed)return;
       const [vDay,vNight]=await baseTextures;
       if(disposed)return;
@@ -743,7 +744,11 @@ export default function GlobeLab(){
       const centerLonRad=()=>U.lens.value>0.5?U.uLon0.value:(U.morph.value>0.5?controls.target.x/MS:globeCenter()[0]*D2R);
       const centerLatRad=()=>U.lens.value>0.5?U.uLat0.value:(U.morph.value>0.5?(2*Math.atan(Math.exp(controls.target.y/MS))-Math.PI/2):globeCenter()[1]*D2R); // #8 격자 라벨 배치용 뷰 중심 위도
       const onDN=(on)=>{if(on&&!u.dayNightOn.value)S.current.sunLon=R2D*centerLonRad()-90;}; // 새로 켤 때만 명암 경계선을 현재 뷰에 맞춘다.
-      let zoomGoal=null;
+      // Keep moving frames close to native sharpness, including continuous globe rotation.
+      // CSS dimensions, hit testing and the source textures stay at full precision.
+      // Choose once per display density. Resizing a live WebGL buffer mid-gesture stalls slow devices.
+      const movingRatio=nativeRatio*(.85-.10*Math.max(0,nativeRatio-1));
+      let zoomGoal=null, wheelUntil=0, restoreAt=0;
       const dolly=f=>{
         if(!controls.enabled||!controls.enableZoom)return;
         zoomGoal=THREE.MathUtils.clamp((zoomGoal??camera.zoom)/f,controls.minZoom,controls.maxZoom);
@@ -882,7 +887,7 @@ export default function GlobeLab(){
         Object.assign(S.current,{gameMode:null,gameQuestion:null,homeReq:true,focusReq:{lon:135,lat:0}});applySel(null);goView('globe');
       };
       api.current.restoreGame=()=>{applyGrid();applySat(S.current.sat);onDN(S.current.dayNight);applySel(S.current.sel);goView(S.current.view);refreshTrueSize();};
-      setGamePools(gameData);
+
       applyGrid();settleView('flat');
 
       const labels={};
@@ -932,6 +937,7 @@ export default function GlobeLab(){
       // 트랙패드 제스처(원본 v15): 핀치(ctrlKey wheel)=줌, 두 손가락 스크롤=이동/회전, 마우스 휠(가로0+큰 세로델타)=줌.
       // mount 캡처 단계에서 가로채 OrbitControls(canvas 리스너)보다 먼저 분기.
       mount.addEventListener('wheel',e=>{const st=S.current;
+        wheelUntil=performance.now()+160;
         const isPinch=e.ctrlKey, isWheel=!isPinch&&e.deltaX===0&&(e.deltaMode!==0||Math.abs(e.deltaY)>=30);
         e.preventDefault();e.stopPropagation();
         if(isWheel||isPinch){
@@ -972,6 +978,17 @@ export default function GlobeLab(){
       const issueMarkerFades=new WeakMap();
       let issueOffset=0,issueOffsetY=0;
       const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),.1);if(document.hidden)return;const st=S.current;
+        const now=performance.now();
+        const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0;
+        const autoRotate=(st.game?!st.gameMode:!st.searchFocused)&&!st.issueSelected&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden;
+        const moving=autoRotate||ptrDown||zoomGoal!==null||now<wheelUntil||!!tr||!!nuAnim||
+          (st.dayNight&&st.dnPlay&&st.view==='lens')||Math.abs(issueOffset-offsetTarget)>.001||Math.abs(issueOffsetY-offsetTargetY)>.001;
+        if(moving)restoreAt=now+240;
+        const ratio=now<restoreAt?movingRatio:nativeRatio;
+        if(ratio!==renderer.getPixelRatio()){
+          renderer.setPixelRatio(ratio);
+          uScreen.value.set(dom.width,dom.height);
+        }
         if(zoomGoal!==null&&!tr){
           const target=THREE.MathUtils.clamp(zoomGoal,controls.minZoom,controls.maxZoom);
           const gap=Math.log(target/camera.zoom);
@@ -979,12 +996,12 @@ export default function GlobeLab(){
           else camera.zoom*=Math.exp(gap*(1-Math.exp(-dt*24)));
           camera.updateProjectionMatrix();
         }
-        const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0,offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;if(Math.abs(issueOffset-offsetTarget)<.0001)issueOffset=offsetTarget;if(Math.abs(issueOffsetY-offsetTargetY)<.0001)issueOffsetY=offsetTargetY;
+        const offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;if(Math.abs(issueOffset-offsetTarget)<.0001)issueOffset=offsetTarget;if(Math.abs(issueOffsetY-offsetTargetY)<.0001)issueOffsetY=offsetTargetY;
         if(issueOffset>.0001||issueOffsetY>.0001)camera.setViewOffset(mount.clientWidth,mount.clientHeight,mount.clientWidth*issueOffset,mount.clientHeight*issueOffsetY,mount.clientWidth,mount.clientHeight);else if(camera.view?.enabled)camera.clearViewOffset();
         starBg.visible=U.morph.value<0.5&&U.lens.value<0.5;
         if(starBg.visible&&!reducedStars)starTime.value+=dt;
         u.sunLat.value=solarDeclDeg(st.month);
-        if((st.game?!st.gameMode:!st.searchFocused)&&!st.issueSelected&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
+        if(autoRotate)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
         if(st.dayNight&&st.dnPlay&&!ptrDown&&(!tr||st.gameMode==='flag')){ // 국기 문제 전환 중에도 낮과 밤 재생을 이어간다.
           // 지구본도 이제 지구를 자전시키지 않고 sunLon만 이동 → 그림자가 표면에 붙어 함께 도는 게 아니라 표면 위를 따로 지나감(요청 #3).
           if(st.view==='lens')U.uLon0.value=((U.uLon0.value+dt*8*D2R+Math.PI*3)%(Math.PI*2))-Math.PI; // 렌즈=시선 자전(원본 유지)
@@ -1024,7 +1041,9 @@ export default function GlobeLab(){
         const compareWant=selectedPopulation?1:0;comparisonMorph.value=motionPreference.matches?compareWant:comparisonMorph.value+(compareWant-comparisonMorph.value)*fade;comparisonAlpha.value=motionPreference.matches?compareWant:comparisonAlpha.value+(compareWant-comparisonAlpha.value)*fade;
         populationOverlays.forEach((mesh,i)=>mesh.visible=comparisonAlpha.value>.001&&(i===0||uCloneAmt.value>.004));U.uPopulation.value=motionPreference.matches?populationTarget:U.uPopulation.value+(populationTarget-U.uPopulation.value)*(1-Math.exp(-dt*5));if(Math.abs(U.uPopulation.value-populationTarget)<.001)U.uPopulation.value=populationTarget;
         const satWant=(st.sat&&satReady)?1:0;uSat.value+=(satWant-uSat.value)*fade;fillOpacity.value=1-uSat.value*(1-U.uPopulation.value); // 위성 크로스페이드(#2)
-        const isFlat=st.view==='flat'&&!tr;tileL.visible=tileR.visible=uCloneAmt.value>0.004;gridFlat.visible=isFlat;
+        const isFlat=st.view==='flat'&&!tr;
+        // Longitude wraps about the camera, so side copies start half a world from its center.
+        tileL.visible=tileR.visible=uCloneAmt.value>0.004&&camera.right/camera.zoom>=WORLD_W/2-.02;gridFlat.visible=isFlat;
         const satShown=uSat.value>.999&&U.uPopulation.value<.001&&U.uDensity.value<.001; // 위성 모드 절반 이상: 솔리드 대륙 채움 숨겨 실사 위성 육지 노출(#2). 국경·라벨·선택 강조는 유지.
         if(borderClones)borderClones.blsL.visible=borderClones.blsR.visible=tileL.visible;
         if(fillMain)fillMain.visible=!satShown;
@@ -1044,7 +1063,7 @@ export default function GlobeLab(){
         }
         uLonCPatch.value=U.uLonC.value+Math.PI; // patch를 매 프레임 "center uLonC + π"로 동기화 — 전환 중·정상상태 모두, seam이 어디로 움직이든 두 사본이 항상 서로의 빈틈을 덮음
         for(const [uniform,target] of [[u.dayNightOn,Number(st.dayNight)],[overlayOpacity,pendingOverlay?0:1],[uSat,satWant],[comparisonMorph,compareWant],[comparisonAlpha,compareWant]])if(Math.abs(uniform.value-target)<.001)uniform.value=target;
-        const frameValues=[curEff,overlayTex.version,retiredGhosts.length,geometryRevision,uCloneAmt.value,comparisonMorph.value,comparisonAlpha.value,comparisonIndex.value,st.country,st.overlay,st.labels,...camera.position.toArray(),...camera.quaternion.toArray(),camera.zoom,...camera.projectionMatrix.elements,...Object.values(U).map(uniform=>uniform.value),...Object.values(gridFade),u.sunLon.value,u.sunLat.value,u.dayNightOn.value,uSat.value,overlayOpacity.value,fillOpacity.value,starTime.value,u.overlayTex.value.uuid,densityTex.value.uuid,satTexU.value.uuid,st.sel,st.lang,mount.clientWidth,mount.clientHeight];
+        const frameValues=[ratio,curEff,overlayTex.version,retiredGhosts.length,geometryRevision,uCloneAmt.value,comparisonMorph.value,comparisonAlpha.value,comparisonIndex.value,st.country,st.overlay,st.labels,...camera.position.toArray(),...camera.quaternion.toArray(),camera.zoom,...camera.projectionMatrix.elements,...Object.values(U).map(uniform=>uniform.value),...Object.values(gridFade),u.sunLon.value,u.sunLat.value,u.dayNightOn.value,uSat.value,overlayOpacity.value,fillOpacity.value,starTime.value,u.overlayTex.value.uuid,densityTex.value.uuid,satTexU.value.uuid,st.sel,st.lang,mount.clientWidth,mount.clientHeight];
         if(!needsFrame(frameValues,!!st.issuesEnabled||!!st.trueSize||retiredGhosts.length>0))return;
         setGridVis();
         renderer.render(scene,camera);renderedFrames++;if(reportFrames)renderer.domElement.dataset.geoFrames=String(renderedFrames);
@@ -1097,6 +1116,18 @@ export default function GlobeLab(){
       bootProgress(90,'첫 화면 준비 중…');
       if(disposed)return;
       goView(S.current.view);applySel(S.current.sel);loop();setStatus('');bootProgress(100,'준비 완료');
+      // Load detail layers after the first usable map. Repaint only the active selection.
+      mapData('/lab-data/oceans-fill.json').then(data=>{
+        if(disposed)return;
+        oceansFill=data;
+        if(S.current.sel?.type==='ocean')applySel(S.current.sel);
+      }).catch(()=>{}); // coast selection can use the base ocean polygons
+      mapData(LANDFORM_DATA_URL).then(data=>{
+        if(disposed)return;
+        landforms=data;
+        setGamePools(buildGamePools(world,data));
+        if(S.current.terrain)applySel(S.current.sel);
+      }).catch(()=>{if(!disposed)setStatus('지형 자료를 불러오지 못했어요. 새로고침해 주세요.');});
       // The optional density layer must not hold the first interactive map behind its image.
       mapImage(DENSITY_TEXTURE_URL).then(image=>{if(disposed)return;densityTex.value.dispose();densityTex.value=rawTex(image);setDensityReady(true);}).catch(()=>{if(!disposed)setDensityError(true);});
       cleanupFn=()=>{window.removeEventListener('pointerup',endGhostDrag);sizeObserver.disconnect();cancelAnimationFrame(raf);controls.dispose();renderer.dispose();if(dom.parentNode)dom.parentNode.removeChild(dom);if(labelRef.current)labelRef.current.innerHTML='';};
@@ -1153,7 +1184,7 @@ export default function GlobeLab(){
         <label className="tg"><input type="checkbox" checked={trueSize} disabled={population||density} onChange={e=>setTrueSize(e.target.checked)} /><span>{T.trueSize}<button className="ts-info-btn" onClick={e=>{e.preventDefault();setTsInfo(v=>!v);}} title={T.tsTitle}>!</button></span></label>
         <div className="layer-toggle-row tg-sep">
           <label className="tg"><input type="checkbox" checked={climate} onChange={e=>setClimate(e.target.checked)} /><span aria-busy={climate&&overlayBusy}>{T.climate}<GeoLoadingSpinner busy={climate&&overlayBusy}/></span></label>
-          <label className="tg"><input type="checkbox" checked={terrain} onChange={e=>setTerrain(e.target.checked)} /><span aria-busy={terrain&&overlayBusy}>{T.terrain}<GeoLoadingSpinner busy={terrain&&overlayBusy}/></span></label>
+          <label className="tg"><input type="checkbox" checked={terrain} onChange={e=>setTerrain(e.target.checked)} /><span aria-busy={terrain&&(!gamePools||overlayBusy)}>{T.terrain}<GeoLoadingSpinner busy={terrain&&(!gamePools||overlayBusy)}/></span></label>
         </div>
         <div className="layer-toggle-row population-toggle-row"><label className="tg"><input type="checkbox" checked={population} disabled={!populationReady} onChange={e=>{setPopulation(e.target.checked);setPopulationCompare(false);setSel(null);if(e.target.checked){setTrueSize(false);setCountry(true);}}} /><span aria-busy={!populationReady&&!!status}>{EN?'World population':'세계의 인구'}<GeoLoadingSpinner busy={!populationReady&&!!status}/></span></label><label className="tg"><input type="checkbox" checked={density} disabled={!densityReady} onChange={e=>{setDensity(e.target.checked);if(e.target.checked){setTrueSize(false);setLegendCollapsed(false);}}}/><span aria-busy={!densityReady&&!densityError} title={densityError?'인구 밀도 자료를 불러오지 못했어요. 새로고침해 주세요.':undefined}>{EN?'Density':'인구 밀도'}<GeoLoadingSpinner busy={!densityReady&&!densityError}/></span></label></div>
 

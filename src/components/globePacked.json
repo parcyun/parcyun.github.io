@@ -1,9 +1,9 @@
 {
-  "/lab-data/world.json": "/lab-data/base/world-774ad1e8c9d1.bin",
+  "/lab-data/world.json": "/lab-data/base/world-e14e26ff1daf.bin",
   "/lab-data/oceans.json": "/lab-data/base/oceans-4897dadc8293.bin",
   "/lab-data/oceans-fill.json": "/lab-data/base/oceans-fill-1915bce2b519.bin",
   "/lab-data/geoweb-landforms.json": "/lab-data/base/geoweb-landforms-1c2c3398d1e2.bin",
-  "/lab-data/geoweb-population-cartogram.json": "/lab-data/base/geoweb-population-cartogram-7129db799479.bin",
+  "/lab-data/geoweb-population-cartogram.json": "/lab-data/base/geoweb-population-cartogram-5470a8e1ffdd.bin",
   "/lab-data/geoweb-population-density-regions.png": "/lab-data/base/geoweb-population-density-regions-57f4ad2529ae.webp",
   "/lab-data/geoweb-climate-1991-2020.png": "/lab-data/base/geoweb-climate-1991-2020-3462f27693c3.webp"
 }

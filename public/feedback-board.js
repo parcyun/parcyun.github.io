@@ -98,6 +98,7 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
       list.appendChild(empty);
       return;
     }
+    var voter = voterId();
     posts.forEach(function (post) {
       var item = document.createElement('article');
       item.className = 'ps-feedback-post';
@@ -128,12 +129,22 @@ function listen(target,type,fn,options){target.addEventListener(type,fn,options)
         like.setAttribute('aria-pressed', String(liked));
         like.textContent = (liked ? '공감함 ' : '공감 ') + Number(count || 0).toLocaleString('ko-KR');
       }
-      renderLike(post.liked === true, post.like_count);
+      // Keep confirmed reactions through stale list responses and page reloads.
+      var key = VOTER_KEY + ':' + voter + ':' + post.id;
+      var saved = null;
+      try { saved = localStorage.getItem(key); } catch (_) {}
+      var liked = saved === null ? post.liked === true : saved === '1';
+      if (saved !== null && post.liked === liked) {
+        try { localStorage.removeItem(key); } catch (_) {}
+      }
+      renderLike(liked, Math.max(Number(liked), Number(post.like_count)));
       like.addEventListener('click', function () {
         like.disabled = true;
-        rpc('toggle_feedback_like', { p_post_id: post.id, p_voter_id: voterId() })
+        rpc('toggle_feedback_like', { p_post_id: post.id, p_voter_id: voter })
           .then(function (result) {
-            renderLike(result.liked === true, result.like_count);
+            if (typeof result.liked !== 'boolean') throw new Error('Invalid reaction');
+            try { localStorage.setItem(key, result.liked ? '1' : '0'); } catch (_) {}
+            renderLike(result.liked, result.like_count);
           })
           .catch(function () { status.textContent = '공감 처리에 실패했습니다. 잠시 후 다시 시도해 주세요.'; })
           .finally(function () { like.disabled = false; });

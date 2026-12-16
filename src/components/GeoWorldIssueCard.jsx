@@ -29,7 +29,7 @@ export default function GeoWorldIssueCard({issue,onClose}){
 
   return <aside className="geo-issue-reader" aria-label={`${issue.title} 상세`}>
     <button ref={close} className="geo-issue-close" onClick={onClose} aria-label="문제 카드 닫기">×</button>
-    <div className="geo-issue-reader-scroll">
+    <div data-copy-panel="" className="geo-issue-reader-scroll">
       <div className="geo-issue-category">{issue.kind} 문제</div>
       <div className="geo-issue-location"><span>{issue.continent}</span><span>{issue.country}</span></div>
       <h1>{issue.title}</h1>

@@ -524,6 +524,9 @@ export default function GlobeLab(){
   useEffect(()=>{Object.assign(S.current,{view,country,dayNight,dnPlay,month,grat,eq,prime,dateline,step:Math.max(5,Math.min(90,+step||20))});},[view,country,dayNight,dnPlay,month,grat,eq,prime,dateline,step]); // 간격 5–90 클램프(원본과 동일)
   useEffect(()=>{api.current.goView&&api.current.goView(view);},[view]);
   useEffect(()=>{api.current.applyGrid&&api.current.applyGrid();},[grat,eq,prime,dateline,step]);
+  useEffect(()=>{
+    S.current.searchFocused=!!selectedCountry&&sel?.type==='country'&&sel.name===selectedCountry.boundaryName;
+  },[selectedCountry,sel]);
   useEffect(()=>{S.current.sel=sel;api.current.applySel&&api.current.applySel(sel);},[sel]);
   useEffect(()=>{if(api.current.onDN)api.current.onDN(dayNight);},[dayNight]);
   useEffect(()=>{S.current.sat=sat;if(api.current.applySat)api.current.applySat(sat);},[sat]);
@@ -577,7 +580,7 @@ export default function GlobeLab(){
       scene.background=new THREE.Color(0x04060B);
       const aspect=w/h;const camera=new THREE.OrthographicCamera(-aspect,aspect,1,-1,0.01,100);camera.position.set(0,0,10);camera.zoom=VIEW.flat.zoom;camera.updateProjectionMatrix();
       renderer=new THREE.WebGLRenderer({antialias:true,alpha:false});renderer.setClearColor(0x04060B,1);renderer.outputColorSpace=THREE.LinearSRGBColorSpace;renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(w,h);mount.appendChild(renderer.domElement);
-      controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=0.08;controls.enablePan=false;controls.screenSpacePanning=true;controls.zoomSpeed=2.4;
+      controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=0.08;controls.enablePan=false;controls.screenSpacePanning=true;controls.zoomSpeed=1.25;
 
       const sg=new THREE.BufferGeometry(),Ns=1100,spp=new Float32Array(Ns*3);
       for(let i=0;i<Ns;i++){const r=60+Math.random()*45,t=Math.acos(2*Math.random()-1),p=2*Math.PI*Math.random();spp[i*3]=r*Math.sin(t)*Math.cos(p);spp[i*3+1]=r*Math.cos(t);spp[i*3+2]=r*Math.sin(t)*Math.sin(p);}
@@ -740,14 +743,19 @@ export default function GlobeLab(){
       const centerLonRad=()=>U.lens.value>0.5?U.uLon0.value:(U.morph.value>0.5?controls.target.x/MS:globeCenter()[0]*D2R);
       const centerLatRad=()=>U.lens.value>0.5?U.uLat0.value:(U.morph.value>0.5?(2*Math.atan(Math.exp(controls.target.y/MS))-Math.PI/2):globeCenter()[1]*D2R); // #8 격자 라벨 배치용 뷰 중심 위도
       const onDN=(on)=>{if(on&&!u.dayNightOn.value)S.current.sunLon=R2D*centerLonRad()-90;}; // 새로 켤 때만 명암 경계선을 현재 뷰에 맞춘다.
-      const dolly=(f)=>{camera.zoom=THREE.MathUtils.clamp(camera.zoom/f,controls.minZoom,controls.maxZoom);camera.updateProjectionMatrix();controls.update();};
+      let zoomGoal=null;
+      const dolly=f=>{
+        if(!controls.enabled||!controls.enableZoom)return;
+        zoomGoal=THREE.MathUtils.clamp((zoomGoal??camera.zoom)/f,controls.minZoom,controls.maxZoom);
+      };
+      controls.addEventListener('start',()=>{zoomGoal=null;});
       // 평면 seam은 항상 화면 중심 대척점(WORLD_W/2 거리)에 파킹되지만, 그 가정은 "화면 반너비(월드단위) < WORLD_W/2"일 때만 성립.
       // 와이드 화면에서 zmin(0.64)까지 축소하면 aspect/zoom이 WORLD_W/2(=π·MS)를 넘어 seam이 좌우 가장자리로 들어와 보였음
       // (벡터 국경/채움 레이어는 텍스처 메쉬 같은 patch 이중화가 없어 그 지점에 얇은 틈으로 드러남). aspect에 맞춰 zmin 하한을 동적으로 올려 원천 차단.
       const flatSafeZmin=()=>{const w=mount.clientWidth,h=mount.clientHeight;if(!(w>0&&h>0))return VIEW.flat.zmin; // mount이 아직 0×0(초기 레이아웃 전)이면 aspect가 NaN → zoom NaN → 화면 blank. 폴백으로 기본 zmin 사용.
         return Math.max(VIEW.flat.zmin,(w/h)*1.08/(Math.PI*MS));};
       let tr=null,cloneFadeT=0,nuAnim=null; // nuAnim: 정북 고정 레벨링 애니메이션(#4)
-      const goView=(v)=>{nuAnim=null;const to=VIEW[v];
+      const goView=(v)=>{zoomGoal=null;nuAnim=null;const to=VIEW[v];
         // 현재 화면 상태로 소스 중심 경위도(rad) 산출 → 뷰 전환 후에도 같은 지점 유지(#5)
         const m=U.morph.value,l=U.lens.value; let clR,claR;
         const home=S.current.homeReq;S.current.homeReq=false;
@@ -924,10 +932,13 @@ export default function GlobeLab(){
       // 트랙패드 제스처(원본 v15): 핀치(ctrlKey wheel)=줌, 두 손가락 스크롤=이동/회전, 마우스 휠(가로0+큰 세로델타)=줌.
       // mount 캡처 단계에서 가로채 OrbitControls(canvas 리스너)보다 먼저 분기.
       mount.addEventListener('wheel',e=>{const st=S.current;
-        const isPinch=e.ctrlKey, isWheel=!isPinch&&e.deltaX===0&&Math.abs(e.deltaY)>=30;
-        if(isWheel)return;                                        // 마우스 휠 → OrbitControls 줌
+        const isPinch=e.ctrlKey, isWheel=!isPinch&&e.deltaX===0&&(e.deltaMode!==0||Math.abs(e.deltaY)>=30);
         e.preventDefault();e.stopPropagation();
-        if(isPinch){dolly(Math.exp(e.deltaY*0.01));return;}       // 핀치 줌
+        if(isWheel||isPinch){
+          const pixels=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?mount.clientHeight:1);
+          dolly(Math.exp(THREE.MathUtils.clamp(pixels*(isPinch?0.006:0.0009),-.16,.16)));
+          return;
+        }
         if(tr)return;                                             // 전환 중 무시
         if(st.view==='flat'){const wpp=2/(camera.zoom*mount.clientHeight);controls.target.x+=e.deltaX*wpp;camera.position.x+=e.deltaX*wpp;controls.target.y-=e.deltaY*wpp;camera.position.y-=e.deltaY*wpp;}
         else if(st.view==='lens'){const k=0.28*D2R;U.uLon0.value+=e.deltaX*k;U.uLat0.value=THREE.MathUtils.clamp(U.uLat0.value-e.deltaY*k,-1.45,1.45);}
@@ -961,12 +972,19 @@ export default function GlobeLab(){
       const issueMarkerFades=new WeakMap();
       let issueOffset=0,issueOffsetY=0;
       const loop=()=>{if(disposed)return;raf=requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),.1);if(document.hidden)return;const st=S.current;
+        if(zoomGoal!==null&&!tr){
+          const target=THREE.MathUtils.clamp(zoomGoal,controls.minZoom,controls.maxZoom);
+          const gap=Math.log(target/camera.zoom);
+          if(motionPreference.matches||Math.abs(gap)<.001){camera.zoom=target;zoomGoal=null;}
+          else camera.zoom*=Math.exp(gap*(1-Math.exp(-dt*24)));
+          camera.updateProjectionMatrix();
+        }
         const offsetTarget=st.issueSelected?(mount.clientWidth>760?.25:0):0,offsetTargetY=st.issueSelected&&mount.clientWidth<=760?.27:0,offsetEase=motionPreference.matches?1:1-Math.exp(-dt*7);issueOffset+=(offsetTarget-issueOffset)*offsetEase;issueOffsetY+=(offsetTargetY-issueOffsetY)*offsetEase;if(Math.abs(issueOffset-offsetTarget)<.0001)issueOffset=offsetTarget;if(Math.abs(issueOffsetY-offsetTargetY)<.0001)issueOffsetY=offsetTargetY;
         if(issueOffset>.0001||issueOffsetY>.0001)camera.setViewOffset(mount.clientWidth,mount.clientHeight,mount.clientWidth*issueOffset,mount.clientHeight*issueOffsetY,mount.clientWidth,mount.clientHeight);else if(camera.view?.enabled)camera.clearViewOffset();
         starBg.visible=U.morph.value<0.5&&U.lens.value<0.5;
         if(starBg.visible&&!reducedStars)starTime.value+=dt;
         u.sunLat.value=solarDeclDeg(st.month);
-        if((!st.game||!st.gameMode)&&!st.issueSelected&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
+        if((st.game?!st.gameMode:!st.searchFocused)&&!st.issueSelected&&st.view==='globe'&&!tr&&!ptrDown&&!motionPreference.matches&&!document.hidden)U.uRotY.value-=Math.min(dt,.1)*2*D2R;
         if(st.dayNight&&st.dnPlay&&!ptrDown&&(!tr||st.gameMode==='flag')){ // 국기 문제 전환 중에도 낮과 밤 재생을 이어간다.
           // 지구본도 이제 지구를 자전시키지 않고 sunLon만 이동 → 그림자가 표면에 붙어 함께 도는 게 아니라 표면 위를 따로 지나감(요청 #3).
           if(st.view==='lens')U.uLon0.value=((U.uLon0.value+dt*8*D2R+Math.PI*3)%(Math.PI*2))-Math.PI; // 렌즈=시선 자전(원본 유지)
@@ -1191,14 +1209,14 @@ export default function GlobeLab(){
               </button>)}
               {!searchBusy&&searchQuery.trim()&&!searchResults.length&&!selectedCountry&&<p>{T.noCountryResults}</p>}
             </div>
-            {selectedCountry && <div className="country-search-fact">
+            {selectedCountry && <div data-copy-panel="" className="country-search-fact">
               <div><img src={selectedCountry.flag} alt="" /><strong>{selectedCountry.name[lang]}</strong></div>
               <p><span>{T.capitalLabel}</span>{selectedCountry.capital[lang]}</p>
               <p><span>{T.populationLabel}</span>{T.approximate} {formatPopulation(population?(populationStats[selectedCountry.boundaryName]?.population??selectedCountry.population):selectedCountry.population,lang)} <small>({population?2023:selectedCountry.populationYear})</small></p>
             </div>}
           </div>
         </div>
-        {info && <div key={sel?.name||sel?.key} className={'info-card '+info.kind} style={{borderColor:info.color}}>
+        {info && <div data-copy-panel="" key={sel?.name||sel?.key} className={'info-card '+info.kind} style={{borderColor:info.color}}>
           <button type="button" className="geo-mobile-info-close" aria-label="정보 닫기" onClick={()=>setSel(null)}>×</button>
           <div className="ic-head">
             {info.kind==='country'

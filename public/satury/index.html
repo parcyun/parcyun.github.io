@@ -94,7 +94,7 @@ section>p{margin-top:32px;color:#a8b0c0}
  <div class="satury-main-column">
  <div class="satury-hero"><h1 class="satury-wordmark">satury</h1><p>표준국어대사전 · 방언 사전 검색</p></div>
  <form role="search"><input required aria-label="표준어 검색" placeholder="표준어 검색 · 예: 갈퀴" type="search" maxlength="40"><button>검색</button></form>
- <aside id="stdict-panel" class="stdict-panel" aria-label="표준국어대사전" hidden>
+ <aside data-copy-panel id="stdict-panel" class="stdict-panel" aria-label="표준국어대사전" hidden>
   <header class="stdict-header"><span class="stdict-eyebrow">국립국어원</span><h2>표준국어대사전</h2><button type="button" id="stdict-toggle" aria-expanded="false" aria-controls="stdict-list">표준국어대사전 · 뜻 보기 <span aria-hidden="true">⌄</span></button></header>
   <div id="stdict-list" class="stdict-scroll" aria-live="polite"></div>
   <div class="stdict-detail" id="stdict-detail" role="dialog" aria-modal="false" aria-labelledby="stdict-detail-title" hidden>
@@ -106,7 +106,7 @@ section>p{margin-top:32px;color:#a8b0c0}
  <div class="satury-examples">이런 말은 어때요? <button type="button" data-word="갈퀴">갈퀴</button><button type="button" data-word="옥수수">옥수수</button><button type="button" data-word="지렁이">지렁이</button></div>
  <div id="search-status" role="status"><span class="satury-spinner" aria-hidden="true"></span><span></span></div>
  <a class="stdict-mobile-link" href="#stdict-panel">표준국어대사전 뜻 보기 ↓</a>
- <section aria-label="지역별 방언 검색 결과"></section>
+ <section data-copy-panel aria-label="지역별 방언 검색 결과"></section>
  <p class="satury-source">국립국어원 표준국어대사전 · 우리말샘 자료<br><a href="/satury/about/">단어 뜻과 지역별 사투리 검색 안내</a></p>
  <noscript><p>방언을 검색하려면 JavaScript를 켜 주세요.</p></noscript>
  </div>
@@ -115,7 +115,7 @@ section>p{margin-top:32px;color:#a8b0c0}
 <script type="module" src="/satury/dictionary-panel.js?v=20261126-links"></script>
 <div data-ps-footer data-show-links="false" data-show-feedback="true" data-show-review="true" data-service-path="/satury/" data-site-url="https://parcyun.github.io/"></div>
 <script src="/service-context.js?v=20261030-motion-1" defer></script>
-<script src="/ps-footer.js?v=20261209-cloud-data-1" defer></script>
+<script src="/ps-footer.js?v=20261216-panels-1" defer></script>
 <script src="/share-widget.js?v=20261211-lazy-qr" defer></script>
 <script src="/visitor-counter.js?v=20261209-cloud-data-1" defer></script>
 <script type="module">

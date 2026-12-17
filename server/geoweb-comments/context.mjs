@@ -1,8 +1,5 @@
 const reviewMessage='이 글의 주제와 관련된 질문이나 생각을 적어 주세요.';
-const unrelatedPatterns=[
- /(?:친구|구독|팔로우|좋아요)\s*(?:추가|눌러|해\s*줘|구함)|(?:친추|맞팔|구독자\s*모집)/u,
- /(?:로블록스|마인크래프트|발로란트|브롤스타즈|게임\s*(?:공략|아이템|쿠폰)|(?:축구|야구)\s*(?:경기|선수|팀)|(?:점심|저녁)\s*메뉴|떡볶이|치킨\s*먹)/u
-];
+const solicitation=/(?:친구|구독|팔로우|좋아요)\s*(?:추가|눌러|해\s*줘|구함)|(?:친추|맞팔|구독자\s*모집)/u;
 const rejectionRules=[
  ['다른 사람을 비하하거나 공격하는 표현을 빼고 다시 작성해 주세요.',
   /깝치지\s*마|못생겼|못생김|무식하(?:네|다|구나)|한심하(?:네|다|구나)|저능아|역겹(?:다|네)|인간\s*쓰레기|참교육\s*(?:시켜|당해)|(?:저|그)\s*(?:놈|새끼)들?/u],
@@ -13,22 +10,52 @@ const rejectionRules=[
  ['도발이나 장난 대신 기사에 대한 질문이나 생각을 적어 주세요.',
   /^(?:어쩔\s*티비|저쩔\s*티비|응\s*아니야|약\s*오르지|관심\s*줘|낚였지|화났쥬|노답|개노답|최악|망해라|하하(?:하)*|히히(?:히)*|낄낄(?:낄)*|야르(?:렁)*|사골국)(?:[\p{P}\p{S}\sᄀ-ᇿㄱ-ㅣ]*)$|(?:^|\s)(?:발끈했쥬|긁혔쥬|화나면\s*댓글|반박시\s*니말이\s*맞음)(?:$|[\s\p{P}])/u]
 ];
-const generalWords=new Set(['생각','문제','방법','우리','함께','사람','정말','좋겠','어떻','무엇','이것','기사','보면','읽었']);
+const foodAside=[
+ /맛있|맛나겠|맛있겠|맛나겠다|맜있|맜잇|마싯|먹고\s*싶|먹어\s*보고\s*싶|먹어\s*보자|먹어\s*야지|해\s*먹|먹으면|잡아\s*먹|냠냠|꿀맛/u,
+ /(?:초밥|회|김밥|참치\s*캔|통조림|대뱃살|스테이크|고추\s*참치|요리|구이|튀김).{0,18}(?:만들|해\s*먹|먹자|먹어|맛|비싸|저렴|최고|짱|이다|이네|이지)|(?:참치|참다랑어)\s*(?:는|하면)\s*캔/u,
+ /^(?:고추\s*)?(?:참치\s*(?:초밥|회|대뱃살|캔|통조림)|고추\s*참치|초밥|회덮밥|참치마요|고기다|대뱃살|캐비어)[\s\p{P}\p{S}ᄀ-ᇿㄱ-ㅣ]*$/u
+];
+const learningSignal=/안타깝|불쌍|안됐|속상|슬프|슬퍼|걱정|무섭|힘들|위험|놀랍|충격|피해|고통|부족|어렵|문제|심각|중요|다행|필요|원인|영향|때문|결과|줄어|늘어|사라|달라|이어|커지|나빠|좋아지|망가|흔들|돌아오|알게|몰랐|생각했|있다니|있구나|있네|길다|길구나|많구나|안되겠|안돼겠|좋겟|아껴|존중|왜|어떻게|어떤|어떨|나요|인가요|있을까|할까|될까|까요|늘면|할\s*수\s*있|궁금|하고\s*싶|보고\s*싶|주고\s*싶|좋겠|해야|하면|하자|합시다|지키|지켜|보호|지원|도움|돕|기부|나누|아끼|줄이|줄여|막아|막는|고르|예방|회복|개선|협력|참여|바꾸|멈추|규제|관리|정해/u;
+const simpleEmpathy=/^(?:(?:정말|너무|많이|얼마나|진짜|참|어머|아이고|어떡해)[\s,.!?]*)*(?:마음이\s*아파(?:요)?|(?:안타(?:깝|갑)(?:다|네요)|안타까워(?:요)?)|불쌍(?:하다|해(?:요)?|하네요)|(?:슬프다|슬퍼요|슬프네요)|속상(?:하다|해(?:요)?)|힘들겠(?:다|어요|네요)|(?:무섭다|무서워요)|걱정(?:된다|돼요|되네요)|어떡해(?:요)?|다행이(?:다|에요|예요))[\s\p{P}\p{S}ᄀ-ᇿㄱ-ㅣ]*$/u;
+const issueVocabulary=[
+ /[가-힣]+강(?:은|이|을|가|에서|\s|$)|나일강|강물|하천|강\s*(?:하나|상류|하류|길이|주변)/u,
+ /물\s*(?:부족|오염|공급|절약)|식수|깨끗한\s*물|마실\s*물|수질|물을\s*(?:아끼|보내|나누|마시)|물\s*절약/u,
+ /먹을\s*것|먹거리|식량|식사|음식|굶주|영양|배고픈|배고파|끼니/u,
+ /도움|돕|기부|구호|지원|나눔|나누어\s*주|나누자|보내\s*주|주민을\s*위해/u,
+ /전쟁|내전|휴전|평화|분쟁|총격|무력|전투/u,
+ /피란|피난|난민|이주민|집을\s*떠|고향(?:에|으로)\s*돌아/u,
+ /가뭄|홍수|태풍|사이클론|산불|기후\s*(?:재난|위기|변화)|온난화|폭염/u,
+ /멸종|개체\s*수|남획|어획|포획|어업|물고기를\s*잡|잡는\s*(?:양|일)|철갑상어|참다랑어|참치|잡은\s*물고기/u,
+ /병원|치료|보건|의료|의약|환자|감염병|건강/u,
+ /쓰레기|플라스틱|비닐|일회용|폐기물|재활용/u,
+ /숲|삼림|나무|산림|벌목|산불|서식지/u,
+ /배움|교육|학교|수업|학습|교실/u,
+ /인권|권리|존중|차별|보호받|안전|억압/u,
+ /전기|에너지|발전소|배터리|연료|난방/u
+];
+const genericStems=new Set(['생각','문제','방법','우리','함께','사람','정말','좋겠','어떻','무엇','이것','기사','보면','읽었','너무','많이','여러','나라','같이','있는','있어','있었','있다','해야','하고','하는','하며','하자','해요','해도','할까','하면','같아','필요','어떤','오늘','정도','때문','중요','높아','낮아','그래','이런','저런','느꼈','대해','만큼','보다','까지','통해','되고','됐어','모두','따라','모습','상황','살펴','이어','되어','지켜','보호','늘어','줄어','돕고','좋아','크게','먹는','먹을','먹어','잡는','잡아']);
 const normalize=value=>String(value??'').normalize('NFKC').replace(/\p{Cf}/gu,'').trim().toLowerCase();
 const words=value=>normalize(value).match(/[가-힣]{2,}|[a-z]{3,}/gu)||[];
+const stems=value=>new Set(words(value).map(word=>/^[가-힣]+$/u.test(word)?word.slice(0,2):word).filter(word=>!genericStems.has(word)));
 
 export function validateIssueContext(value,article){
  const text=normalize(value);
  if(!text)return '';
  const rejection=rejectionRules.find(([,pattern])=>pattern.test(text));
  if(rejection)return rejection[0];
- if(/^[ㄱ-ㅎㅏ-ㅣᄀ-ᇿ\p{P}\p{S}\p{N}\s]+$/u.test(text))return reviewMessage;
- if(!unrelatedPatterns.some(pattern=>pattern.test(text)))return '';
- const references=[article?.country,article?.title,article?.summary].flatMap(words);
- const input=words(text);
- const sharesTopic=references.some(word=>{
-  const stem=word.slice(0,/^[가-힣]+$/u.test(word)?2:word.length);
-  return !generalWords.has(stem)&&input.some(term=>term.startsWith(stem));
- });
- return sharesTopic?'':reviewMessage;
+ const articleText=[article?.title,article?.summary,article?.country].filter(Boolean).join(' ');
+ if(!articleText)return reviewMessage;
+ if(simpleEmpathy.test(text))return '';
+ const articleStems=stems(articleText);
+ if(/(?:^|[\s,.])(?:그냥\s*)?집\s*(?:에\s*)?가고\s*싶(?:어요|다|어)(?:[\p{P}\p{S}\sᄀ-ᇿㄱ-ㅣ]*)$/u.test(text))return reviewMessage;
+ const onTopic=[...stems(text)].some(stem=>articleStems.has(stem))||
+  issueVocabulary.some(pattern=>pattern.test(text)&&pattern.test(articleText));
+ const learning=learningSignal.test(text);
+ const groundedReaction=/(?:이런|저런|이렇게|저렇게|이\s*나라|그\s*나라|우리나라|지구촌|전세계|이\s*글|이\s*기사)/u.test(text)&&
+  /안타(?:깝|갑|까)|슬프|슬퍼|걱정|무섭|힘들|위험|놀랍|문제가\s*많|(?:되지|일어나지)\s*않으면/u.test(text);
+ const foodOnly=foodAside.some(pattern=>pattern.test(text))&&
+  !/(?:남획|멸종|개체\s*수|어획량|자원\s*(?:감소|고갈)|식량\s*(?:부족|위기)|굶주|영양\s*(?:부족|치료)|음식\s*낭비|(?:먹는|소비하는)\s*(?:양|횟수)|(?:덜|그만)\s*먹|먹지\s*말|(?:너무|많이|마구|덜).{0,8}잡|잡는\s*(?:양|수)|보호|지키|지켜|기부|나누|줄이|줄여)/u.test(text);
+ if(foodOnly)return '맛이나 먹는 이야기에서 한 걸음 더 나아가, 기사 속 문제나 우리가 할 수 있는 일을 적어 주세요.';
+ if(solicitation.test(text))return reviewMessage;
+ return (onTopic&&learning)||groundedReaction?'':reviewMessage;
 }

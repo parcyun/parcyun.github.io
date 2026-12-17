@@ -27,5 +27,33 @@ test('strict context rules catch attacks, personal details, advertising and bait
   '병원 얘기 그만하고 깝치지 마','이름은 김예시','14년생 박예시입니다',
   '구매 문의 주세요','할인 코드 있어요','관심 줘','하하하ㅋㅋ','저 병원 직원 무식하네'
  ])assert.ok(validateIssueContext(text,article),text);
- for(const text of ['병원 지원을 끊은 정책에는 반대해요.','의료 지원이 부족해 안타까워요.','친구와 병원 지원 활동에 참여하고 싶어요.','김치를 기부하고 싶어요.'])assert.equal(validateIssueContext(text,article),'',text);
+ for(const text of ['병원 지원을 끊은 정책에는 반대해요.','의료 지원이 부족해 안타까워요.','친구와 병원 지원 활동에 참여하고 싶어요.','의료 물품을 기부하고 싶어요.'])assert.equal(validateIssueContext(text,article),'',text);
+});
+
+test('comments need a learning contribution even when they mention the article subject',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {validateIssueContext}=await import('../server/geoweb-comments/context.mjs');
+ const articles=JSON.parse(readFileSync(new URL('../server/geoweb-comments/article-context.json',import.meta.url),'utf8'));
+ const tuna=articles['ao-2026-jp-shared-tuna'];
+ for(const text of [
+  '참다랑어를 초밥으로 만들면 맛있는데,,','참치대뱃살 초밥 급내게 비싸','고추참치',
+  '맛있겠다','초밥이다람주이이이','근데 참치는 캔이지','냠냠','나도 먹고싶다'
+ ])assert.match(validateIssueContext(text,tuna),/맛이나 먹는 이야기/,text);
+ for(const text of [
+  '참다랑어가 불쌍하다.','맛있어도 참다랑어가 줄어들지 않게 덜 먹을래요.',
+  '참치 초밥을 자주 먹는데, 잡는 양은 어느 나라들이 함께 정하나요?',
+  '초밥 소비가 늘면 남획이 심해질까요?','남획을 막는 참치 통조림을 고르고 싶어요.'
+ ])assert.equal(validateIssueContext(text,tuna),'',text);
+ assert.match(validateIssueContext('돌고래는 고기다 매우 맛있겠다',articles['ao-2026-cn-yangtze']),/맛이나 먹는 이야기/);
+ const hunger=articles['am-ng-hunger-warning'];
+ assert.equal(validateIssueContext('굶주린 아이들에게 필요한 음식을 만들어 나누고 싶어요.',hunger),'');
+ assert.ok(validateIssueContext('아무튼 바나나 우유나 먹고 싶다',hunger));
+ assert.equal(validateIssueContext('우리는 배부르게 먹는데 굶주린 아이들이 안타깝다.',hunger),'');
+ assert.equal(validateIssueContext('음식을 나누자',hunger),'');
+ assert.equal(validateIssueContext('우리나라도 저렇게 되지 않으면 좋겠다.',hunger),'');
+ assert.equal(validateIssueContext('강 하나에 나라 11개가 붙어있다니 진짜 길다.',articles['am-eg-nile-cooperation']),'');
+ const wildfire=articles['ea-2026-usa-wildfire-landscape'];
+ assert.ok(validateIssueContext('산불 기사 보다가 집에 가고 싶다',wildfire));
+ assert.equal(validateIssueContext('산불 위험을 줄이려면 집 근처의 풀을 어떻게 관리해야 하나요?',wildfire),'');
+
 });

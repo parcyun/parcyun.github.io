@@ -55,8 +55,19 @@ http.createServer(async(req,res)=>{try{
   return json(res,200,dismiss?{reviewDismissed:true}:{deleted:true});
  }
  if(match[2]){if(typeof input.active!=='boolean')return json(res,400,{error:'좋아요 상태를 확인해 주세요.'});return json(res,200,await store.like(issue,match[2],req.headers['x-visitor-token'],input.active));}
- const token=req.headers.authorization?.replace(/^Bearer /,'');if(!token)return json(res,401,{error:'로그인하거나 브라우저 프로필을 만들어 주세요.'});let decoded;try{decoded=await auth.verifyIdToken(token);}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
- if(typeof input.text!=='string')return json(res,400,{error:'댓글을 확인해 주세요.'});const text=String(input.text||'').normalize('NFKC').trim(),error=validateIssueComment(text);if(error)return json(res,400,{error});const contextError=validateIssueContext(text,articleContext[issue]);if(contextError)return json(res,422,{error:contextError});if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))return json(res,400,{error:'등록 요청을 다시 보내 주세요.'});if(preview){
+ const token=req.headers.authorization?.replace(/^Bearer /,'');
+ if(!token)return json(res,401,{error:'로그인하거나 브라우저 프로필을 만들어 주세요.'});
+ if(typeof input.text!=='string')return json(res,400,{error:'댓글을 확인해 주세요.'});
+ const text=input.text.normalize('NFKC').trim();
+ const error=validateIssueComment(text);
+ if(error)return json(res,400,{error});
+ const contextError=validateIssueContext(text,articleContext[issue]);
+ if(contextError)return json(res,422,{error:contextError});
+ if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))return json(res,400,{error:'등록 요청을 다시 보내 주세요.'});
+ let decoded;
+ try{decoded=await auth.verifyIdToken(token);}
+ catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
+ if(preview){
   const identity=commentIdentity(decoded,input.identity||{});
   let comment=previewRows.find(row=>row.issue===issue&&row.id===input.requestId);
   if(!comment){

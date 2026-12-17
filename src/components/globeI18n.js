@@ -4,7 +4,7 @@ export const STR = {
   ko: {
     title:'세계 지도', subtitle:'6대륙 5대양', kicker:'World Map · Interactive · v1.3.4',
     gridTitle:'격자', grat:'위경도 격자', equator:'적도', prime:'본초자오선', dateline:'날짜변경선',
-    interval:'간격', pickCountry:'국가 선택', trueSize:'실제 크기 비교', flatOnly:'평면 전용',
+    interval:'간격', pickCountry:'국가 선택', trueSize:'실제 크기 비교', moveComparison:'비교 도형 이동', flatOnly:'평면 전용',
     sat:'위성 사진', dayNight:'낮과 밤', climate:'세계의 기후', climateLegend:'기후대 범례', climateSimplified:'1991–2020 자료를 초등 학습용 6개 범주로 재분류했어요.', climateSource:'자료 보기', terrain:'세계의 지형', terrainLegend:'지형 범례 · 여러 범주를 함께 볼 수 있어요', terrainSimplified:'주요 강은 흐르는 길만, 나머지는 대표 영역을 70% 투명도로 표시해요.', terrainSource:'자료 보기', langLabel:'언어', earth:'구글 어스 바로가기',
     share:'쌤 동료에게 공유하기', shareCopied:'링크가 복사되었습니다 · 동료에게 붙여넣어 공유하세요',
     flat:'평면', lens:'Focus Lens', globe:'지구본',
@@ -26,7 +26,7 @@ export const STR = {
     // 실제 크기 비교 팝업
     tsTitle:'실제 크기 비교',
     tsP1:'메르카토르 도법은 위도가 높을수록 나라를 실제보다 크게 부풀립니다(그린란드가 아프리카만큼 커 보이는 이유예요).',
-    tsP2pre:'사용법', tsP2:' — 국가(또는 대륙)를 선택하고 복사본을 드래그해 비교하세요. 평면·지구본·어안뷰에서 실제 크기를 유지하며 이동합니다. 복사본을 잡으면 복사본만, 바깥 지도를 잡으면 지도만 움직입니다.',
+    tsP2pre:'사용법', tsP2:' — 국가(또는 대륙)를 선택하고 복사본을 드래그해 비교하세요. 평면·지구본·어안뷰에서 실제 크기를 유지하며 이동합니다. 지구본에서는 ‘비교 도형 이동’을 켜면 복사본을 끌 수 있어요. 끄면 복사본 위에서도 지구본이 회전합니다.',
     close:'닫기',
     // 푸터/커피
     coffee:'커피 사주기', dashboard:'업무 대시보드', designedBy:'Designed by',
@@ -43,7 +43,7 @@ export const STR = {
   en: {
     title:'World Map', subtitle:'6 Continents · 5 Oceans', kicker:'World Map · Interactive · v1.3.4',
     gridTitle:'Grid', grat:'Graticule', equator:'Equator', prime:'Prime Meridian', dateline:'Date Line',
-    interval:'Interval', pickCountry:'Select country', trueSize:'True size', flatOnly:'Flat only',
+    interval:'Interval', pickCountry:'Select country', trueSize:'True size', moveComparison:'Move comparison shape', flatOnly:'Flat only',
     sat:'Satellite', dayNight:'Day & Night', climate:'World climates', climateLegend:'Climate legend', climateSimplified:'1991–2020 data regrouped into six elementary-level zones.', climateSource:'Sources', terrain:'World landforms', terrainLegend:'Landform legend · choose more than one', terrainSimplified:'Rivers use only their flow paths; other features use representative areas at 70% opacity.', terrainSource:'Sources', langLabel:'Language', earth:'Open Google Earth',
     share:'Share with colleagues', shareCopied:'Link copied · paste it to share with colleagues',
     flat:'Flat', lens:'Focus Lens', globe:'Globe',
@@ -62,7 +62,7 @@ export const STR = {
     hintGlobe:'Drag to rotate · wheel to zoom · click a continent',
     tsTitle:'True size comparison',
     tsP1:'The Mercator projection inflates countries the farther they are from the equator (that\'s why Greenland looks as big as Africa).',
-    tsP2pre:'How to', tsP2:' — select a country (or continent), then drag its copy to compare real sizes in flat, globe, or lens view. Drag the copy to move it; drag outside it to move the map.',
+    tsP2pre:'How to', tsP2:' — select a country (or continent), then drag its copy to compare real sizes in flat, globe, or lens view. In globe view, turn on Move comparison shape to drag the copy. Turn it off to rotate the globe from anywhere.',
     close:'Close',
     coffee:'Buy a coffee', dashboard:'Work dashboard', designedBy:'Designed by',
     coffeeTitle:'Buy the developer a coffee', coffeeSub:'Scan the QR to support. Thank you!',

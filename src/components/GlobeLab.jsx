@@ -462,6 +462,7 @@ export default function GlobeLab(){
   const [terrainLayers,setTerrainLayers]=useState(()=>({...EMPTY_LANDFORM_SELECTION}));
   const [satBusy,setSatBusy]=useState(null); // {pct,label} 위성 타일 로딩 진행 or null
   const [trueSize,setTrueSize]=useState(false); // 실제 크기 비교(모든 뷰)
+  const [moveComparison,setMoveComparison]=useState(false);
   const [tsInfo,setTsInfo]=useState(false); // 실제 크기 비교 설명 팝업
   const [panels,setPanels]=useState({tools:'tl',legend:'tr'}); // #6 기본: 도구=좌상, 대륙/대양=우상 · #5 드래그로 이동/스냅
   const [toolsCollapsed,setToolsCollapsed]=useState(()=>typeof window!=='undefined'&&window.matchMedia('(max-width:760px)').matches); // 도구 상자 접힘
@@ -535,15 +536,17 @@ export default function GlobeLab(){
   useEffect(()=>{S.current.density=density;if(api.current.applySel)api.current.applySel(S.current.sel);},[density]);
   useEffect(()=>{S.current.population=population;S.current.populationCompare=populationCompare;},[population,populationCompare]);
   useEffect(()=>{S.current.terrain=terrain;S.current.terrainLayers=terrainLayers;if(api.current.applySel){setOverlayBusy(true);api.current.applySel(S.current.sel);}},[terrain,terrainLayers]);
+  useEffect(()=>{S.current.moveComparison=trueSize&&moveComparison;},[trueSize,moveComparison]);
+  useEffect(()=>{if(!trueSize)setMoveComparison(false);},[trueSize]);
   useEffect(()=>{S.current.trueSize=trueSize;if(api.current.refreshTrueSize)api.current.refreshTrueSize();},[trueSize,sel,view]);
   useEffect(()=>{S.current.northUp=issuesEnabled||northUp;if(api.current.applyNorthUp)api.current.applyNorthUp(issuesEnabled||northUp);},[northUp,view,issuesEnabled]);
   useEffect(()=>{S.current.lang=lang;if(api.current.setMapLang)api.current.setMapLang(lang);},[lang]); // #3 지도 라벨 언어 동기화
   useEffect(()=>{
-    if(!searchQuery.trim()){setSearchBusy(false);setSearchResults([]);return;}
+    if(selectedCountry||!searchQuery.trim()){setSearchBusy(false);setSearchResults([]);return;}
     setSearchBusy(true);
     const timer=setTimeout(()=>{setSearchResults(searchCountryMatches(searchQuery, lang));setSearchBusy(false);},180);
     return()=>clearTimeout(timer);
-  },[searchQuery,lang]);
+  },[searchQuery,lang,selectedCountry]);
   useEffect(()=>{
     const onKey=(event)=>{if(event.key === 'Escape'){setSystemPopover(null);setSearchResults([]);}};
     window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey);
@@ -568,7 +571,11 @@ export default function GlobeLab(){
     setSelectedCountry(nextCountry);setSearchQuery(nextCountry.name[lang]);setSearchResults([]);setCountry(true);setSystemPopover(null);
     const key={Asia:'asia',Europe:'europe',Africa:'africa',Oceania:'oceania','North America':'na','South America':'sa'}[nextCountry.continent];
     setSel({type:'country',name:nextCountry.boundaryName,key});
-    api.current.focusCountry(nextCountry);
+    if(api.current.focusCountry)api.current.focusCountry(nextCountry);
+    else {
+      const [lon,lat]=nextCountry.coordinates;
+      S.current.focusReq={lon,lat};
+    }
   }
 
   useEffect(()=>{
@@ -760,8 +767,14 @@ export default function GlobeLab(){
       // (벡터 국경/채움 레이어는 텍스처 메쉬 같은 patch 이중화가 없어 그 지점에 얇은 틈으로 드러남). aspect에 맞춰 zmin 하한을 동적으로 올려 원천 차단.
       const flatSafeZmin=()=>{const w=mount.clientWidth,h=mount.clientHeight;if(!(w>0&&h>0))return VIEW.flat.zmin; // mount이 아직 0×0(초기 레이아웃 전)이면 aspect가 NaN → zoom NaN → 화면 blank. 폴백으로 기본 zmin 사용.
         return Math.max(VIEW.flat.zmin,(w/h)*1.08/(Math.PI*MS));};
+      const clearOrbitInertia=()=>{
+        const position=camera.position.clone(),target=controls.target.clone(),damping=controls.enableDamping;
+        controls.enableDamping=false;controls.update();
+        camera.position.copy(position);controls.target.copy(target);
+        controls.enableDamping=damping;controls.update();
+      };
       let tr=null,cloneFadeT=0,nuAnim=null; // nuAnim: 정북 고정 레벨링 애니메이션(#4)
-      const goView=(v)=>{zoomGoal=null;nuAnim=null;const to=VIEW[v];
+      const goView=(v)=>{zoomGoal=null;nuAnim=null;clearOrbitInertia();const to=VIEW[v];
         // 현재 화면 상태로 소스 중심 경위도(rad) 산출 → 뷰 전환 후에도 같은 지점 유지(#5)
         const m=U.morph.value,l=U.lens.value; let clR,claR;
         const home=S.current.homeReq;S.current.homeReq=false;
@@ -812,7 +825,7 @@ export default function GlobeLab(){
           const shift=(S.current.gameMode==='nature' ? -.48 : .48)*(mount.clientWidth/mount.clientHeight)/toZoomv;
           toTgt.x=shift;toPos.x=shift;
         }
-        tr={t:0,dur:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? .01 : 0.72,v,from:{morph:U.morph.value,lens:U.lens.value,rotY:fromRotY,rotX:fromRotX,lon0:fromLon0,lat0:fromLat0,lonC:fromLonC,zoom:camera.zoom,pos:camera.position.clone(),tgt:controls.target.clone()},
+        tr={interruptible:!!focus&&!S.current.game&&!S.current.issueSelected&&m===to.morph&&l===to.lens,t:0,dur:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? .01 : 0.72,v,from:{morph:U.morph.value,lens:U.lens.value,rotY:fromRotY,rotX:fromRotX,lon0:fromLon0,lat0:fromLat0,lonC:fromLonC,zoom:camera.zoom,pos:camera.position.clone(),tgt:controls.target.clone()},
           to:{morph:to.morph,lens:to.lens,rotY:toRotY,rotX:toRotXv,lon0:toLon0,lat0:toLat0,lonC:toLonC,zoom:toZoomv,pos:toPos,tgt:toTgt}};controls.enabled=false;}; // uLonC를 fromLonC→toLonC 최단호로 애니메이션(seam이 카메라 반대편을 따라 이동), patch가 매 프레임 동기화되어 항상 안 보임
       const settleView=(v)=>{const p=VIEW[v];controls.enabled=true;controls.enableRotate=p.rotate;controls.enablePan=p.pan;controls.minZoom=v==='flat'?flatSafeZmin():p.zmin;controls.maxZoom=p.zmax;
         if(v==='globe'){controls.mouseButtons={LEFT:THREE.MOUSE.ROTATE,MIDDLE:THREE.MOUSE.DOLLY,RIGHT:THREE.MOUSE.PAN};controls.touches={ONE:THREE.TOUCH.ROTATE,TWO:THREE.TOUCH.DOLLY_ROTATE};}
@@ -844,11 +857,11 @@ export default function GlobeLab(){
         const r=await buildSatelliteTexture(4,(d,t)=>setSatBusy({pct:Math.round(d/t*100),label:'위성 사진 불러오는 중…'}),()=>disposed);
         setSatBusy(null); if(!r||disposed)return; satBaseTex=r.tex;satTexU.value=satBaseTex;satReady=true; };
       // ===== 실제 크기 비교(#5) =====
-      let tsShape=null,tsGhost=null,tsFillGeo=null,tsLineGeos=[],tsDragging=false,tsCenter=null,tsDragOffset=[0,0],tsFade=0;
+      let tsShape=null,tsGhost=null,tsFillGeo=null,tsLineGeos=[],tsPointer=null,tsCenter=null,tsDragOffset=[0,0],tsFade=0;
       const retiredGhosts=[];
       const disposeGhost=group=>{scene.remove(group);group.traverse(object=>{object.geometry?.dispose();object.material?.dispose();});};
       const ghostOpacity=(group,alpha)=>group.traverse(object=>{if(object.material){object.userData.baseOpacity??=object.material.opacity;object.material.opacity=object.userData.baseOpacity*alpha;}});
-      const removeGhost=()=>{if(tsGhost){if(motionPreference.matches)disposeGhost(tsGhost);else retiredGhosts.push({group:tsGhost,alpha:tsFade,view:tsGhost.userData.view});}tsGhost=null;tsShape=null;tsLineGeos=[];tsFillGeo=null;tsDragging=false;if(controls){controls.enablePan=VIEW[S.current.view].pan;controls.enableRotate=VIEW[S.current.view].rotate;}};
+      const removeGhost=()=>{if(tsGhost){if(motionPreference.matches)disposeGhost(tsGhost);else retiredGhosts.push({group:tsGhost,alpha:tsFade,view:tsGhost.userData.view});}tsGhost=null;tsShape=null;tsLineGeos=[];tsFillGeo=null;tsPointer=null;};
       const updateGhost=(wx,wy)=>{ if(!tsShape||!tsGhost)return;
         tsCenter=[wx,wy];
         const spherical=S.current.view!=='flat';
@@ -865,7 +878,7 @@ export default function GlobeLab(){
         tsFillGeo=new THREE.BufferGeometry();tsFillGeo.setAttribute('position',new THREE.Float32BufferAttribute(new Float32Array(sh.fill.length/2*3),3));
         const fillMesh=new THREE.Mesh(tsFillGeo,new THREE.MeshBasicMaterial({color:0xFFB11A,transparent:true,opacity:0.34,depthTest:S.current.view==='globe',depthWrite:false,side:THREE.DoubleSide}));fillMesh.frustumCulled=false;fillMesh.renderOrder=5;grp.add(fillMesh);
         tsLineGeos=[];for(const seg of sh.outlines){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(new Float32Array(seg.length/2*3),3));tsLineGeos.push(g);const lm=new THREE.LineSegments(g,new THREE.LineBasicMaterial({color:0xFFB11A,transparent:true,opacity:0.95,depthTest:S.current.view==='globe',depthWrite:false}));lm.frustumCulled=false;lm.renderOrder=6;grp.add(lm);}
-        scene.add(grp);grp.userData.view=S.current.view;tsGhost=grp;tsFade=motionPreference.matches?1:0;ghostOpacity(grp,tsFade); updateGhost(sh.x0,sh.y0); }; // 처음엔 원위치(원래 나라 위에 겹침); 팬 비활성화(드래그=고스트 이동)
+        scene.add(grp);grp.userData.view=S.current.view;tsGhost=grp;tsFade=motionPreference.matches?1:0;ghostOpacity(grp,tsFade); updateGhost(sh.x0,sh.y0); }; // 처음에는 원래 국가 위치에 비교 도형을 겹친다.
       const refreshTrueSize=()=>{ if(!S.current.trueSize){removeGhost();return;}
         const sel=S.current.sel; if(!sel){removeGhost();return;}
         let feats=null;
@@ -873,8 +886,6 @@ export default function GlobeLab(){
         else if(sel.type==='continent')feats=world.features.filter(f=>f.properties.c===sel.key);
         if(feats&&feats.length)buildGhost(feats); else removeGhost(); };
       api.current={captureView:()=>({lon:centerLonRad()*R2D,lat:centerLatRad()*R2D,zoom:camera.zoom}),applyGrid,applySel,onDN,dolly,goView,applySat,refreshTrueSize,applyNorthUp,
-        tsDrag:{begin:()=>{if(tsGhost&&S.current.trueSize){tsDragging=true;return true;}return false;},
-          move:(wx,wy)=>{if(tsDragging)updateGhost(wx,wy);},end:()=>{tsDragging=false;},active:()=>tsDragging},
         pickContinent:(k)=>setSel(sameSel(S.current.sel,{type:'continent',key:k})?null:{type:'continent',key:k}),
         pickOcean:(k)=>setSel(sameSel(S.current.sel,{type:'ocean',key:k})?null:{type:'ocean',key:k}),
         focusCountry:(nextCountry)=>{const feature=renderWorld.features.find(f=>f.properties.n===nextCountry.boundaryName);const coords=feature&&S.current.population&&!S.current.populationCompare?geoCentroid(populationFeature(feature)):nextCountry.coordinates;S.current.focusReq={lon:coords[0],lat:coords[1]};goView(S.current.view);}};
@@ -926,21 +937,31 @@ export default function GlobeLab(){
         const lat=rho<1e-6?la0:Math.asin(THREE.MathUtils.clamp(cc*Math.sin(la0)+hit.y*sc*Math.cos(la0)/rho,-1,1));
         const lon=rho<1e-6?lo0:lo0+Math.atan2(hit.x*sc,rho*Math.cos(la0)*cc-hit.y*Math.sin(la0)*sc);
         return {x:lon*MS,y:tsMercY(lat*R2D)};};
-      dom.addEventListener('pointerdown',e=>{downXY=[e.clientX,e.clientY];ptrDown=true;
-        if(tsGhost&&S.current.trueSize&&(e.buttons&1)){
+      dom.addEventListener('pointerdown',e=>{
+        if(tsPointer!==null){e.stopImmediatePropagation();return;}
+        if(tr?.interruptible&&e.isPrimary&&e.button===0){
+          const v=tr.v;tr=null;settleView(v);
+        }
+        downXY=[e.clientX,e.clientY];ptrDown=true;
+        if(!tr&&tsGhost&&S.current.trueSize&&(S.current.view!=='globe'||S.current.moveComparison)&&e.isPrimary&&e.button===0){
           ghostHit(e);ray.params.Line.threshold=0.008;
           const hit=ray.intersectObjects(tsGhost.children,false)[0];
           const front=S.current.view!=='globe'||(hit&&hit.point.dot(camera.position.clone().sub(hit.point))>0);
-          if(hit&&front){const anchor=ghostHit(e);tsDragOffset=anchor?[tsCenter[0]-anchor.x,tsCenter[1]-anchor.y]:[0,0];tsDragging=true;const damping=controls.enableDamping;controls.enableDamping=false;controls.update();controls.enableDamping=damping;controls.enabled=false;dom.setPointerCapture(e.pointerId);e.stopImmediatePropagation();return;}
+          if(hit&&front){const anchor=ghostHit(e);tsDragOffset=anchor?[tsCenter[0]-anchor.x,tsCenter[1]-anchor.y]:[0,0];tsPointer=e.pointerId;downXY=null;clearOrbitInertia();dom.setPointerCapture(e.pointerId);e.stopImmediatePropagation();return;}
         }
-        if(S.current.view==='lens')dragLens=[e.clientX,e.clientY];},{capture:true}); // #5: 실제크기 고스트 드래그(팬은 refreshTrueSize에서 비활성화됨)
+        if(S.current.view==='lens')dragLens=[e.clientX,e.clientY];},{capture:true});
       dom.addEventListener('pointermove',e=>{
-        if(tsDragging&&(e.buttons&1)){const hit=ghostHit(e);if(hit)updateGhost(hit.x+tsDragOffset[0],hit.y+tsDragOffset[1]);return;} // #5 고스트 이동
+        if(tsPointer===e.pointerId){const hit=ghostHit(e);if(hit)updateGhost(hit.x+tsDragOffset[0],hit.y+tsDragOffset[1]);return;} // #5 고스트 이동
         if(dragLens&&(e.buttons&1)){ // 렌즈: 시선(중심) 회전 = 구 안에서 둘러보기(원본 0.28°/px)
         const k=0.30*D2R,dx=e.clientX-dragLens[0],dy=e.clientY-dragLens[1];
         U.uLon0.value-=dx*k;U.uLat0.value=THREE.MathUtils.clamp(U.uLat0.value+dy*k,-1.45,1.45);dragLens=[e.clientX,e.clientY];}});
-      const endGhostDrag=()=>{if(tsDragging&&!tr)controls.enabled=true;dragLens=null;ptrDown=false;tsDragging=false;};
-      window.addEventListener('pointerup',endGhostDrag);dom.addEventListener('pointercancel',endGhostDrag);
+      const endGhostDrag=e=>{
+        if(tsPointer!==null&&tsPointer!==e.pointerId)return;
+        dragLens=null;ptrDown=false;tsPointer=null;downXY=null;
+      };
+      window.addEventListener('pointerup',endGhostDrag);
+      dom.addEventListener('pointercancel',endGhostDrag);
+      dom.addEventListener('lostpointercapture',e=>{if(tsPointer===e.pointerId)endGhostDrag(e);});
       // 트랙패드 제스처(원본 v15): 핀치(ctrlKey wheel)=줌, 두 손가락 스크롤=이동/회전, 마우스 휠(가로0+큰 세로델타)=줌.
       // mount 캡처 단계에서 가로채 OrbitControls(canvas 리스너)보다 먼저 분기.
       mount.addEventListener('wheel',e=>{const st=S.current;
@@ -971,7 +992,17 @@ export default function GlobeLab(){
           lon=((lon+180)%360+360)%360-180;}
         const cur=S.current.sel;
         const c=U.uPopulation.value>.001?renderWorld.features.find(f=>populationContains(f,[lon,lat],U.uPopulation.value)):world.features.find(f=>geoContains(f,[lon,lat]));
-        if(c){setSelectedCountry(null);setSearchQuery('');const ns=S.current.country?{type:'country',name:c.properties.n,key:c.properties.c}:{type:'continent',key:c.properties.c};setSel(sameSel(cur,ns)?null:ns);return;} // 재선택=해제
+        if(c){
+          const ns=S.current.country?{type:'country',name:c.properties.n,key:c.properties.c}:{type:'continent',key:c.properties.c};
+          const next=sameSel(cur,ns)?null:ns;
+          setSelectedCountry(null);setSearchQuery('');setSel(next);
+          if(next?.type==='country'){
+            const country=countryByBoundaryName(next.name);
+            if(country){setSelectedCountry(country);api.current.focusCountry(country);}
+            else {S.current.focusReq={lon,lat};goView(v);}
+          }
+          return;
+        } // 재선택=해제
         if(S.current.country){setSel(null);return;} // 국가 모드: 물 클릭=선택 해제(원본과 동일, 대양 선택 안 함)
         let ok=null;for(const k of OCEAN_PRIORITY)if(oceans[k]&&geoContains({type:'Feature',geometry:oceans[k]},[lon,lat])){ok=k;break;}
         const ns=ok?{type:'ocean',key:ok}:null;setSel(ns&&sameSel(cur,ns)?null:ns);});
@@ -1189,6 +1220,7 @@ export default function GlobeLab(){
         <label className="tg"><input type="checkbox" checked={dateline&&!population} disabled={population} onChange={e=>setDateline(e.target.checked)} /><span>{T.dateline}</span></label>
         <label className="tg tg-sep"><input type="checkbox" checked={country} onChange={e=>{setCountry(e.target.checked);setPopulationCompare(false);setSel(current=>e.target.checked&&current?.name?{type:'country',name:current.name,key:current.key}:!e.target.checked&&current?.type==='country'?{type:'continent',key:current.key,name:current.name}:null);setSelectedCountry(null);setSearchQuery('');}} /><span>{T.pickCountry}</span></label>
         <label className="tg"><input type="checkbox" checked={trueSize} disabled={population||density} onChange={e=>setTrueSize(e.target.checked)} /><span>{T.trueSize}<button className="ts-info-btn" onClick={e=>{e.preventDefault();setTsInfo(v=>!v);}} title={T.tsTitle}>!</button></span></label>
+        {trueSize&&view==='globe'&&<label className="tg"><input type="checkbox" checked={moveComparison} onChange={event=>setMoveComparison(event.target.checked)} /><span>{T.moveComparison}</span></label>}
         <div className="layer-toggle-row tg-sep">
           <label className="tg"><input type="checkbox" checked={climate} onChange={e=>setClimate(e.target.checked)} /><span aria-busy={climate&&overlayBusy}>{T.climate}<GeoLoadingSpinner busy={climate&&overlayBusy}/></span></label>
           <label className="tg"><input type="checkbox" checked={terrain} onChange={e=>setTerrain(e.target.checked)} /><span aria-busy={terrain&&(!gamePools||overlayBusy)}>{T.terrain}<GeoLoadingSpinner busy={terrain&&(!gamePools||overlayBusy)}/></span></label>

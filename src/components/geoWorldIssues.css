@@ -29,3 +29,26 @@ button.geo-issue-key-item{width:100%;border:1px solid transparent;border-radius:
 .geo-issue-mode-pill button{flex-shrink:0}
 
 @media(max-width:760px),(min-width:600px) and (max-height:500px) and (max-width:1000px){.geo-issue-key,.geo-issue-mode-pill{width:min(560px,calc(100% - 24px));border-radius:26px}.geo-issue-key{max-height:calc(100dvh - var(--ps-footer-h,0px) - var(--ps-brand-h,30px) - 270px - env(safe-area-inset-bottom,0px));overflow-y:auto;scrollbar-width:none}}
+
+.geo-issue-mode-pill .geo-comment-admin-trigger{position:absolute;left:0;bottom:calc(100% + 8px);width:auto;min-height:44px;height:auto;padding:0 14px;border-radius:14px;background:#172132;color:#ffcf78;border-color:#ffb11a60;font:inherit}
+.geo-issue-mode-pill .geo-comment-admin-trigger:hover{background:#34303a}
+.geo-comment-admin{width:min(660px,calc(100% - 24px));max-height:85dvh;box-sizing:border-box;border:1px solid #ffffff30;border-radius:22px;background:#141d2c;color:#fff;padding:12px;white-space:normal;word-break:keep-all}
+.geo-comment-admin::backdrop{background:#0009}
+.geo-comment-admin header,.geo-comment-admin-tools{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.geo-comment-admin h2{font-size:16px;margin:0}
+.geo-issue-mode-pill .geo-comment-admin button,.geo-comment-admin input{display:inline-block;width:auto;height:auto;min-height:44px;flex:none;padding:8px 12px;border:1px solid #ffffff35;border-radius:12px;background:#ffffff10;color:inherit;font:inherit}
+.geo-comment-admin input{flex:1;min-width:0;box-sizing:border-box}
+.geo-comment-admin-tools{margin-top:6px}
+.geo-comment-admin-summary{display:flex;justify-content:space-between;gap:8px;margin:6px 0;color:#b9c4d3;font-size:11px}
+.geo-comment-admin ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.geo-comment-admin li,.geo-comment-admin-confirm{padding:8px 10px;border:1px solid #ffffff24;border-radius:10px;background:#ffffff08}
+.geo-comment-admin li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:2px;line-height:1.35}
+.geo-comment-admin li strong,.geo-comment-admin li p,.geo-comment-admin li small{grid-column:1}
+.geo-comment-admin li strong{color:#ffcf78;font-size:11px;font-weight:600;overflow-wrap:anywhere}
+.geo-comment-admin li p{margin:0;color:#fff;font-size:13px}
+.geo-comment-admin li small{color:#b9c4d3;font-size:10px;overflow-wrap:anywhere}
+.geo-issue-mode-pill .geo-comment-admin li button{grid-column:2;grid-row:1 / span 3;padding:0 7px;font-size:11px;color:#e2c4c2;white-space:nowrap}
+.geo-comment-admin li p,.geo-comment-admin blockquote{overflow-wrap:anywhere;white-space:pre-wrap}
+.geo-comment-admin button:disabled{opacity:.55;cursor:default}
+.geo-comment-admin footer{margin-top:8px;text-align:right;color:#b9c4d3;font-size:11px}
+.geo-comment-admin a{color:#ffcf78}

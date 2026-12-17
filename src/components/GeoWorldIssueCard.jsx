@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {validateIssueComment} from './geoIssueComments.js';
-import {listIssueComments,postIssueComment,likeIssueComment,sortIssueComments,deleteIssueComment} from './geoIssueCommentsApi.js';
+import {listIssueComments,postIssueComment,likeIssueComment,sortIssueComments,deleteIssueComment,isIssueCommentAdmin} from './geoIssueCommentsApi.js';
 
 // Comment text and author snapshots are verified by the shared comments API.
 export default function GeoWorldIssueCard({issue,onClose}){
@@ -21,7 +21,7 @@ export default function GeoWorldIssueCard({issue,onClose}){
   },[issue.id,sort]);
   async function submit(event){event.preventDefault();const author=window.psGameCommentIdentity?.();if(!author){setIdentity(null);setMessage('브라우저 프로필을 만들거나 로그인한 뒤 댓글을 남겨 주세요.');return;}const error=validateIssueComment(draft);if(error){setMessage(error);return;}if(posting)return;setPosting(true);setMessage('');requestId.current??=crypto.randomUUID();try{const {comment}=await postIssueComment(issue.id,draft,requestId.current);setComments(rows=>sortIssueComments([...rows.filter(x=>x.id!==comment.id),comment],sort));setDraft('');requestId.current=null;setMessage('댓글을 등록했어요. 다른 사용자도 볼 수 있어요.');}catch(error){setMessage(error.message);}finally{setPosting(false);}}
   async function like(comment){if(liking[comment.id])return;setLiking(value=>({...value,[comment.id]:true}));try{const data=await likeIssueComment(issue.id,comment.id,!comment.liked);setComments(rows=>sortIssueComments(rows.map(x=>x.id===comment.id?{...x,...data}:x),sort));setMessage('');}catch(error){setMessage(error.message);}finally{setLiking(value=>({...value,[comment.id]:false}));}}
-  const canDelete=identity?.kind==='google'&&identity.id==='HfR0sV3bsBQ98I71IkNlxJ2R70z2';
+  const canDelete=isIssueCommentAdmin(identity);
   const deleted=useRef(new Set());
   async function remove(comment){if(liking[comment.id])return;setLiking(value=>({...value,[comment.id]:true}));try{await deleteIssueComment(issue.id,comment.id);deleted.current.add(comment.id);setComments(rows=>rows.filter(x=>x.id!==comment.id));setMessage('');}catch(error){setMessage(error.message);}finally{setLiking(value=>({...value,[comment.id]:false}));}}
   async function more(){if(loading||!nextCursor)return;setLoading(true);try{const data=await listIssueComments(issue.id,sort,nextCursor);loadedPages.current++;setComments(rows=>sortIssueComments([...new Map([...rows,...data.comments].filter(x=>!deleted.current.has(x.id)).map(x=>[x.id,x])).values()],sort));setNextCursor(data.nextCursor);}catch(error){setMessage(error.message);}finally{setLoading(false);}}

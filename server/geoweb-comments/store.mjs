@@ -3,6 +3,21 @@ import {hash,rankKey,publicComment} from './identity.mjs';
 export function createCommentStore(db){
  const comments=issue=>db.collection('geowebIssueComments').doc(issue).collection('items');
  return {
+  async listAll(){
+   const issues=await db.collection('geowebIssueComments').listDocuments();
+   const rows=[];
+   for(let offset=0;offset<issues.length;offset+=10){
+    const pages=await Promise.all(issues.slice(offset,offset+10).map(async issue=>{
+     const snap=await comments(issue.id).get();
+     return snap.docs.map(doc=>{
+      const {author:{name,school},text,likes,createdAt}=doc.data();
+      return {issue:issue.id,id:doc.id,author:{name,school},text,likes,createdAt};
+     });
+    }));
+    rows.push(...pages.flat());
+   }
+   return rows.sort((a,b)=>b.createdAt-a.createdAt);
+  },
   async remove(issue,id){await db.recursiveDelete(comments(issue).doc(id));},
   async visitor(){const token=randomBytes(32).toString('hex');await db.doc('geowebIssueVisitors/'+hash(token)).create({createdAt:Date.now()});return token;},
   async list(issue,{sort='popular',cursor,visitor}={}){let q=comments(issue).orderBy(sort==='newest'?'createdAt':'rankKey','desc');if(cursor){const previous=await comments(issue).doc(cursor).get();if(previous.exists)q=q.startAfter(previous);}const snap=await q.limit(25).get();const likes=visitor&&/^[a-f0-9]{64}$/.test(visitor)&&snap.docs.length?await db.getAll(...snap.docs.map(doc=>doc.ref.collection('likes').doc(hash(visitor)))):[];return {comments:snap.docs.map((d,i)=>publicComment(d.id,d.data(),!!likes[i]?.exists)),nextCursor:snap.size===25?snap.docs.at(-1).id:null};},

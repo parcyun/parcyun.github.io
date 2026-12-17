@@ -24,6 +24,7 @@ import GeoGame from './GeoGame.jsx';
 import {preloadPhotoCatalog} from './geoPhotoPreload.js';
 import './geoWorldIssues.css';
 import {advanceIssueMarkerFade} from './geoIssueMarkerFade.js';
+import GeoIssueCommentAdmin from './GeoIssueCommentAdmin.jsx';
 import GeoWorldIssueCard from './GeoWorldIssueCard.jsx';
 import GeoMobileNavigation from './GeoMobileNavigation.jsx';
 import { buildGamePools } from './geoGameData.js';
@@ -1174,7 +1175,7 @@ export default function GlobeLab(){
       </div>
       <div id="stage" onPointerDownCapture={()=>setHint(false)}><div ref={mountRef} className="gl-canvas" /><div ref={labelRef} className="gl-labels" /></div>
       <div ref={issueLayerRef} className="geo-issue-layer" aria-label="지구촌 문제 지역">{issueArticles.map(issue=><button key={issue.id} data-issue={issue.id} data-category={issue.category||issue.id} data-lon={issue.lon} data-lat={issue.lat} className="geo-issue-marker" style={{display:'none'}} title={`${issue.kind} · ${issue.country} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-label={`${issue.country} · ${issue.kind} · ${issue.title}${issue.sourceUrl?'':' (배치 예시)'}`} aria-pressed={selectedIssue?.id===issue.id} onClick={()=>openIssue(issue)}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg></button>)}</div>
-      {issuesEnabled&&<div className="geo-issue-mode-pill"><span aria-busy={issuesBusy}>지구촌 문제 알아보기<GeoLoadingSpinner busy={issuesBusy}/></span><button type="button" aria-label="지구촌 문제 뷰 닫기" onClick={closeIssues}>×</button></div>}
+      {issuesEnabled&&<div className="geo-issue-mode-pill"><GeoIssueCommentAdmin articles={issueArticles}/><span aria-busy={issuesBusy}>지구촌 문제 알아보기<GeoLoadingSpinner busy={issuesBusy}/></span><button type="button" aria-label="지구촌 문제 뷰 닫기" onClick={closeIssues}>×</button></div>}
       {issuesEnabled&&<details className="geo-issue-key" open><summary>지구촌 문제 분류 <span>7</span></summary><div>{WORLD_ISSUE_DEMOS.map(issue=><button type="button" className="geo-issue-key-item" key={issue.id} aria-pressed={issueCategory===issue.id} onClick={()=>{setIssueCategory(current=>current===issue.id?null:issue.id);setSelectedIssue(null);}}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={issue.icon}/></svg><span>{issue.kind}</span></button>)}</div><small>{issueCategory?'같은 분류를 다시 누르면 전체 표시':'분류를 누르면 해당 문제만 표시'}</small></details>}
       {selectedIssue&&issuesEnabled&&<GeoWorldIssueCard key={selectedIssue.id} issue={selectedIssue} onClose={()=>setSelectedIssue(null)}/>}
       {status && <div className="gl-status">{status}</div>}

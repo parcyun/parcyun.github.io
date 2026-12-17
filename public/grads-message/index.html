@@ -160,7 +160,18 @@ body .ps-service-row>[data-studio-menu]{order:0}
 @media(min-width:761px) and (max-height:700px){
  body .gate{padding-bottom:110px;place-items:safe center}
 }
+textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #dc2626;border-radius:12px}
+.send #info.error{color:#a11313}
 </style><body><script>
+// Keep in sync with Cloud Run moderation.mjs
+function blocked(body){
+ const s=body.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')
+ if(!s || /^[ᄀ-ᇿꥠ-꥿ힰ-퟿]+$/u.test(s))return true
+ if(/^(.)\1{2,}$/u.test(s)||/^(.{2,}?)\1+$/u.test(s))return true
+ const words=s.replace(/[0-9]/g,'')
+ return /씨+발|시+발|씨팔|시팔|씨바|시바[ᄅ라]|ᄉᄇ|ᄊᄇ|ᄇᄉ|ᄌᄅ|ᄌ같|개새|개색[기끼]|이새끼|새끼야|병신|븅신|(?<![0-9])등신|지랄|좆|존나|엿먹|꺼져|닥쳐|느금마|니애미|니애비|미친[놈년새]|썅|fuck|shit|bitch|개같|개노답|멍청|찌질|찐따|못생|한심|역겨|재수없|꼴보기싫|비호감|극혐|쓰레기|무능|쓸모없|넌최악|너때문에망|다너때문|너만없|넌왜그렇게|넌못해|너는최악|너는싫|너싫|널싫어|너랑놀기싫|왕따|죽어|죽여버|사라져|망해라|바보/u.test(words)
+}
+
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
 const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:12000),body:JSON.stringify(data)})
@@ -218,14 +229,35 @@ function send(){
 body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>연락처 등 개인정보는 적지 마세요.</p></main>'
 let icon=0;const field=$('textarea'),btn=$('.submit')
 icons.forEach((v,i)=>{let el=document.createElement('button');el.type='button';el.textContent=v;el.setAttribute('aria-label',names[i]);el.setAttribute('aria-pressed',!i);el.onclick=()=>{icon=i;[...$('#icons').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};$('#icons').append(el)})
-field.oninput=()=>{$('#count').textContent=field.value.length+' / 80';btn.disabled=!field.value.trim()}
+const info=$('#info'),notice=info.innerHTML
+field.setAttribute('aria-describedby','info')
+let shake
+function rejectMessage(){
+ try{localStorage.removeItem(storeKey)}catch{}
+ field.setAttribute('aria-invalid','true')
+ info.classList.add('error')
+ info.textContent='상처 주는 말이나 반복 표현, 자음만 쓴 글은 보낼 수 없어요. 축하하는 마음을 문장으로 적어 주세요.'
+ field.focus()
+ shake?.cancel()
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+ shake=field.animate([0,-6,6,-6,6,-5,5,-3,3,0].map(x=>({transform:'translateX('+x+'px)'})),360)
+}
+field.oninput=()=>{
+ if(field.hasAttribute('aria-invalid')){
+ shake?.cancel()
+ field.removeAttribute('aria-invalid')
+ info.classList.remove('error')
+ info.innerHTML=notice
+ }
+ $('#count').textContent=field.value.length+' / 80';btn.disabled=!field.value.trim()}
 const storeKey='grad-draft-'+dest
 let posting=false
 async function deliver(payload){
  if(posting)return
+ field.value=payload.body;field.oninput();$('#icons').children[payload.icon]?.click()
+ if(blocked(field.value))return rejectMessage()
  posting=true
  try{localStorage.setItem(storeKey,JSON.stringify(payload))}catch{}
- field.value=payload.body;field.oninput();$('#icons').children[payload.icon]?.click()
  field.readOnly=true;btn.disabled=true
  for(const button of $('#icons').children)button.disabled=true
  let attempt=0
@@ -238,6 +270,7 @@ async function deliver(payload){
  $('#info').textContent='참여 주소를 확인해 주세요. 작성한 내용은 남아 있어요.'
  field.readOnly=false;btn.disabled=false;posting=false
  for(const button of $('#icons').children)button.disabled=false
+ if(r.status===400&&(await r.json().catch(()=>null))?.error==='content')rejectMessage()
  return
  }
  }catch{}

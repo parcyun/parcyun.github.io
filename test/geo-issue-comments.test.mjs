@@ -57,3 +57,27 @@ test('comments need a learning contribution even when they mention the article s
  assert.equal(validateIssueContext('산불 위험을 줄이려면 집 근처의 풀을 어떻게 관리해야 하나요?',wildfire),'');
 
 });
+
+test('moderator feedback preserves brief empathy, local observations and concrete support',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {validateIssueContext}=await import('../server/geoweb-comments/context.mjs');
+ const articles=JSON.parse(readFileSync(new URL('../server/geoweb-comments/article-context.json',import.meta.url),'utf8'));
+ const valid=[
+  ['am-lb-ceasefire-civilians','ㅠㅠ'],
+  ['am-so-climate-food','대단하네요!'],
+  ['am-ss-food-access','안 쓰는 학용품을 기부하고 용돈을 조금씩 모아 돕고 싶어요.'],
+  ['ao-2026-jp-plastic','우리 동네 쓰레기가 일본으로 흘러가다니 미안해요.'],
+  ['ao-2026-mn-dust','모래폭풍을 없애요.'],
+  ['ea-2026-iceland-ice-future','지구 온도가 올라가지 않았으면 좋겠어요.'],
+  ['ea-2026-ukraine-demining','언제 끝날까요?'],
+  ['ea-2026-ukraine-humanitarian-access','거기에 친척이 살아요.'],
+  ['ao-2026-kh-recovery','집을 못 가면 마음이 힘들겠어요.'],
+  ['ao-2026-mn-dust','자연의 힘이 무섭구나.'],
+  ['ao-2026-mn-dzud','밥을 못 먹는다니 음식을 소중하게 먹어야겠어.'],
+  ['ea-2026-chile-fire','산불이 많이 났다니 너무 안타까워요.'],
+  ['ea-2026-usa-wildfire-landscape','산 근처에서 불을 피우면 위험해요.']
+ ];
+ for(const [id,text] of valid)assert.equal(validateIssueContext(text,articles[id]),'',text);
+ const tuna=articles['ao-2026-jp-shared-tuna'];
+ for(const text of ['ㅋㅋㅋ','ㄱㄴㄷ','참치 초밥 만들면 맛있겠다','바나나','맞팔 해줘'])assert.ok(validateIssueContext(text,tuna),text);
+});

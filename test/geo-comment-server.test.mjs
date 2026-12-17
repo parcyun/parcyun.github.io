@@ -9,3 +9,16 @@ test('popularity sorting has newest-first ties, chronological sort ignores likes
 test('simultaneous anonymous likes share one visitor registration',async()=>{const oldFetch=globalThis.fetch;let registrations=0;globalThis.fetch=async url=>({ok:true,json:async()=>{if(String(url)==='/geoweb-comments.json')return {apiBase:'https://test.invalid'};registrations++;await new Promise(resolve=>setTimeout(resolve,5));return {token:'f'.repeat(64)};}});try{const {ensureCommentVisitor}=await import('../src/components/geoIssueCommentsApi.js?visitor-test');await Promise.all([ensureCommentVisitor(),ensureCommentVisitor(),ensureCommentVisitor()]);assert.equal(registrations,1);}finally{globalThis.fetch=oldFetch;}});
 test('only the verified developer Google identity may delete comments',async()=>{const {canDeleteIssueComment}=await import('../server/geoweb-comments/identity.mjs');const uid='HfR0sV3bsBQ98I71IkNlxJ2R70z2';assert.equal(canDeleteIssueComment({uid,firebase:{sign_in_provider:'google.com'}}),true);for(const decoded of [null,{uid,firebase:{sign_in_provider:'anonymous'}},{uid:'other',firebase:{sign_in_provider:'google.com'}},{uid}])assert.equal(canDeleteIssueComment(decoded),false);});
 test('deleting a comment removes its likes subtree as well',async()=>{const {createCommentStore}=await import('../server/geoweb-comments/store.mjs');const deleted=[];const db={collection:name=>({doc:issue=>({collection:items=>({doc:id=>`${name}/${issue}/${items}/${id}`})})}),recursiveDelete:async ref=>deleted.push(ref)};await createCommentStore(db).remove('issue','comment');assert.deepEqual(deleted,['geowebIssueComments/issue/items/comment']);});
+
+test('dismissing review updates only an existing comment flag',async()=>{
+ const {createCommentStore}=await import('../server/geoweb-comments/store.mjs');
+ const updates=[];
+ const db={collection:()=>({doc:()=>({collection:()=>({doc:id=>({update:async data=>{
+  if(id==='missing')throw Object.assign(new Error('not found'),{code:5});
+  updates.push({id,data});
+ }})})})})};
+ const store=createCommentStore(db);
+ await store.dismissReview('issue','present');
+ assert.deepEqual(updates,[{id:'present',data:{reviewDismissed:true}}]);
+ await assert.rejects(store.dismissReview('issue','missing'),{status:404});
+});

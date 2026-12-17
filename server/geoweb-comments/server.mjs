@@ -5,13 +5,13 @@ import {getFirestore} from 'firebase-admin/firestore';
 import {getAuth} from 'firebase-admin/auth';
 import {validateIssueContext} from './context.mjs';
 import {validateIssueComment} from './moderation.mjs';
-import {commentIdentity,canDeleteIssueComment} from './identity.mjs';
+import {commentIdentity,canDeleteIssueComment,publicComment} from './identity.mjs';
 import {createCommentStore} from './store.mjs';
 const preview=process.env.GEOWEB_COMMENT_PREVIEW==='1';
 const app=initializeApp({credential:applicationDefault(),projectId:process.env.GOOGLE_CLOUD_PROJECT||'parcyun'}),db=getFirestore(app),auth=getAuth(app),store=createCommentStore(db);
 let previewRows=[
  {issue:'am-sd-aid-pipeline',id:'11111111-1111-4111-8111-111111111111',author:{name:'예시 작성자',school:''},text:'물과 식량을 함께 도울 방법을 찾아보고 싶어요.',likes:2,createdAt:Date.now()},
- {issue:'am-jo-water-security',id:'22222222-2222-4222-8222-222222222222',author:{name:'예시 작성자',school:''},text:'물을 아끼기 위해 매일 실천할 일을 생각해 봤어요.',likes:0,createdAt:Date.now()-60000}
+ {issue:'am-jo-water-security',id:'22222222-2222-4222-8222-222222222222',author:{name:'예시 작성자',school:''},text:'로블록스 같이 할 사람?',likes:0,createdAt:Date.now()-60000}
 ];
 const ids=new Set(JSON.parse(await readFile(new URL('./article-ids.json',import.meta.url))));
 const articleContext=JSON.parse(await readFile(new URL('./article-context.json',import.meta.url)));
@@ -29,19 +29,31 @@ http.createServer(async(req,res)=>{try{
   try{decoded=await auth.verifyIdToken(token||'');}catch{return json(res,401,{error:'Google 로그인 상태를 확인해 주세요.'});}
   if(!canDeleteIssueComment(decoded))return json(res,403,{error:'댓글 관리 권한이 없어요.'});
   const rows=preview?previewRows:await store.listAll();
-  const comments=rows.map(row=>({...row,reviewReason:row.reviewReason||
-   validateIssueComment(row.text)||validateIssueContext(row.text,articleContext[row.issue])}));
+  const comments=rows.map(row=>({...row,reviewReason:row.reviewDismissed?'':(row.reviewReason||
+   validateIssueComment(row.text)||validateIssueContext(row.text,articleContext[row.issue]))}));
   return json(res,200,{comments});
  }
- const match=url.pathname.match(/^\/api\/issues\/([a-z0-9-]+)\/comments(?:\/([a-f0-9-]{36})\/(like|delete))?$/);if(!match||(!ids.has(match[1])&&!(req.method==='POST'&&match[3]==='delete')))return json(res,404,{error:'문제를 찾지 못했어요.'});const issue=match[1];
- if(preview&&req.method==='GET'&&!match[2])return json(res,200,{comments:previewRows.filter(row=>row.issue===issue),nextCursor:null});
+ const match=url.pathname.match(/^\/api\/issues\/([a-z0-9-]+)\/comments(?:\/([a-f0-9-]{36})\/(like|delete|review-dismiss))?$/);const adminAction=match?.[3]==='delete'||match?.[3]==='review-dismiss';
+ if(!match||(!ids.has(match[1])&&!(req.method==='POST'&&adminAction)))return json(res,404,{error:'문제를 찾지 못했어요.'});const issue=match[1];
+ if(preview&&req.method==='GET'&&!match[2])return json(res,200,{comments:previewRows.filter(row=>row.issue===issue).map(row=>publicComment(row.id,row)),nextCursor:null});
  if(preview&&match[3]==='like')return json(res,400,{error:'로컬 미리보기에서는 좋아요를 사용할 수 없어요.'});
  if(req.method==='GET'&&!match[2]){const sort=url.searchParams.get('sort')==='newest'?'newest':'popular',cursor=url.searchParams.get('cursor');if(cursor&&!/^[a-f0-9-]{36}$/.test(cursor))return json(res,400,{error:'목록을 다시 불러와 주세요.'});return json(res,200,await store.list(issue,{sort,cursor,visitor:req.headers['x-visitor-token']}));}
  if(req.method!=='POST')return json(res,405,{error:'지원하지 않는 요청이에요.'});const input=await body(req);
- if(match[2]&&match[3]==='delete'){const token=req.headers.authorization?.replace(/^Bearer /,'');let decoded;try{decoded=await auth.verifyIdToken(token||'');}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}if(!canDeleteIssueComment(decoded))return json(res,403,{error:'댓글 삭제 권한이 없어요.'});if(preview){
-  if(!previewRows.some(row=>row.issue===issue&&row.id===match[2]))return json(res,404,{error:'로컬 예시 댓글을 찾지 못했어요.'});
-  previewRows=previewRows.filter(row=>row.issue!==issue||row.id!==match[2]);
- }else await store.remove(issue,match[2]);return json(res,200,{deleted:true});}
+ if(adminAction){
+  let decoded;
+  try{decoded=await auth.verifyIdToken(req.headers.authorization?.replace(/^Bearer /,'')||'');}
+  catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
+  if(!canDeleteIssueComment(decoded))return json(res,403,{error:'댓글 관리 권한이 없어요.'});
+  const id=match[2],dismiss=match[3]==='review-dismiss';
+  if(preview){
+   const row=previewRows.find(item=>item.issue===issue&&item.id===id);
+   if(!row)return json(res,404,{error:'로컬 예시 댓글을 찾지 못했어요.'});
+   if(dismiss)row.reviewDismissed=true;
+   else previewRows=previewRows.filter(item=>item!==row);
+  }else if(dismiss)await store.dismissReview(issue,id);
+  else await store.remove(issue,id);
+  return json(res,200,dismiss?{reviewDismissed:true}:{deleted:true});
+ }
  if(match[2]){if(typeof input.active!=='boolean')return json(res,400,{error:'좋아요 상태를 확인해 주세요.'});return json(res,200,await store.like(issue,match[2],req.headers['x-visitor-token'],input.active));}
  const token=req.headers.authorization?.replace(/^Bearer /,'');if(!token)return json(res,401,{error:'로그인하거나 브라우저 프로필을 만들어 주세요.'});let decoded;try{decoded=await auth.verifyIdToken(token);}catch{return json(res,401,{error:'계정 상태를 다시 확인해 주세요.'});}
  if(typeof input.text!=='string')return json(res,400,{error:'댓글을 확인해 주세요.'});const text=String(input.text||'').normalize('NFKC').trim(),error=validateIssueComment(text);if(error)return json(res,400,{error});const contextError=validateIssueContext(text,articleContext[issue]);if(contextError)return json(res,422,{error:contextError});if(!/^[a-f0-9-]{36}$/.test(input.requestId||''))return json(res,400,{error:'등록 요청을 다시 보내 주세요.'});if(preview){

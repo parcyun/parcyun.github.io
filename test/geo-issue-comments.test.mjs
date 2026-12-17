@@ -19,3 +19,13 @@ test('context check rejects clear digressions and keeps article connections and 
  const sport={country:'호주',title:'축구 경기에서 장애인 접근성을 높여요',summary:'경기장에 휠체어 관람석을 만들어요.'};
  assert.equal(validateIssueContext('축구 경기에도 휠체어 관람석이 더 필요해요.',sport),'');
 });
+
+test('strict context rules catch attacks, personal details, advertising and bait',async()=>{
+ const {validateIssueContext}=await import('../server/geoweb-comments/context.mjs');
+ const article={title:'의료 시설 보호',summary:'병원에서 의료 지원을 이어 가요.'};
+ for(const text of [
+  '병원 얘기 그만하고 깝치지 마','이름은 김예시','14년생 박예시입니다',
+  '구매 문의 주세요','할인 코드 있어요','관심 줘','하하하ㅋㅋ','저 병원 직원 무식하네'
+ ])assert.ok(validateIssueContext(text,article),text);
+ for(const text of ['병원 지원을 끊은 정책에는 반대해요.','의료 지원이 부족해 안타까워요.','친구와 병원 지원 활동에 참여하고 싶어요.','김치를 기부하고 싶어요.'])assert.equal(validateIssueContext(text,article),'',text);
+});

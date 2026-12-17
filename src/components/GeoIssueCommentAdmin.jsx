@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
-import {deleteIssueComment,isIssueCommentAdmin,listAllIssueComments} from './geoIssueCommentsApi.js';
+import {deleteIssueComment,dismissIssueCommentReview,isIssueCommentAdmin,listAllIssueComments} from './geoIssueCommentsApi.js';
 
 import {validateIssueComment} from './geoIssueComments.js';
 
@@ -27,6 +27,7 @@ function AdminDialog({articles}){
  const visible=rows?.filter(row=>[title(row),row.text,row.author.name,row.author.school]
   .some(value=>value?.toLowerCase().includes(query.trim().toLowerCase())));
  const candidates=rows?.flatMap(row=>{
+  if(row.reviewDismissed)return [];
   const reason=row.reviewReason||validateIssueComment(row.text);
   return reason?[{row,reason}]:[];
  });
@@ -41,6 +42,7 @@ function AdminDialog({articles}){
     <button type="button" disabled={busy||!!pending&&!confirming} onClick={()=>confirming?remove(row):setPending({row,inReview:!!reason})}>
      {confirming?'삭제 확인':'댓글 삭제'}
     </button>
+    {reason&&!confirming&&<button type="button" disabled={busy||!!pending} onClick={()=>dismissReview(row)}>검토 제외</button>}
     {confirming&&<button type="button" disabled={busy} onClick={event=>{
      event.currentTarget.previousElementSibling?.focus();
      setPending(null);
@@ -63,6 +65,16 @@ function AdminDialog({articles}){
   }finally{
    if(!controller.signal.aborted)setBusy(false);
   }
+ }
+ async function dismissReview(row){
+  setBusy(true);
+  setMessage('');
+  try{
+   await dismissIssueCommentReview(row.issue,row.id);
+   setRows(current=>current.map(comment=>comment===row?{...comment,reviewDismissed:true}:comment));
+   setMessage('삭제 검토 목록에서 제외했어요.');
+  }catch(error){setMessage(error.message);}
+  finally{setBusy(false);}
  }
  async function remove(row){
   setBusy(true);

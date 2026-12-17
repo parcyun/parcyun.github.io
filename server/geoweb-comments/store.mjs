@@ -10,13 +10,20 @@ export function createCommentStore(db){
     const pages=await Promise.all(issues.slice(offset,offset+10).map(async issue=>{
      const snap=await comments(issue.id).get();
      return snap.docs.map(doc=>{
-      const {author:{name,school},text,likes,createdAt,reviewReason}=doc.data();
-      return {issue:issue.id,id:doc.id,author:{name,school},text,likes,createdAt,reviewReason};
+      const {author:{name,school},text,likes,createdAt,reviewReason,reviewDismissed}=doc.data();
+      return {issue:issue.id,id:doc.id,author:{name,school},text,likes,createdAt,reviewReason,reviewDismissed};
      });
     }));
     rows.push(...pages.flat());
    }
    return rows.sort((a,b)=>b.createdAt-a.createdAt);
+  },
+  async dismissReview(issue,id){
+   try{await comments(issue).doc(id).update({reviewDismissed:true});}
+   catch(error){
+    if(error.code===5)throw Object.assign(new Error('댓글을 찾지 못했어요.'),{status:404});
+    throw error;
+   }
   },
   async remove(issue,id){await db.recursiveDelete(comments(issue).doc(id));},
   async visitor(){const token=randomBytes(32).toString('hex');await db.doc('geowebIssueVisitors/'+hash(token)).create({createdAt:Date.now()});return token;},

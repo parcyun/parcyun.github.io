@@ -28,3 +28,9 @@ export async function listAllIssueComments(signal){
  if(!isIssueCommentAdmin(credentials)||!credentials.idToken)throw Error('Dexter 계정으로 로그인해 주세요.');
  return request('/api/admin/comments',{idToken:credentials.idToken,signal});
 }
+
+export async function dismissIssueCommentReview(issue,id){
+ const credentials=await window.psGameCommentCredentials?.();
+ if(!isIssueCommentAdmin(credentials)||!credentials.idToken)throw Error('Dexter 계정으로 로그인해 주세요.');
+ return request(`/api/issues/${issue}/comments/${id}/review-dismiss`,{body:{},idToken:credentials.idToken});
+}

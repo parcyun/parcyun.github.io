@@ -27,7 +27,7 @@ function AdminDialog({articles}){
  const visible=rows?.filter(row=>[title(row),row.text,row.author.name,row.author.school]
   .some(value=>value?.toLowerCase().includes(query.trim().toLowerCase())));
  const candidates=rows?.flatMap(row=>{
-  const reason=validateIssueComment(row.text);
+  const reason=row.reviewReason||validateIssueComment(row.text);
   return reason?[{row,reason}]:[];
  });
  function renderRow(row,reason){
@@ -81,7 +81,7 @@ function AdminDialog({articles}){
    <header><h2 id="geo-comment-admin-title">지구촌 문제 댓글 관리</h2><button type="button" disabled={busy} onClick={()=>dialog.current.close()}>닫기</button></header>
    <section className="geo-comment-review" aria-labelledby="geo-comment-review-title">
     <h3 id="geo-comment-review-title">삭제 검토 댓글 {candidates&&<span>{candidates.length}개</span>}</h3>
-    {candidates?.length===0&&<p>기존 검수 기준에 걸린 댓글이 없어요.</p>}
+    {candidates?.length===0&&<p>검토할 댓글이 없어요.</p>}
     {!!candidates?.length&&<ul aria-labelledby="geo-comment-review-title">{candidates.map(({row,reason})=>renderRow(row,reason))}</ul>}
    </section>
    <div className="geo-comment-admin-tools">

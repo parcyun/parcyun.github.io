@@ -10,8 +10,8 @@ export function createCommentStore(db){
     const pages=await Promise.all(issues.slice(offset,offset+10).map(async issue=>{
      const snap=await comments(issue.id).get();
      return snap.docs.map(doc=>{
-      const {author:{name,school},text,likes,createdAt}=doc.data();
-      return {issue:issue.id,id:doc.id,author:{name,school},text,likes,createdAt};
+      const {author:{name,school},text,likes,createdAt,reviewReason}=doc.data();
+      return {issue:issue.id,id:doc.id,author:{name,school},text,likes,createdAt,reviewReason};
      });
     }));
     rows.push(...pages.flat());

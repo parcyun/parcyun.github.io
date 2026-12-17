@@ -41,14 +41,21 @@ button.geo-issue-key-item{width:100%;border:1px solid transparent;border-radius:
 .geo-comment-admin-tools{margin-top:6px}
 .geo-comment-admin-summary{display:flex;justify-content:space-between;gap:8px;margin:6px 0;color:#b9c4d3;font-size:11px}
 .geo-comment-admin ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
-.geo-comment-admin li,.geo-comment-admin-confirm{padding:8px 10px;border:1px solid #ffffff24;border-radius:10px;background:#ffffff08}
+.geo-comment-admin li{padding:8px 10px;border:1px solid #ffffff24;border-radius:10px;background:#ffffff08}
 .geo-comment-admin li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:10px;row-gap:2px;line-height:1.35}
 .geo-comment-admin li strong,.geo-comment-admin li p,.geo-comment-admin li small{grid-column:1}
 .geo-comment-admin li strong{color:#ffcf78;font-size:11px;font-weight:600;overflow-wrap:anywhere}
 .geo-comment-admin li p{margin:0;color:#fff;font-size:13px}
 .geo-comment-admin li small{color:#b9c4d3;font-size:10px;overflow-wrap:anywhere}
-.geo-issue-mode-pill .geo-comment-admin li button{grid-column:2;grid-row:1 / span 3;padding:0 7px;font-size:11px;color:#e2c4c2;white-space:nowrap}
-.geo-comment-admin li p,.geo-comment-admin blockquote{overflow-wrap:anywhere;white-space:pre-wrap}
+.geo-comment-row-actions{grid-column:2;grid-row:1 / span 4;align-self:start;display:grid;gap:3px}
+.geo-issue-mode-pill .geo-comment-admin li button{padding:0 7px;font-size:11px;color:#e2c4c2;white-space:nowrap}
+.geo-comment-review{margin:6px 0 10px;padding:8px;border:1px solid #ffb11a45;border-radius:10px;background:#ffb11a0a}
+.geo-comment-review h3{display:flex;justify-content:space-between;gap:8px;margin:0;font-size:12px;color:#ffcf78}
+.geo-comment-review>p{margin:4px 0 0;color:#b9c4d3;font-size:11px}
+.geo-comment-review ul{margin-top:6px}
+.geo-comment-admin li .geo-comment-review-reason{color:#ffcf78}
+.geo-comment-admin li p{overflow-wrap:anywhere;white-space:pre-wrap}
 .geo-comment-admin button:disabled{opacity:.55;cursor:default}
 .geo-comment-admin footer{margin-top:8px;text-align:right;color:#b9c4d3;font-size:11px}
 .geo-comment-admin a{color:#ffcf78}
+.geo-comment-admin{margin-block:7.5dvh auto}

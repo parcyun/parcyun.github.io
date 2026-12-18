@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>메시지 관리 · 졸업 메시지 라이브</title>
+<style>
+@font-face{font-family:P;src:url('./Pretendard.woff2');font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(at top right,#80644b,#473952 55%,#28212e);background-attachment:fixed;color:white;font:500 16px P,sans-serif;word-break:keep-all}
+main{max-width:480px;margin:auto;padding:0 16px max(24px,env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:2;margin-inline:-16px;padding:24px 16px 12px;background:#3b2d3cf5;backdrop-filter:blur(16px)}
+small{color:#ffd27a}h1{font-size:28px;margin:4px 0 8px}p{margin:6px 0}#status{font-size:14px;color:#f5e6f0;min-height:20px}
+ul{list-style:none;padding:0;margin:12px 0;display:grid;overflow-anchor:none}
+li{margin-bottom:9px;position:relative;border-radius:18px;overflow:hidden;background:#a92d47}
+.card{position:relative;display:flex;gap:9px;background:#59495c;padding:14px 12px;border:1px solid #ffffff35;border-radius:18px;touch-action:pan-y;transition:transform .18s ease}
+.card span{flex:1;overflow-wrap:anywhere;align-self:center}.card button{position:absolute;right:10px;top:50%;transform:translateY(-50%);opacity:0;pointer-events:none;background:#59495c;color:#fff;border:0;font:inherit;text-decoration:underline;min-height:32px}.card button:focus-visible{opacity:1;pointer-events:auto}
+.remove{position:absolute;inset:0 0 0 auto;width:72px;background:none;color:white;border:0;font:inherit}
+#to-top{position:fixed;z-index:3;right:max(16px,calc((100vw - 480px)/2 + 16px));bottom:max(18px,env(safe-area-inset-bottom));min-height:46px;padding:0 16px;border:1px solid #ffffff54;border-radius:24px;background:#442e41;color:#fff;font:700 15px P,sans-serif;box-shadow:0 5px 20px #21172477;cursor:pointer}
+#to-top:focus-visible{outline:2px solid #ffd27a;outline-offset:3px}
+footer{font-size:12px;color:#f4e6ef;text-align:right}footer a{color:inherit}
+</style>
+<main>
+<header><small>졸업 메시지 라이브</small><h1 id="title">메시지 관리</h1><p id="status" role="status"></p></header>
+<ul id="messages" aria-label="최신 메시지부터"></ul>
+<footer>Designed by parcyun studio · <a href="https://www.instagram.com/parcyun/">@parcyun</a></footer>
+</main>
+<button id="to-top" type="button" hidden>↑ 맨 위로</button>
+<script type="module">
+const match=location.hash.match(/^#([\w-]{16})\.([\w-]{43})$/)
+const status=document.querySelector('#status')
+const list=document.querySelector('#messages')
+const topButton=document.querySelector('#to-top')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const endpoint=location.hostname==='127.0.0.1'?'/rooms':'https://grads-message-4w2wsa3lwq-du.a.run.app/rooms'
+const cards=new Map()
+const icons=['❤️','😄','👍','👏','🌸']
+let initialized=false, inFlight=false, deleting=false, revision=0, pendingRows=null
+
+async function request(op,fields={}){
+ const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,id:match[1],hostKey:match[2],...fields}),signal:AbortSignal.timeout(12000)})
+ if(!response.ok)throw Object.assign(new Error('request'),{status:response.status})
+ return response.json()
+}
+async function remove(item,ask){
+ if(deleting||(ask&&!confirm('이 메시지를 라이브 화면에서 삭제할까요?')))return
+ const node=cards.get(item.id)
+ const face=node?.querySelector('.card')
+ deleting=true
+ revision++
+ try{
+  await request('remove',{messageId:item.id})
+  if(node&&face&&!reduced.matches){
+   const height=node.getBoundingClientRect().height
+   const slide=face.animate([{transform:getComputedStyle(face).transform},{transform:'translateX(-105%)'}],{duration:230,easing:'ease-in',fill:'forwards'})
+   const collapse=node.animate([{height:height+'px',marginBottom:'9px'},{height:'0px',marginBottom:'0px'}],{duration:300,delay:110,easing:'ease-in-out',fill:'forwards'})
+   await Promise.all([slide.finished,collapse.finished])
+  }
+  node?.remove()
+  cards.delete(item.id)
+  if(pendingRows)pendingRows=pendingRows.filter(row=>row.id!==item.id)
+  updateTopButton()
+  status.textContent='메시지를 삭제했어요.'
+ }catch{
+  if(face)face.style.transform='translateX(-72px)'
+  status.textContent='삭제하지 못했어요. 다시 시도해 주세요.'
+ }
+ finally{deleting=false}
+}
+function card(item){
+ const row=document.createElement('li')
+ row.innerHTML='<button class="remove" tabindex="-1">삭제</button><div class="card"><span></span><button type="button">삭제</button></div>'
+ row.querySelector('span').textContent=(icons[item.icon]||'')+' '+item.body
+ for(const button of row.querySelectorAll('button'))button.onclick=()=>remove(item,true)
+ const face=row.querySelector('.card')
+ let start,open=false
+ face.addEventListener('pointerdown',event=>{
+  if(deleting||event.target.closest('button'))return
+  start={id:event.pointerId,x:event.clientX,y:event.clientY}
+ })
+ face.addEventListener('pointermove',event=>{
+  if(start?.id!==event.pointerId)return
+  const dx=event.clientX-start.x,dy=event.clientY-start.y
+  if(Math.abs(dy)>Math.abs(dx)&&Math.abs(dy)>10){start=null;return}
+  if(Math.abs(dx)>12){
+   face.setPointerCapture(event.pointerId)
+   face.style.transform='translateX('+Math.max(-row.clientWidth,Math.min(0,dx-(open?72:0)))+'px)'
+  }
+ })
+ face.addEventListener('pointerup',event=>{
+  if(start?.id!==event.pointerId)return
+  const dx=event.clientX-start.x,dy=event.clientY-start.y
+  if(Math.abs(dx)>Math.abs(dy)&&(dx<-row.clientWidth*.46||(open&&dx<-45))){
+   start=null
+   open=true
+   void remove(item,false)
+   return
+  }
+  if(Math.abs(dx)>28)open=dx<0
+  face.style.transform=open?'translateX(-72px)':''
+  start=null
+ })
+ face.addEventListener('pointercancel',()=>{start=null;face.style.transform=open?'translateX(-72px)':''})
+ return row
+}
+function render(rows){
+ const ids=new Set(rows.map(row=>row.id))
+ const positions=new Map([...cards.values()].map(node=>[node,node.getBoundingClientRect().top]))
+ for(const [id,node] of cards)if(!ids.has(id)){node.remove();cards.delete(id)}
+ const fresh=[]
+ for(const item of rows){
+  if(cards.has(item.id))continue
+  const node=card(item)
+  cards.set(item.id,node)
+  list.prepend(node)
+  fresh.push(node)
+ }
+ if(initialized&&!reduced.matches){
+  for(const [node,top] of positions){
+   if(!node.isConnected)continue
+   const delta=top-node.getBoundingClientRect().top
+   if(delta)node.animate([{transform:'translateY('+delta+'px)'},{transform:'translateY(0)'}],{duration:300,easing:'ease-out'})
+  }
+  for(const node of fresh)node.querySelector('.card').animate([{background:'#9b765e',opacity:.5},{background:'#59495c',opacity:1}],{duration:650,easing:'ease-out'})
+ }
+ initialized=true
+ status.textContent=rows.length?rows.length+'건 · 왼쪽으로 밀어서 삭제':'아직 등록된 메시지가 없어요.'
+}
+function atTop(){return window.scrollY<=1}
+function updateTopButton(){
+ const waiting=pendingRows?.filter(row=>!cards.has(row.id)).length||0
+ topButton.hidden=atTop()
+ topButton.textContent=waiting?'↑ 새 메시지 '+waiting+'건':'↑ 맨 위로'
+ topButton.setAttribute('aria-label',waiting?'맨 위로 가서 새 메시지 '+waiting+'건 보기':'맨 위로 이동')
+}
+function applyPending(){
+ if(atTop()&&pendingRows){
+  const rows=pendingRows
+  pendingRows=null
+  render(rows)
+ }
+ updateTopButton()
+}
+window.addEventListener('scroll',applyPending,{passive:true})
+topButton.onclick=()=>window.scrollTo({top:0,behavior:reduced.matches?'instant':'smooth'})
+async function poll(){
+ if(inFlight||deleting||document.hidden)return
+ inFlight=true
+ const requestedRevision=revision
+ try{
+  const data=await request('manage')
+  if(requestedRevision!==revision)return
+  document.querySelector('#title').textContent=data.school+' 메시지 관리'
+  pendingRows=data.rows
+  if(!initialized){render(pendingRows);pendingRows=null}
+  applyPending()
+ }catch(error){
+  if([403,404,410].includes(error.status)){
+   clearInterval(timer)
+   status.textContent=error.status===410?'서비스 운영이 종료됐어요.':'호스트 전용 QR을 다시 확인해 주세요.'
+  }else status.textContent='다시 연결하고 있어요.'
+ }finally{inFlight=false}
+}
+let timer
+if(match){status.textContent='메시지를 불러오고 있어요.';timer=setInterval(poll,1500);poll()}
+else status.textContent='호스트 전용 QR로 접속해 주세요.'
+</script>
+</html>

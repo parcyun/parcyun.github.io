@@ -163,15 +163,6 @@ body .ps-service-row>[data-studio-menu]{order:0}
 textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #dc2626;border-radius:12px}
 .send #info.error{color:#a11313}
 </style><body><script>
-// Keep in sync with Cloud Run moderation.mjs
-function blocked(body){
- const s=body.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')
- if(!s || /^[ᄀ-ᇿꥠ-꥿ힰ-퟿]+$/u.test(s))return true
- if(/^(.)\1{2,}$/u.test(s)||/^(.{2,}?)\1+$/u.test(s))return true
- const words=s.replace(/[0-9]/g,'')
- return /씨+발|시+발|씨팔|시팔|씨바|시바[ᄅ라]|ᄉᄇ|ᄊᄇ|ᄇᄉ|ᄌᄅ|ᄌ같|개새|개색[기끼]|이새끼|새끼야|병신|븅신|(?<![0-9])등신|지랄|좆|존나|엿먹|꺼져|닥쳐|느금마|니애미|니애비|미친[놈년새]|썅|fuck|shit|bitch|개같|개노답|멍청|찌질|찐따|못생|한심|역겨|재수없|꼴보기싫|비호감|극혐|쓰레기|무능|쓸모없|넌최악|너때문에망|다너때문|너만없|넌왜그렇게|넌못해|너는최악|너는싫|너싫|널싫어|너랑놀기싫|왕따|죽어|죽여버|사라져|망해라|바보/u.test(words)
-}
-
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
 const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:12000),body:JSON.stringify(data)})
@@ -211,11 +202,35 @@ function gate(wall){
  const r=await api({op,code:input.value,school:school.value.trim()})
  if(!r.ok){msg.textContent=({400:'학교 이름과 숫자를 확인해 주세요.',404:'등록된 코드가 없어요. 입력 내용을 확인해 주세요.',409:'이미 사용 중인 코드입니다. 다른 숫자를 선택하거나 화살표로 입장해 주세요.',429:'잠시 후 다시 시도해 주세요.'})[r.status]||'연결할 수 없어요. 다시 시도해 주세요.';return}
  const result=await r.json()
- if(op==='create'){school.value=result.school;input.value=result.code;msg.textContent='코드를 만들었어요. 적어 둔 뒤 화살표로 입장해 주세요.'}
- else{sessionStorage.setItem('graduation-view',JSON.stringify(result));if(location.hash==='#live')location.reload();else location.hash='live'}
+ const {hostKey,...view}=result
+ const storageKey='graduation-host:'+view.id
+ if(hostKey)localStorage.setItem(storageKey,hostKey)
+ const credential=hostKey||localStorage.getItem(storageKey)
+ function openWall(){
+  sessionStorage.setItem('graduation-view',JSON.stringify(view))
+  location.hash='live'
+ }
+ if(credential){
+  const link=new URL('./admin.html',location.href)
+  link.hash=view.id+'.'+credential
+  const dialog=document.createElement('dialog')
+  dialog.className='glass'
+  dialog.style.cssText='color:white;text-align:center;padding:24px;max-width:min(400px,90vw);border-radius:28px'
+  dialog.innerHTML='<h2>호스트 전용 관리자 QR</h2><p>휴대폰으로 스캔해 메시지를 관리하세요.</p><div class="qr" style="width:210px;margin:16px auto;background:white"></div><p>이 QR은 진행자만 보관해 주세요.</p><a target="_blank" rel="noopener">관리 화면 열기</a><br><button autofocus>메시지 화면 열기 →</button>'
+  dialog.querySelector('.qr').innerHTML=makeHostQR(link.href)
+  dialog.querySelector('a').href=link.href
+  dialog.querySelector('button').onclick=openWall
+  dialog.addEventListener('close',()=>dialog.remove())
+  gate.append(dialog)
+  dialog.showModal()
+ }else if(op==='join'){openWall()}
+ else{msg.textContent='코드를 만들었어요. 화살표로 입장해 주세요.'}
  }catch{msg.textContent='인터넷 연결을 확인해 주세요.'}
  finally{busy=false;school.disabled=input.disabled=create.disabled=enter.disabled=false}
  }
+ for(const button of [create,enter])button.addEventListener('pointerdown',event=>{
+  if(document.activeElement===input||document.activeElement===school)event.preventDefault()
+ })
  create.onclick=()=>action('create')
  gate.querySelector('form').onsubmit=e=>{e.preventDefault();if(!enter.disabled)action('join')}
 }
@@ -236,7 +251,7 @@ function rejectMessage(){
  try{localStorage.removeItem(storeKey)}catch{}
  field.setAttribute('aria-invalid','true')
  info.classList.add('error')
- info.textContent='상처 주는 말이나 반복 표현, 자음만 쓴 글은 보낼 수 없어요. 축하하는 마음을 문장으로 적어 주세요.'
+ info.textContent='상처를 주거나 다른 친구를 배제하는 말, 자음만 쓴 글이나 반복 표현은 보내기 어려워요.'
  field.focus()
  shake?.cancel()
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -255,7 +270,6 @@ let posting=false
 async function deliver(payload){
  if(posting)return
  field.value=payload.body;field.oninput();$('#icons').children[payload.icon]?.click()
- if(blocked(field.value))return rejectMessage()
  posting=true
  try{localStorage.setItem(storeKey,JSON.stringify(payload))}catch{}
  field.readOnly=true;btn.disabled=true
@@ -289,7 +303,7 @@ if(Date.now()>=cutoff){body.className='send';body.innerHTML='<main style="text-a
 else if(dest){send();const counter=document.createElement('div');counter.hidden=true;counter.id='visitor-stats';body.append(counter);const js=document.createElement('script');js.src='/visitor-counter.js?v=20261215-grad';document.head.append(js)}
 else {
  const asset=file=>new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=file;el.onload=resolve;el.onerror=reject;document.head.append(el)})
- Promise.all([asset('./photos.js'),room?asset('./dexter-qr.js'):null]).then(live).then(studioDock).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
+ Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(studioDock).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
 }
 async function live(){
 body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
@@ -393,12 +407,19 @@ async function poll(){
  if(inflight||document.hidden)return
  inflight=true
  try{
- const response=await api({op:'read',...room,after:count});if(response.status===404||response.status===403){sessionStorage.removeItem('graduation-view');location.replace(location.pathname);return}if(!response.ok)throw Error();const additions=await response.json();idle=additions.length?0:idle+1;const rows=additions.length&&count?notes.concat(additions):count?notes:additions
- if(rows.length<count){location.reload();return}
- if(rows.length>count){
- let first=!count;notes=rows;iconBag=[];iconFresh.push(...rows.slice(count).map(n=>n.icon));fresh.push(...rows.slice(count));queue=[];count=rows.length
- if(first&&!seed){start()}
- else if(active.size<(innerWidth<760?8:16))spawn(.04)
+ const response=await api({op:'read',...room,snapshot:true})
+ if(response.status===404||response.status===403){sessionStorage.removeItem('graduation-view');location.replace(location.pathname);return}
+ if(!response.ok)throw Error()
+ const rows=await response.json(), before=new Set(notes.map(note=>note.id)), current=new Set(rows.map(note=>note.id))
+ const additions=rows.filter(note=>!before.has(note.id))
+ const removed=notes.some(note=>!current.has(note.id))
+ idle=additions.length||removed?0:idle+1
+ if(additions.length||removed){
+  const first=!count
+  notes=rows;count=rows.length;queue=[];iconBag=[];iconFresh=[];fresh=[]
+  iconFresh.push(...additions.map(note=>note.icon));fresh.push(...additions)
+  if(removed||(first&&!seed)){start()}
+  else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }
  $('#status').textContent=room.school?room.school+' · '+room.code:count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
  }catch{idle++;$('#status').textContent='다시 연결 중'}

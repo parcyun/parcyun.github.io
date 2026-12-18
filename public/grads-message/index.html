@@ -138,7 +138,7 @@ body:has(.clean) :is(.ps-service-actions,#ps-footer-root,.ps-visits-float){displ
 .demo .bubble{color:#fffb;background:linear-gradient(135deg,#ffffff29,#ffffff0c),#201c2c44;text-shadow:none}
 .gate form.glass{transform:translateZ(0)}
 .gate{pointer-events:none}
-.gate form{pointer-events:auto}
+.gate form,.host-qr{pointer-events:auto}
 @media(max-width:760px),(max-height:690px){.gate{pointer-events:auto}}
 .demo .bg{filter:none}
 @font-face{font-family:'Covered By Your Grace';src:url('./CoveredByYourGrace.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
@@ -214,9 +214,9 @@ function gate(wall){
   const link=new URL('./admin.html',location.href)
   link.hash=view.id+'.'+credential
   const dialog=document.createElement('dialog')
-  dialog.className='glass'
+  dialog.className='glass host-qr'
   dialog.style.cssText='color:white;text-align:center;padding:24px;max-width:min(400px,90vw);border-radius:28px'
-  dialog.innerHTML='<h2>호스트 전용 관리자 QR</h2><p>휴대폰으로 스캔해 메시지를 관리하세요.</p><div class="qr" style="width:210px;margin:16px auto;background:white"></div><p>이 QR은 진행자만 보관해 주세요.</p><a target="_blank" rel="noopener">관리 화면 열기</a><br><button autofocus>메시지 화면 열기 →</button>'
+  dialog.innerHTML='<h2>호스트 전용 관리자 QR</h2><p>휴대폰으로 스캔해 메시지를 관리하세요.</p><div class="qr" style="width:210px;margin:16px auto;background:white"></div><p>이 QR은 진행자만 보관해 주세요.</p><a target="_blank" rel="noopener">관리 화면 열기</a><br><button type="button" autofocus>메시지 화면 열기 →</button>'
   dialog.querySelector('.qr').innerHTML=makeHostQR(link.href)
   dialog.querySelector('a').href=link.href
   dialog.querySelector('button').onclick=openWall
@@ -331,9 +331,20 @@ async function photo(){
 photo()
 let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],fresh=[],count=0,previous,seed=true
 const rnd=(a,b)=>a+Math.random()*(b-a)
+const priorityMs=15000
+let replayCount=0
 function next(){
- if(fresh.length)return fresh.shift()
- if(!queue.length){queue=shuffle([...notes]);if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())}
+ const cutoff=Date.now()-priorityMs
+ while(fresh.length){
+  const note=fresh.shift()
+  if(note.created>cutoff)return note
+ }
+ const eligible=notes.filter(note=>!(note.created>cutoff))
+ if(!queue.length||replayCount!==eligible.length){
+  replayCount=eligible.length
+  queue=shuffle(eligible)
+  if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())
+ }
  return queue.shift()
 }
 const active=new Set()
@@ -363,7 +374,7 @@ function floatIcon(offset=0){
  anim.onfinish=()=>el.remove()
 }
 function spawn(offset=0){
- let data=next();previous=data
+ const data=next();if(!data)return;previous=data
  const el=document.createElement('div');el.className='bubble'
  el.textContent=data.body;wall.append(el)
  const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth,space=Math.max(0,W-w-32),duration=22000
@@ -416,8 +427,10 @@ async function poll(){
  idle=additions.length||removed?0:idle+1
  if(additions.length||removed){
   const first=!count
-  notes=rows;count=rows.length;queue=[];iconBag=[];iconFresh=[];fresh=[]
-  iconFresh.push(...additions.map(note=>note.icon));fresh.push(...additions)
+  notes=rows;count=rows.length;queue=[];iconBag=[];iconFresh=[]
+  fresh=fresh.filter(note=>current.has(note.id))
+  const recent=additions.filter(note=>note.created>Date.now()-priorityMs)
+  iconFresh.push(...recent.map(note=>note.icon));fresh.push(...recent)
   if(removed||(first&&!seed)){start()}
   else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }

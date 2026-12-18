@@ -329,22 +329,10 @@ async function photo(){
  setTimeout(photo,7600)
 }
 photo()
-let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],fresh=[],count=0,previous,seed=true
+let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],count=0,previous,seed=true
 const rnd=(a,b)=>a+Math.random()*(b-a)
-const priorityMs=15000
-let replayCount=0
 function next(){
- const cutoff=Date.now()-priorityMs
- while(fresh.length){
-  const note=fresh.shift()
-  if(note.created>cutoff)return note
- }
- const eligible=notes.filter(note=>!(note.created>cutoff))
- if(!queue.length||replayCount!==eligible.length){
-  replayCount=eligible.length
-  queue=shuffle(eligible)
-  if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())
- }
+ if(!queue.length){queue=shuffle([...notes]);if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())}
  return queue.shift()
 }
 const active=new Set()
@@ -362,10 +350,10 @@ function drift(x,dx,w,h,icon=false){
  return {offset:t,opacity:visibility*(icon?.94:1)*Math.max(0,Math.min(1,t/.14,(.86-t)/.18)),transform:'translate3d('+left+'px,'+top+'px,0)'+(icon?' rotate('+(-13+t*26)+'deg)':'')}
  })
 }
-let iconBag=[],emojiTick,iconFresh=[]
+let iconBag=[],emojiTick
 function floatIcon(offset=0){
  if(!iconBag.length)iconBag=shuffle(notes.map(n=>n.icon))
- const el=document.createElement('div');el.className='floatIcon';el.textContent=icons[iconFresh.length?iconFresh.shift():iconBag.shift()]
+ const el=document.createElement('div');el.className='floatIcon';el.textContent=icons[iconBag.shift()]
  el.style.fontSize=rnd(32,Math.min(78,innerWidth*.105))+'px';wall.append(el)
  const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth
  let x=rnd(20,W-w-20),dx=Math.max(16-x,Math.min(W-w-16-x,rnd(-.24,.24)*W))
@@ -427,10 +415,7 @@ async function poll(){
  idle=additions.length||removed?0:idle+1
  if(additions.length||removed){
   const first=!count
-  notes=rows;count=rows.length;queue=[];iconBag=[];iconFresh=[]
-  fresh=fresh.filter(note=>current.has(note.id))
-  const recent=additions.filter(note=>note.created>Date.now()-priorityMs)
-  iconFresh.push(...recent.map(note=>note.icon));fresh.push(...recent)
+  notes=rows;count=rows.length;queue=[];iconBag=[]
   if(removed||(first&&!seed)){start()}
   else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }

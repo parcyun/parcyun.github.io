@@ -12,7 +12,7 @@ async function setup(page,{legacy=false,failLoad=false,failSubmit=false,width=12
  await expect(page.locator('.tenten-ranking')).toBeVisible();return calls;
 }
 test('verified receipt submits explicitly, public list refreshes and submitted row flashes',async({page})=>{
- const calls=await setup(page);await expect(page.locator('tbody')).toContainText('공개 플레이어');await expect(page.locator('tbody')).not.toContainText('앨리스');const pending=page.locator('.ranking-pending');await expect(pending).toContainText('앨리스·점수·소요 시간이 공개됩니다');const submit=pending.getByRole('button',{name:'기록 제출',exact:true});await expect(submit).toBeEnabled();await submit.click();await expect(pending.locator('[role=status]')).toHaveText('기록을 제출했어요.');await expect(submit).toBeDisabled();await expect(page.locator('tbody')).toContainText('앨리스');await expect(page.locator('.ps-submitted-row')).toHaveCount(1);expect(calls).toEqual([{receiptId:'receipt-id',token:'rank-only-token',consent:true}]);const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key))[0],key);expect(saved).toMatchObject({submitted:true,publicRecordId:'public-alice',submittedRank:2});expect(calls[0]).not.toHaveProperty('score');
+ const calls=await setup(page);await expect(page.locator('tbody')).toContainText('공개 플레이어');await expect(page.locator('tbody')).not.toContainText('앨리스');const pending=page.locator('.ranking-pending');await expect(pending).toContainText('앨리스·점수·소요 시간이 공개됩니다');const submit=pending.getByRole('button',{name:'기록 제출',exact:true});await expect(submit).toBeEnabled();await submit.click();await expect(pending).toBeHidden();await expect(page.locator('.ps-best-record-score strong')).toHaveText('2위');await expect(page.locator('.ps-last-ranking')).toContainText('마지막 제출 기록');await expect(page.locator('.ranking-affiliation').first()).not.toBeEmpty();await expect(page.locator('.gg-ranking-award')).toBeVisible();await expect(page.locator('tbody')).toContainText('앨리스');await expect(page.locator('.ps-submitted-row')).toHaveCount(1);expect(calls).toEqual([{receiptId:'receipt-id',token:'rank-only-token',consent:true}]);const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key))[0],key);expect(saved).toMatchObject({submitted:true,publicRecordId:'public-alice',submittedRank:2});expect(calls[0]).not.toHaveProperty('score');
 });
 test('legacy local records remain personal and have no enabled public submission',async({page})=>{
  const calls=await setup(page,{legacy:true});await expect(page.locator('.ps-best-record-score>b')).toHaveText('1,200점');await expect(page.locator('.ranking-pending')).toBeVisible();await expect(page.locator('.ranking-pending button')).toBeDisabled();await expect(page.locator('.ranking-pending')).toContainText('서버 검증이 없는 이전 로컬 기록');await expect(page.locator('tbody')).not.toContainText('앨리스');expect(calls).toEqual([]);
@@ -25,4 +25,46 @@ test('submission error keeps the record pending and allows retry',async({page})=
 });
 test('mobile pending control stays discoverable without horizontal clipping',async({page})=>{
  await setup(page,{width:320});await expect(page.locator('tbody')).toContainText('공개 플레이어');await page.waitForFunction(()=>!document.querySelector('.tenten-ranking').getAnimations().some(a=>a.playState==='running'));const check=await page.evaluate(()=>{const d=document.querySelector('.tenten-ranking'),p=d.querySelector('.ranking-pending'),b=p.querySelector('button'),r=b.getBoundingClientRect();return{dialogFits:d.scrollWidth<=d.clientWidth,pendingFits:p.scrollWidth<=p.clientWidth,buttonVisible:r.top>=0&&r.bottom<=innerHeight,tableHeight:d.querySelector('.ranking-scroll').clientHeight}});expect(check.dialogFits).toBe(true);expect(check.pendingFits).toBe(true);expect(check.buttonVisible).toBe(true);expect(check.tableHeight).toBeGreaterThanOrEqual(50);await page.locator('.tenten-ranking').evaluate(d=>d.scrollTop=d.scrollHeight);expect(await page.locator('.ps-best-record-score').evaluate(e=>e.getBoundingClientRect().bottom<=innerHeight)).toBe(true);await page.screenshot({path:__dirname+'/public-ranking-mobile.png',animations:'disabled'});
+});
+test('show more preserves ties and refresh resets the list on mobile',async({page})=>{
+ await setup(page,{width:320});
+ await expect(page.locator('tbody')).toContainText('공개 플레이어');
+ const rows=Array.from({length:42},(_,i)=>({...rival,id:'r'+i,score:2000-(i===20?19:i)}));
+ await page.route('**/api/rankings?*',route=>route.fulfill({json:{rows}}));
+ const refresh=page.getByRole('button',{name:'기록 새로고침'});
+ await refresh.click();
+ const list=page.locator('tbody tr'),more=page.locator('.ranking-more');
+ await expect(list).toHaveCount(20);
+ await more.click();
+ await expect(list).toHaveCount(40);
+ await expect(list.nth(20).locator('td').first()).toHaveText('20');
+ await expect(list.nth(21).locator('td').first()).toHaveText('22');
+ await more.click();
+ await expect(list).toHaveCount(42);
+ await expect(more).toBeHidden();
+ expect(await page.locator('.ranking-scroll').evaluate(e=>e.scrollWidth<=e.clientWidth)).toBe(true);
+ await refresh.click();
+ await expect(list).toHaveCount(20);
+ await page.locator('[data-value="submit"]').click();
+ await expect(page.locator('thead')).toContainText('제출 횟수');
+ await expect(more).toBeHidden();
+});
+test('retry reloads public records without reopening the sheet',async({page})=>{
+ await setup(page,{failLoad:true});
+ await expect(page.locator('.ranking-retry')).toBeVisible();
+ await page.route('**/api/rankings?*',route=>route.fulfill({json:{rows:[rival]}}));
+ await page.locator('.ranking-retry').click();
+ await expect(page.locator('tbody')).toContainText('공개 플레이어');
+});
+test('expired high score cannot block a valid submission',async({page})=>{
+ const calls=await setup(page);
+ await page.evaluate(({key,record})=>{
+  const old={...record,id:'expired',score:5000,receipt:{id:'old-id',token:'expired',expiresAt:Date.now()-1000}};
+  localStorage.setItem(key,JSON.stringify([old,record]));
+  window.dispatchEvent(new Event('tenten-records-updated'));
+ },{key,record});
+ await expect(page.locator('.ranking-pending strong')).toContainText('1,200점');
+ await page.locator('.ranking-pending button').click();
+ await expect(page.locator('.ranking-pending')).toContainText('제출 기한');
+ expect(calls.map(c=>c.receiptId)).toEqual(['receipt-id']);
 });

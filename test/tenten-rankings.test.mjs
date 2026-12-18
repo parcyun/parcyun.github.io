@@ -28,3 +28,14 @@ test('Firestore store writes only sanitized data and repeated create reads exist
  const s=snapshot(),room={started:now,roundRecords:[s]},api=await createRankings({rooms:{rooms:new Map([['123456',room]])},now:()=>now,db});
  const one=await api.submit(proof(s)),two=await api.submit(proof(s));assert.deepEqual(one,two);assert.equal(documents.size,1);assert.equal(creates,2);assert.ok(orders.every(o=>o[0]==='efficiency'&&o[1]==='desc'));assert.deepEqual(Object.keys([...documents.values()][0]).sort(),[...fields,'efficiency'].sort());
 });
+test('school is optional, consent gated and immutable on repeated submission',async()=>{
+ const s=snapshot(),{api}=await setup([s]);
+ const data={...proof(s),school:' 예시초등학교 ',schoolInfo:{address:'private'}};
+ await assert.rejects(api.submit({...data,consent:false}));
+ assert.deepEqual((await api.list(filters)).rows,[]);
+ const first=await api.submit(data);
+ assert.equal(first.record.school,'예시초등학교');
+ assert.deepEqual(await api.submit({...data,school:'다른학교'}),first);
+ assert.deepEqual((await api.list(filters)).rows,[first.record]);
+ assert.equal('schoolInfo' in first.record,false);
+});

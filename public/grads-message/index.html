@@ -37,13 +37,7 @@ aside{background:white;border-radius:24px;color:#222;padding:8px 8px 16px;text-a
 .send{background:radial-gradient(85% 75% at 5% 0,#ffe3aa,transparent),radial-gradient(90% 65% at 98% 91%,#f3c8bc,transparent),#fff9ef;min-height:100svh;color:#25221f;display:grid;place-items:center;padding:28px 18px}
 main{width:min(100%,460px);min-width:0}main h1{font-size:clamp(32px,8vw,43px);letter-spacing:-.06em;margin:18px 0 12px}main p{color:#695e55;line-height:1.6;font-size:16px}
 form.glass{margin:28px 0 20px;padding:20px;border-radius:32px;background:#ffffffad;border-color:white;box-shadow:0 20px 60px #79541413}
-textarea,.typing-preview{font:500 21px/1.55 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:none;border:none;outline:none;resize:none;width:100%;height:155px;color:inherit}textarea::placeholder{color:#968d83}
-.typing-area{position:relative}
-.typing-area textarea,.typing-preview{display:block;margin:0;padding:2px;letter-spacing:normal;word-break:normal;white-space:pre-wrap;overflow-wrap:break-word;text-align:start}
-.typing-preview{position:absolute;inset:0;overflow:hidden;pointer-events:none;user-select:none}
-.typing-preview::after{content:"";border-right:2px solid #007aff}
-.typing-area.hold textarea{opacity:0}
-.typing-area:not(.hold) .typing-preview{display:none}
+textarea{font:500 21px/1.55 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:none;border:none;outline:none;resize:none;width:100%;height:155px;color:inherit}textarea::placeholder{color:#968d83}
 #icons,.actions{display:flex;align-items:center;justify-content:space-between;gap:4px}#icons{border-top:1px solid #0001;padding:18px 0}
 #icons button{border-radius:50%;width:18%;max-width:60px;aspect-ratio:1;font-size:clamp(23px,7vw,31px);padding:0;transition:.2s}#icons [aria-pressed=true]{background:#ffeac0;box-shadow:inset 0 0 0 2px #ffb11a;transform:scale(1.07)}
 .actions{color:#766d63;font-size:14px}.submit{width:56px;height:56px;border-radius:50%;background:#ffb11a;color:#1e1914;display:grid;place-items:center}.submit:disabled{background:#ddd6cb;color:white}
@@ -263,43 +257,7 @@ function rejectMessage(){
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
  shake=field.animate([0,-6,6,-6,6,-5,5,-3,3,0].map(x=>({transform:'translateX('+x+'px)'})),360)
 }
-let holding=false
-// Some iOS keyboards delete the last Hangul character before inserting its replacement.
-if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)){
- const area=document.createElement('div'),preview=document.createElement('div')
- area.className='typing-area';preview.className='typing-preview'
- preview.setAttribute('aria-hidden','true')
- field.before(area);area.append(field,preview)
- let previous='',scroll=0,timeout
- function release(){
-  clearTimeout(timeout)
-  if(!holding)return
-  holding=false
-  area.classList.remove('hold')
-  if(!composing)updateInput()
- }
- field.addEventListener('beforeinput',()=>{
-  previous=field.selectionStart===field.value.length?field.value:''
-  scroll=field.scrollTop
- })
- field.addEventListener('input',e=>{
-  release()
-  if(!e.isComposing&&field.value===previous.slice(0,-1)&&/[ㄱ-ㅎㅏ-ㅣ가-힣]$/.test(previous)){
-   holding=true
-   preview.textContent=previous
-   area.classList.add('hold')
-   preview.scrollTop=scroll
-   timeout=setTimeout(release,130)
-  }
-  previous=''
- })
- field.addEventListener('blur',release)
- field.addEventListener('pointerdown',release)
-}
-let composing=false
-field.addEventListener('compositionstart',()=>{composing=true})
-field.addEventListener('compositionend',()=>{composing=false;updateInput()})
-field.oninput=e=>{if(!holding&&!composing&&!e.isComposing)updateInput()}
+field.oninput=updateInput
 function updateInput(){
  if(field.hasAttribute('aria-invalid')){
  shake?.cancel()
@@ -343,7 +301,7 @@ async function deliver(payload){
  $('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[payload.icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>'
  $('.again').onclick=send
 }
-$('form').onsubmit=e=>{e.preventDefault();if(!holding&&!composing&&!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
+$('form').onsubmit=e=>{e.preventDefault();if(!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
 try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&saved.op==='post'&&saved.nonce&&saved.body)deliver(saved)}catch{}
 
 }

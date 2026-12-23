@@ -340,8 +340,15 @@ async function photo(){
 photo()
 let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],count=0,previous,seed=true
 const rnd=(a,b)=>a+Math.random()*(b-a)
+const messageKey=note=>note.body.normalize('NFC').trim().replace(/\s+/gu,' ')
+let messages=notes
 function next(){
- if(!queue.length){queue=shuffle([...notes]);if(queue.length>1&&queue[0]===previous)queue.push(queue.shift())}
+ const visible=new Set([...active].map(item=>item.key))
+ const available=note=>!visible.has(messageKey(note))
+ if(!queue.length){
+  queue=shuffle(messages.filter(available))
+  if(queue.length>1&&messageKey(queue[0])===previous)queue.push(queue.shift())
+ }
  return queue.shift()
 }
 const active=new Set()
@@ -371,7 +378,7 @@ function floatIcon(offset=0){
  anim.onfinish=()=>el.remove()
 }
 function spawn(offset=0){
- const data=next();if(!data)return;previous=data
+ const data=next();if(!data)return;previous=messageKey(data)
  const el=document.createElement('div');el.className='bubble'
  el.textContent=data.body;wall.append(el)
  const w=el.offsetWidth,h=el.offsetHeight,H=innerHeight,W=innerWidth,space=Math.max(0,W-w-32),duration=22000
@@ -392,7 +399,7 @@ function spawn(offset=0){
  }
  const {x,dx}=best
  const anim=el.animate(drift(x,dx,w,h,false),{duration,fill:'both',easing:'linear'})
- anim.currentTime=offset*duration;let item={anim,x,dx,w,h};active.add(item);anim.onfinish=()=>{el.remove();active.delete(item)}
+ anim.currentTime=offset*duration;let item={anim,x,dx,w,h,key:previous};active.add(item);anim.onfinish=()=>{el.remove();active.delete(item)}
 }
 function clear(){for(const p of active)p.anim.cancel();active.clear();document.querySelectorAll('.bubble').forEach(n=>n.remove())}
 let tick
@@ -402,8 +409,8 @@ function start(){
  for(let i=0;i<Math.min(innerWidth<760?3:6,notes.length);i++)floatIcon(.08+i*.115)
  emojiTick=setInterval(()=>{if(!document.hidden&&notes.length)floatIcon()},innerWidth<760?5400:3200)
  let n=innerWidth<760?8:16
- for(let i=0;i<Math.min(n,notes.length);i++)spawn(notes.length===1?.075:.73-i*.73/n)
- tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,notes.length))spawn()},22000/n)
+ for(let i=0;i<Math.min(n,messages.length);i++)spawn(messages.length===1?.075:.73-i*.73/n)
+ tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,messages.length))spawn()},22000/n)
 }
 let timer,savedWidth=innerWidth;window.onresize=()=>{if(!room&&Math.abs(savedWidth-innerWidth)<4)return;savedWidth=innerWidth;clearTimeout(timer);timer=setTimeout(start,250)}
 let sleepTimer,inflight=false,idle=0
@@ -425,6 +432,7 @@ async function poll(){
  if(additions.length||removed){
   const first=!count
   notes=rows;count=rows.length;queue=[];iconBag=[]
+  messages=[...new Map(rows.map(note=>[messageKey(note),note])).values()]
   if(removed||(first&&!seed)){start()}
   else if(active.size<(innerWidth<760?8:16))spawn(.04)
  }

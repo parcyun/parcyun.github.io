@@ -164,10 +164,11 @@ textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #
 body.send #message-stats{display:grid;font:500 12px/1.35 system-ui,sans-serif;white-space:nowrap;grid-template-columns:auto auto;justify-self:center;gap:3px 14px;padding:8px 18px}
 body.send #message-stats small{grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
 .send #info.error{color:#a11313}
-.network{display:flex;align-items:center;gap:.52em;margin-top:.62em;color:#fff;font:600 clamp(12px,1.05vw,20px)/1.35 system-ui,sans-serif;letter-spacing:-.025em;white-space:nowrap;text-shadow:0 1px 4px #0006}
-.demo .network,.network .spinner{display:none}
+.network{display:flex;align-items:center;gap:.45em;margin-top:.6em;color:#fff;font:350 clamp(10px,.85vw,16px)/1.35 system-ui,sans-serif;letter-spacing:-.025em;white-space:nowrap;text-shadow:0 1px 4px #0006}
+.network .ping{font-variant-numeric:tabular-nums;letter-spacing:0}
+.demo .network,.network .spinner,.network[data-state=lost] .ping{display:none}
 .signal{position:relative;display:flex;align-items:end;gap:2px;height:1em;flex:none}
-.signal i{width:3px;flex:none;border-radius:.07em;background:#92949b}
+.signal i{width:2px;flex:none;border-radius:.07em;background:#92949b}
 .signal i:nth-child(1){height:32%}.signal i:nth-child(2){height:54%}.signal i:nth-child(3){height:76%}.signal i:nth-child(4){height:100%}
 .signal i.lit{background:white}
 .network[data-state=slow]{color:#ffab43}
@@ -361,7 +362,7 @@ else {
  Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(()=>studioDock().catch(()=>{})).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
 }
 async function live(){
-body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1><div class="network" role="status" aria-label="네트워크 연결 상태"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="label">연결 확인 중</span><span class="spinner" aria-hidden="true"></span></div></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
+body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1><div class="network" role="status" aria-label="네트워크 연결 상태"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="label">연결 확인 중</span><span class="ping" aria-hidden="true"></span><span class="spinner" aria-hidden="true"></span></div></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
 const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
 dialog.innerHTML='<button id="dismiss" aria-label="닫기">×</button><h2>축하 메시지 보내기</h2>'+qr+'<button id="printQr">인쇄하기</button>'
 wall.append(dialog);$('header').prepend($('aside'))
@@ -460,12 +461,13 @@ function start(){
 }
 let timer,savedWidth=innerWidth;window.onresize=()=>{if(!room&&Math.abs(savedWidth-innerWidth)<4)return;savedWidth=innerWidth;clearTimeout(timer);timer=setTimeout(start,250)}
 const network=$('.network'),bars=network.querySelectorAll('i')
-function connection(state,level=0){
+function connection(state,level=0,ms,pending=false){
  const label={stable:'안정적',slow:'불안정',lost:'끊김'}[state]
  if(network.dataset.state!==state){
   network.dataset.state=state
   network.querySelector('.label').textContent=label
  }
+ network.querySelector('.ping').textContent=state==='lost'?'':(pending?'≥ ':'')+(ms==null?'–':Math.round(ms))+' ms'
  bars.forEach((bar,i)=>bar.classList.toggle('lit',i<level))
 }
 const cacheKey='graduation-wall-v1'
@@ -493,7 +495,7 @@ async function poll(){
  if(inflight||document.hidden)return
  inflight=true
  const began=performance.now()
- const slow=setTimeout(()=>{if(!failures&&navigator.onLine)connection('slow',1)},1200)
+ const slow=setTimeout(()=>{if(!failures&&navigator.onLine)connection('slow',1,performance.now()-began,true)},1200)
  try{
   const response=await api({op:'read',...room,snapshot:true})
   if([403,404,410].includes(response.status)){
@@ -513,7 +515,7 @@ async function poll(){
   idle=changed?0:idle+1
   failures=0
   const level=ms<250?4:ms<600?3:ms<1200?2:1
-  if(navigator.onLine)connection(level>=3?'stable':'slow',level)
+  if(navigator.onLine)connection(level>=3?'stable':'slow',level,ms)
   else connection('lost')
  }catch{
   failures++

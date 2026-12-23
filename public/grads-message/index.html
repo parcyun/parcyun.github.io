@@ -107,7 +107,7 @@ dialog button{border-radius:30px;background:#222;color:white;padding:13px 30px}#
 .gate #notice{line-height:22px}
 @font-face{font-family:GradText;src:url(./Pretendard.woff2);font-display:swap}.wall:not(.demo) .bubble{font-family:GradText,P,sans-serif}.wall footer>span{display:none}
 body .ps-service-actions{align-items:flex-end!important;gap:8px;pointer-events:auto}
-body .ps-service-actions :is(.ps-service-qr,.ps-service-menu-toggle,.ps-share-fab),body #visitor-stats:not(:empty){background:linear-gradient(140deg,#ffffff27,#ffffff09),#17171f77!important;color:white!important;border:1px solid #fff5!important;box-shadow:0 4px 22px #0001,inset 0 1px #fff4!important;backdrop-filter:blur(15px);border-radius:30px!important}
+body .ps-service-actions :is(.ps-service-qr,.ps-service-menu-toggle,.ps-share-fab),body #visitor-stats:not(:empty),body.send #message-stats{background:linear-gradient(140deg,#ffffff27,#ffffff09),#17171f77!important;color:white!important;border:1px solid #fff5!important;box-shadow:0 4px 22px #0001,inset 0 1px #fff4!important;backdrop-filter:blur(15px);border-radius:30px!important}
 body .ps-service-row{gap:8px}
 body .ps-service-row button{width:43px!important;height:43px!important;min-width:43px!important}
 body .ps-service-row button:hover{transform:scale(1.06)}
@@ -161,8 +161,8 @@ body .ps-service-row>[data-studio-menu]{order:0}
  body .gate{padding-bottom:110px;place-items:safe center}
 }
 textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #dc2626;border-radius:12px}
-body.send #visitor-stats:not(:empty){display:grid;grid-template-columns:auto auto;justify-self:center;gap:3px 14px;padding:8px 18px}
-body.send #visitor-stats:not(:empty)::before{content:"지금까지 전달된 따뜻한 마음";grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
+body.send #message-stats{display:grid;font:500 12px/1.35 system-ui,sans-serif;white-space:nowrap;grid-template-columns:auto auto;justify-self:center;gap:3px 14px;padding:8px 18px}
+body.send #message-stats small{grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
 .send #info.error{color:#a11313}
 </style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
@@ -242,8 +242,24 @@ function closing(){
  if(!sessionStorage.getItem('closed-grads')){sessionStorage.setItem('closed-grads','1');location.reload()}
 }
 setInterval(closing,1000)
+let countRequest=0
+async function refreshMessageCounts(){
+ const request=++countRequest
+ try{
+  const response=await api({op:'counts'})
+  if(!response.ok)return
+  const {today,total}=await response.json()
+  if(request!==countRequest||!Number.isSafeInteger(today)||!Number.isSafeInteger(total))return
+  const fields=document.querySelectorAll('#message-stats b')
+  fields[0].textContent=today.toLocaleString('ko-KR')
+  fields[1].textContent=total.toLocaleString('ko-KR')
+ }catch{}
+}
 function send(){
-body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>이름, 연락처, 주소는 적지 마세요.</p></main>'
+body.className='send'
+const markup='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>이름, 연락처, 주소는 적지 마세요.</p></main>'
+if($('main'))$('main').outerHTML=markup
+else body.innerHTML=markup
 let icon=0;const field=$('textarea'),btn=$('.submit')
 icons.forEach((v,i)=>{let el=document.createElement('button');el.type='button';el.textContent=v;el.setAttribute('aria-label',names[i]);el.setAttribute('aria-pressed',!i);el.onclick=()=>{icon=i;[...$('#icons').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};$('#icons').append(el)})
 const info=$('#info'),notice=info.innerHTML
@@ -287,7 +303,7 @@ async function deliver(payload){
  $('#info').textContent=navigator.onLine?(attempt?'전송 대기 중이에요. 순서대로 다시 보내고 있어요.':'전송 중이에요. 잠시만 기다려 주세요.'):'인터넷 연결이 돌아오면 자동으로 다시 보낼게요.'
  try{
  const r=await api(payload)
- if(r.ok)break
+ if(r.ok){refreshMessageCounts();break}
  if([400,403,404,410].includes(r.status)){
  $('#info').textContent='참여 주소를 확인해 주세요. 작성한 내용은 남아 있어요.'
  field.readOnly=false;btn.disabled=false;posting=false
@@ -304,14 +320,28 @@ async function deliver(payload){
  }
  try{localStorage.removeItem(storeKey)}catch{}
  $('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[payload.icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>'
- $('.again').onclick=()=>{const counter=$('#visitor-stats');send();if(counter)body.append(counter)}
+ $('.again').onclick=send
 }
 $('form').onsubmit=e=>{e.preventDefault();if(!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
 try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&saved.op==='post'&&saved.nonce&&saved.body)deliver(saved)}catch{}
 
 }
 if(Date.now()>=cutoff){body.className='send';body.innerHTML='<main style="text-align:center"><h1>졸업을 축하해!</h1><p>졸업 메시지 라이브가 종료되었습니다.</p></main>'}
-else if(dest){send();const counter=document.createElement('div');counter.hidden=true;counter.id='visitor-stats';body.append(counter);const js=document.createElement('script');js.src='/visitor-counter.js?v=20261215-grad';document.head.append(js)}
+else if(dest){
+ send()
+ const counter=document.createElement('div')
+ counter.id='message-stats'
+ counter.innerHTML='<small>지금까지 전달된 따뜻한 마음</small><span>오늘 <b>–</b>건</span><span>전체 <b>–</b>건</span>'
+ body.append(counter)
+ const visits=document.createElement('div')
+ visits.hidden=true
+ visits.innerHTML='<div id="visitor-stats"></div>'
+ body.append(visits)
+ const js=document.createElement('script');js.src='/visitor-counter.js?v=20261215-grad';document.head.append(js)
+ refreshMessageCounts()
+ setInterval(()=>{if(!document.hidden)refreshMessageCounts()},60000)
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshMessageCounts()})
+}
 else {
  const asset=file=>new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=file;el.onload=resolve;el.onerror=reject;document.head.append(el)})
  Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(studioDock).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})

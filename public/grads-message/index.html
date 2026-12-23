@@ -161,6 +161,8 @@ body .ps-service-row>[data-studio-menu]{order:0}
  body .gate{padding-bottom:110px;place-items:safe center}
 }
 textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #dc2626;border-radius:12px}
+body.send #visitor-stats:not(:empty){display:grid;grid-template-columns:auto auto;justify-self:center;gap:3px 14px;padding:8px 18px}
+body.send #visitor-stats:not(:empty)::before{content:"함께하고 있는 학교";grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
 .send #info.error{color:#a11313}
 </style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
@@ -241,17 +243,17 @@ function closing(){
 }
 setInterval(closing,1000)
 function send(){
-body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>연락처 등 개인정보는 적지 마세요.</p></main>'
+body.className='send';body.innerHTML='<main><small>GRADUATION DAY</small><h1>졸업을 축하해!</h1><p>아이에게 전하고 싶은 한마디를 남겨 주세요.</p><form class="glass"><textarea aria-label="축하 메시지" maxlength="80" placeholder="우리 아이에게…"></textarea><div id="icons"></div><div class="actions"><span id="count">0 / 80</span><button class="submit" aria-label="메시지 보내기" disabled><svg width="30" height="30" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></div></form><p id="info" role="status">보낸 글은 행사장 화면에 공개됩니다.<br>이름, 연락처, 주소는 적지 마세요.</p></main>'
 let icon=0;const field=$('textarea'),btn=$('.submit')
 icons.forEach((v,i)=>{let el=document.createElement('button');el.type='button';el.textContent=v;el.setAttribute('aria-label',names[i]);el.setAttribute('aria-pressed',!i);el.onclick=()=>{icon=i;[...$('#icons').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};$('#icons').append(el)})
 const info=$('#info'),notice=info.innerHTML
 field.setAttribute('aria-describedby','info')
 let shake
-function rejectMessage(){
+function rejectMessage(reason){
  try{localStorage.removeItem(storeKey)}catch{}
  field.setAttribute('aria-invalid','true')
  info.classList.add('error')
- info.textContent='상처를 주거나 다른 친구를 배제하는 말, 자음만 쓴 글이나 반복 표현은 보내기 어려워요.'
+ info.textContent=reason==='privacy'?'개인정보가 포함된 것 같아요. 이름, 연락처, 주소 등을 빼고 다시 보내 주세요.':'상처를 주거나 다른 친구를 배제하는 말, 자음만 쓴 글이나 반복 표현은 보내기 어려워요.'
  field.focus()
  shake?.cancel()
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -290,7 +292,10 @@ async function deliver(payload){
  $('#info').textContent='참여 주소를 확인해 주세요. 작성한 내용은 남아 있어요.'
  field.readOnly=false;btn.disabled=false;posting=false
  for(const button of $('#icons').children)button.disabled=false
- if(r.status===400&&(await r.json().catch(()=>null))?.error==='content')rejectMessage()
+ if(r.status===400){
+  const reason=(await r.json().catch(()=>null))?.error
+  if(reason==='content'||reason==='privacy')rejectMessage(reason)
+ }
  return
  }
  }catch{}
@@ -299,7 +304,7 @@ async function deliver(payload){
  }
  try{localStorage.removeItem(storeKey)}catch{}
  $('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[payload.icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>'
- $('.again').onclick=send
+ $('.again').onclick=()=>{const counter=$('#visitor-stats');send();if(counter)body.append(counter)}
 }
 $('form').onsubmit=e=>{e.preventDefault();if(!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
 try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&saved.op==='post'&&saved.nonce&&saved.body)deliver(saved)}catch{}

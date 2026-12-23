@@ -165,15 +165,14 @@ body.send #message-stats{display:grid;font:500 12px/1.35 system-ui,sans-serif;wh
 body.send #message-stats small{grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
 .send #info.error{color:#a11313}
 .network{display:flex;align-items:center;gap:.52em;margin-top:.62em;color:#fff;font:600 clamp(12px,1.05vw,20px)/1.35 system-ui,sans-serif;letter-spacing:-.025em;white-space:nowrap;text-shadow:0 1px 4px #0006}
-.demo .network,.network svg,.network .spinner{display:none}
-.signal{display:flex;align-items:end;gap:.13em;height:1em}
-.signal i{width:.21em;border-radius:.07em;background:#92949b}
+.demo .network,.network .spinner{display:none}
+.signal{position:relative;display:flex;align-items:end;gap:2px;height:1em;flex:none}
+.signal i{width:3px;flex:none;border-radius:.07em;background:#92949b}
 .signal i:nth-child(1){height:32%}.signal i:nth-child(2){height:54%}.signal i:nth-child(3){height:76%}.signal i:nth-child(4){height:100%}
 .signal i.lit{background:white}
 .network[data-state=slow]{color:#ffab43}
 .network[data-state=lost]{color:#ff5353}
-.network[data-state=lost] .signal{display:none}
-.network[data-state=lost] svg{display:block;width:1.25em;height:1.25em}
+.network[data-state=lost] .signal::after{content:"";position:absolute;left:-10%;top:46%;width:120%;height:2px;background:currentColor;transform:rotate(38deg);border-radius:2px;box-shadow:0 0 0 1px #0004}
 .network[data-state=lost] .label{animation:lostPulse 1.5s ease-in-out infinite}
 .network[data-state=lost] .spinner{display:block;width:.95em;height:.95em;border:.13em solid #ffffff50;border-top-color:white;border-radius:50%;animation:retrySpin 1s linear infinite}
 @keyframes lostPulse{50%{opacity:.45}}
@@ -362,7 +361,7 @@ else {
  Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(()=>studioDock().catch(()=>{})).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
 }
 async function live(){
-body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1><div class="network" role="status" aria-label="네트워크 연결 상태"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l20 20M2 8q2-2 4-2.8M10 4a16 16 0 0 1 12 4M5 12a11 11 0 0 1 5-2.5M15 9.5q2 .6 4 2.5M8.5 16a5 5 0 0 1 6-1M12 20h.1"/></svg><span class="label">연결 확인 중</span><span class="spinner" aria-hidden="true"></span></div></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
+body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1><div class="network" role="status" aria-label="네트워크 연결 상태"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="label">연결 확인 중</span><span class="spinner" aria-hidden="true"></span></div></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
 const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
 dialog.innerHTML='<button id="dismiss" aria-label="닫기">×</button><h2>축하 메시지 보내기</h2>'+qr+'<button id="printQr">인쇄하기</button>'
 wall.append(dialog);$('header').prepend($('aside'))
@@ -513,7 +512,9 @@ async function poll(){
   }
   idle=changed?0:idle+1
   failures=0
-  connection(!navigator.onLine?'lost':ms<600?'stable':'slow',ms<250?4:ms<600?3:ms<1200?2:1)
+  const level=ms<250?4:ms<600?3:ms<1200?2:1
+  if(navigator.onLine)connection(level>=3?'stable':'slow',level)
+  else connection('lost')
  }catch{
   failures++
   connection(!navigator.onLine||failures>=2?'lost':'slow')

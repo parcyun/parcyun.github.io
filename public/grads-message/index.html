@@ -37,7 +37,7 @@ aside{background:white;border-radius:24px;color:#222;padding:8px 8px 16px;text-a
 .send{background:radial-gradient(85% 75% at 5% 0,#ffe3aa,transparent),radial-gradient(90% 65% at 98% 91%,#f3c8bc,transparent),#fff9ef;min-height:100svh;color:#25221f;display:grid;place-items:center;padding:28px 18px}
 main{width:min(100%,460px);min-width:0}main h1{font-size:clamp(32px,8vw,43px);letter-spacing:-.06em;margin:18px 0 12px}main p{color:#695e55;line-height:1.6;font-size:16px}
 form.glass{margin:28px 0 20px;padding:20px;border-radius:32px;background:#ffffffad;border-color:white;box-shadow:0 20px 60px #79541413}
-textarea{font:550 21px/1.55 P,sans-serif;background:none;border:none;outline:none;resize:none;width:100%;height:155px;color:inherit}textarea::placeholder{color:#968d83}
+textarea{font:500 21px/1.55 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:none;border:none;outline:none;resize:none;width:100%;height:155px;color:inherit}textarea::placeholder{color:#968d83}
 #icons,.actions{display:flex;align-items:center;justify-content:space-between;gap:4px}#icons{border-top:1px solid #0001;padding:18px 0}
 #icons button{border-radius:50%;width:18%;max-width:60px;aspect-ratio:1;font-size:clamp(23px,7vw,31px);padding:0;transition:.2s}#icons [aria-pressed=true]{background:#ffeac0;box-shadow:inset 0 0 0 2px #ffb11a;transform:scale(1.07)}
 .actions{color:#766d63;font-size:14px}.submit{width:56px;height:56px;border-radius:50%;background:#ffb11a;color:#1e1914;display:grid;place-items:center}.submit:disabled{background:#ddd6cb;color:white}
@@ -257,19 +257,28 @@ function rejectMessage(){
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
  shake=field.animate([0,-6,6,-6,6,-5,5,-3,3,0].map(x=>({transform:'translateX('+x+'px)'})),360)
 }
-field.oninput=()=>{
+let composing=false
+field.addEventListener('compositionstart',()=>{composing=true})
+field.addEventListener('compositionend',()=>{composing=false;updateInput()})
+field.oninput=e=>{if(!composing&&!e.isComposing)updateInput()}
+function updateInput(){
  if(field.hasAttribute('aria-invalid')){
  shake?.cancel()
  field.removeAttribute('aria-invalid')
  info.classList.remove('error')
  info.innerHTML=notice
  }
- $('#count').textContent=field.value.length+' / 80';btn.disabled=!field.value.trim()}
+ const count=$('#count'),label=field.value.length+' / 80'
+ if(count.textContent!==label)count.textContent=label
+ const disabled=!field.value.trim()
+ if(btn.disabled!==disabled)btn.disabled=disabled
+}
 const storeKey='grad-draft-'+dest
 let posting=false
 async function deliver(payload){
  if(posting)return
- field.value=payload.body;field.oninput();$('#icons').children[payload.icon]?.click()
+ if(field.value!==payload.body)field.value=payload.body
+ updateInput();$('#icons').children[payload.icon]?.click()
  posting=true
  try{localStorage.setItem(storeKey,JSON.stringify(payload))}catch{}
  field.readOnly=true;btn.disabled=true
@@ -295,7 +304,7 @@ async function deliver(payload){
  $('main').innerHTML='<div style="text-align:center"><div style="font-size:72px">'+icons[payload.icon]+'</div><h1>마음을 보냈어요!</h1><p>축하 메시지가 행사장 화면에 나타납니다.</p><button class="again">한 번 더 쓰기</button></div>'
  $('.again').onclick=send
 }
-$('form').onsubmit=e=>{e.preventDefault();if(!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
+$('form').onsubmit=e=>{e.preventDefault();if(!composing&&!posting&&field.value.trim())deliver({op:'post',id:dest,icon,body:field.value,nonce:crypto.randomUUID()})}
 try{const saved=JSON.parse(localStorage.getItem(storeKey));if(saved?.id===dest&&saved.op==='post'&&saved.nonce&&saved.body)deliver(saved)}catch{}
 
 }

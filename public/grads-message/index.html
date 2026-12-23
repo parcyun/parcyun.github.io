@@ -164,10 +164,25 @@ textarea[aria-invalid=true]{background:#fff0f0;color:#991b1b;outline:2px solid #
 body.send #message-stats{display:grid;font:500 12px/1.35 system-ui,sans-serif;white-space:nowrap;grid-template-columns:auto auto;justify-self:center;gap:3px 14px;padding:8px 18px}
 body.send #message-stats small{grid-column:1/-1;text-align:center;font:500 11px/1.4 system-ui,sans-serif;letter-spacing:0;color:#fff}
 .send #info.error{color:#a11313}
+.network{display:flex;align-items:center;gap:.52em;margin-top:.62em;color:#fff;font:600 clamp(12px,1.05vw,20px)/1.35 system-ui,sans-serif;letter-spacing:-.025em;white-space:nowrap;text-shadow:0 1px 4px #0006}
+.demo .network,.network svg,.network .spinner{display:none}
+.signal{display:flex;align-items:end;gap:.13em;height:1em}
+.signal i{width:.21em;border-radius:.07em;background:#92949b}
+.signal i:nth-child(1){height:32%}.signal i:nth-child(2){height:54%}.signal i:nth-child(3){height:76%}.signal i:nth-child(4){height:100%}
+.signal i.lit{background:white}
+.network[data-state=slow]{color:#ffab43}
+.network[data-state=lost]{color:#ff5353}
+.network[data-state=lost] .signal{display:none}
+.network[data-state=lost] svg{display:block;width:1.25em;height:1.25em}
+.network[data-state=lost] .label{animation:lostPulse 1.5s ease-in-out infinite}
+.network[data-state=lost] .spinner{display:block;width:.95em;height:.95em;border:.13em solid #ffffff50;border-top-color:white;border-radius:50%;animation:retrySpin 1s linear infinite}
+@keyframes lostPulse{50%{opacity:.45}}
+@keyframes retrySpin{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){.network[data-state=lost] :is(.label,.spinner){animation:none}}
 </style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
-const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:12000),body:JSON.stringify(data)})
+const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:data.op==='read'?6000:12000),body:JSON.stringify(data)})
 const qr='<div class="qr" role="img" aria-label="졸업 축하 메시지 QR"></div>'
 let room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation-view')||'null'):null
 if(room&&!room.school){sessionStorage.removeItem('graduation-view');room=null;history.replaceState(null,'',location.pathname)}
@@ -344,10 +359,10 @@ else if(dest){
 }
 else {
  const asset=file=>new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=file;el.onload=resolve;el.onerror=reject;document.head.append(el)})
- Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(studioDock).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
+ Promise.all([asset('./photos.js'),asset('./dexter-qr.js?v=20261218-host')]).then(live).then(()=>studioDock().catch(()=>{})).catch(()=>{body.innerHTML='<p style="padding:40px">화면을 불러올 수 없어요. <button onclick="location.reload()">다시 시도</button></p>'})
 }
 async function live(){
-body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
+body.innerHTML='<div class="wall"><header><div><small id="status">LIVE</small><h1>졸업을 축하해!</h1><div class="network" role="status" aria-label="네트워크 연결 상태"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l20 20M2 8q2-2 4-2.8M10 4a16 16 0 0 1 12 4M5 12a11 11 0 0 1 5-2.5M15 9.5q2 .6 4 2.5M8.5 16a5 5 0 0 1 6-1M12 20h.1"/></svg><span class="label">연결 확인 중</span><span class="spinner" aria-hidden="true"></span></div></div><nav class="glass"><button id="full">전체 화면</button></nav></header><footer><span>Designed by parcyun studio</span><aside tabindex="0" role="button" aria-label="QR 크게 보기">'+qr+'축하 메시지 보내기</aside></footer></div>'
 const wall=$('.wall'),full=$('#full'),dialog=document.createElement('dialog')
 dialog.innerHTML='<button id="dismiss" aria-label="닫기">×</button><h2>축하 메시지 보내기</h2>'+qr+'<button id="printQr">인쇄하기</button>'
 wall.append(dialog);$('header').prepend($('aside'))
@@ -370,7 +385,7 @@ async function photo(){
  setTimeout(photo,7600)
 }
 photo()
-let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],count=0,previous,seed=true
+let notes=['너의 새로운 시작을 응원해!','함께 웃었던 모든 날을 기억해','우리 딸, 정말 자랑스러워!','졸업 축하해! 사랑해','매일 한 뼘씩 자란 너에게 박수를','네가 걷는 길마다 꽃이 피길','멋진 중학생이 될 거야!','지금처럼 환하게 웃어 줘','첫 등교가 어제 같은데!','너의 꿈을 응원할게','건강하고 행복하자','늘 네 편이야','빛나는 내일을 기대해','함께여서 행복했어','한 걸음씩 천천히 가자','오늘의 너를 기억할게'].map((body,i)=>({body,icon:[0,1,2,0,3,4,2,1][i%8]})),queue=[],previous
 const rnd=(a,b)=>a+Math.random()*(b-a)
 const messageKey=note=>note.body.normalize('NFC').trim().replace(/\s+/gu,' ')
 let messages=notes
@@ -445,40 +460,84 @@ function start(){
  tick=setInterval(()=>{if(!document.hidden&&active.size<Math.min(n,messages.length))spawn()},22000/n)
 }
 let timer,savedWidth=innerWidth;window.onresize=()=>{if(!room&&Math.abs(savedWidth-innerWidth)<4)return;savedWidth=innerWidth;clearTimeout(timer);timer=setTimeout(start,250)}
-let sleepTimer,inflight=false,idle=0
-document.addEventListener('visibilitychange',()=>{
- clearTimeout(sleepTimer)
- if(!document.hidden&&room)poll()
-})
+const network=$('.network'),bars=network.querySelectorAll('i')
+function connection(state,level=0){
+ const label={stable:'안정적',slow:'불안정',lost:'끊김'}[state]
+ if(network.dataset.state!==state){
+  network.dataset.state=state
+  network.querySelector('.label').textContent=label
+ }
+ bars.forEach((bar,i)=>bar.classList.toggle('lit',i<level))
+}
+const cacheKey='graduation-wall-v1'
+function useRows(rows){
+ const before=new Set(notes.map(note=>note.id)),current=new Set(rows.map(note=>note.id))
+ const removed=notes.some(note=>!current.has(note.id))
+ if(!removed&&rows.every(note=>before.has(note.id)))return false
+ const first=!notes.length
+ notes=rows;queue=[];iconBag=[]
+ messages=[...new Map(rows.map(note=>[messageKey(note),note])).values()]
+ if(removed||first)start()
+ else if(active.size<(innerWidth<760?8:16))spawn(.04)
+ return true
+}
+function restore(){
+ if(notes.length)return
+ try{
+  const saved=JSON.parse(sessionStorage.getItem(cacheKey))
+  if(saved?.id===room.id&&Array.isArray(saved.rows))useRows(saved.rows)
+ }catch{}
+}
+let sleepTimer,inflight=false,idle=0,failures=0,cached=false
 async function poll(){
+ clearTimeout(sleepTimer)
  if(inflight||document.hidden)return
  inflight=true
+ const began=performance.now()
+ const slow=setTimeout(()=>{if(!failures&&navigator.onLine)connection('slow',1)},1200)
  try{
- const response=await api({op:'read',...room,snapshot:true})
- if(response.status===404||response.status===403){sessionStorage.removeItem('graduation-view');location.replace(location.pathname);return}
- if(!response.ok)throw Error()
- const rows=await response.json(), before=new Set(notes.map(note=>note.id)), current=new Set(rows.map(note=>note.id))
- const additions=rows.filter(note=>!before.has(note.id))
- const removed=notes.some(note=>!current.has(note.id))
- idle=additions.length||removed?0:idle+1
- if(additions.length||removed){
-  const first=!count
-  notes=rows;count=rows.length;queue=[];iconBag=[]
-  messages=[...new Map(rows.map(note=>[messageKey(note),note])).values()]
-  if(removed||(first&&!seed)){start()}
-  else if(active.size<(innerWidth<760?8:16))spawn(.04)
+  const response=await api({op:'read',...room,snapshot:true})
+  if([403,404,410].includes(response.status)){
+   sessionStorage.removeItem(cacheKey);sessionStorage.removeItem('graduation-view')
+   location.replace(location.pathname);return
+  }
+  if(!response.ok)throw Error()
+  const rows=await response.json()
+  if(!Array.isArray(rows))throw Error()
+  const ms=performance.now()-began
+  const changed=useRows(rows)
+  if(changed||!cached){
+   try{sessionStorage.setItem(cacheKey,JSON.stringify({id:room.id,rows}));cached=true}catch{
+    try{sessionStorage.removeItem(cacheKey)}catch{}
+   }
+  }
+  idle=changed?0:idle+1
+  failures=0
+  connection(!navigator.onLine?'lost':ms<600?'stable':'slow',ms<250?4:ms<600?3:ms<1200?2:1)
+ }catch{
+  failures++
+  connection(!navigator.onLine||failures>=2?'lost':'slow')
+  restore()
+ }finally{
+  clearTimeout(slow)
+  inflight=false
  }
- $('#status').textContent=room.school?room.school+' · '+room.code:count?'LIVE  ·  '+count+'개의 마음':'LIVE  ·  메시지를 기다리고 있어요'
- }catch{idle++;$('#status').textContent='다시 연결 중'}
- seed=false;inflight=false
- if(!document.hidden)sleepTimer=setTimeout(poll,idle<8?1100:idle<20?2600:6000)
+ if(!document.hidden)sleepTimer=setTimeout(poll,failures?Math.min(6000,1000*2**Math.min(3,failures-1)):idle<8?1100:idle<20?2600:6000)
 }
 if(!room){
  wall.classList.add('demo');$('#status').textContent='LIVE  ·  미리보기'
  start();gate(wall)
 }else{
  document.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
- if(room.school)$('#status').textContent=room.school+' · '+room.code;notes=[];poll().then(start)
+ $('#status').textContent=room.school+' · '+room.code
+ notes=[];messages=[]
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('./wall-cache.js').catch(()=>{})
+ function offline(){connection('lost');restore()}
+ window.addEventListener('offline',offline)
+ window.addEventListener('online',poll)
+ document.addEventListener('visibilitychange',poll)
+ if(!navigator.onLine)offline()
+ poll()
 }
 }
 async function studioDock(){

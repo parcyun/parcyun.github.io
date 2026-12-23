@@ -39,9 +39,13 @@ const icons=['❤️','😄','👍','👏','🌸']
 let initialized=false, inFlight=false, deleting=false, revision=0, pendingRows=null
 
 async function request(op,fields={}){
- const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,id:match[1],hostKey:match[2],...fields}),signal:AbortSignal.timeout(12000)})
+ const controller=new AbortController()
+ const timeout=setTimeout(()=>controller.abort(),12000)
+ try{
+ const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,id:match[1],hostKey:match[2],...fields}),signal:controller.signal})
  if(!response.ok)throw Object.assign(new Error('request'),{status:response.status})
- return response.json()
+ return await response.json()
+ }finally{clearTimeout(timeout)}
 }
 async function remove(item,ask){
  if(deleting||(ask&&!confirm('이 메시지를 라이브 화면에서 삭제할까요?')))return

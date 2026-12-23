@@ -182,12 +182,24 @@ body.send #message-stats small{grid-column:1/-1;text-align:center;font:500 11px/
 </style><body><script>
 const icons=['❤️','😄','👍','👏','🌸'],names=['하트','웃음','엄지','박수','꽃'],path=location.pathname,$=s=>document.querySelector(s),body=document.body
 const dest=location.hash.match(/^#([\w-]{16})$/)?.[1]
-const api=data=>fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(data.op==='post'?35000:data.op==='read'?6000:12000),body:JSON.stringify(data)})
+async function api(data){
+ const controller=new AbortController()
+ const timeout=setTimeout(()=>controller.abort(),data.op==='post'?35000:data.op==='read'?6000:12000)
+ try{
+  return await fetch('https://grads-message-4w2wsa3lwq-du.a.run.app/rooms',{method:'POST',headers:{'Content-Type':'application/json'},signal:controller.signal,body:JSON.stringify(data)})
+ }finally{clearTimeout(timeout)}
+}
 const qr='<div class="qr" role="img" aria-label="졸업 축하 메시지 QR"></div>'
-let room=location.hash==='#live'?JSON.parse(sessionStorage.getItem('graduation-view')||'null'):null
-if(room&&!room.school){sessionStorage.removeItem('graduation-view');room=null;history.replaceState(null,'',location.pathname)}
+let room=null
+if(location.hash==='#live'){
+ try{
+  const saved=JSON.parse(sessionStorage.getItem('graduation-view'))
+  if(saved?.school&&saved.id&&saved.secret)room=saved
+ }catch{}
+ if(!room)history.replaceState(null,'',location.pathname+location.search)
+}
 window.onhashchange=()=>location.reload()
-function gate(wall){
+function gate(wall,enterRoom){
  const gate=document.createElement('div');gate.className='gate'
  gate.innerHTML=`<form class="glass">
  <h2>졸업 메시지 라이브</h2>
@@ -221,11 +233,16 @@ function gate(wall){
  const result=await r.json()
  const {hostKey,...view}=result
  const storageKey='graduation-host:'+view.id
- if(hostKey)localStorage.setItem(storageKey,hostKey)
- const credential=hostKey||localStorage.getItem(storageKey)
+ let credential=hostKey,hostSaved=true
+ try{
+  if(hostKey)localStorage.setItem(storageKey,hostKey)
+  else credential=localStorage.getItem(storageKey)
+ }catch{hostSaved=false}
  function openWall(){
-  sessionStorage.setItem('graduation-view',JSON.stringify(view))
-  location.hash='live'
+  try{sessionStorage.setItem('graduation-view',JSON.stringify(view))}catch{}
+  history.replaceState(null,'','#live')
+  gate.remove()
+  enterRoom(view)
  }
  if(credential){
   const link=new URL('./admin.html',location.href)
@@ -234,6 +251,7 @@ function gate(wall){
   dialog.className='glass host-qr'
   dialog.style.cssText='color:white;text-align:center;padding:24px;max-width:min(400px,90vw);border-radius:28px'
   dialog.innerHTML='<h2>호스트 전용 관리자 QR</h2><p>휴대폰으로 스캔해 메시지를 관리하세요.</p><div class="qr" style="width:210px;margin:16px auto;background:white"></div><p>이 QR은 진행자만 보관해 주세요.</p><a target="_blank" rel="noopener">관리 화면 열기</a><br><button type="button" autofocus>메시지 화면 열기 →</button>'
+  if(!hostSaved)dialog.querySelectorAll('p')[1].textContent='이 브라우저에는 관리자 권한이 저장되지 않아요. 진행자만 QR을 따로 보관해 주세요.'
   dialog.querySelector('.qr').innerHTML=makeHostQR(link.href)
   dialog.querySelector('a').href=link.href
   dialog.querySelector('button').onclick=openWall
@@ -254,9 +272,9 @@ function gate(wall){
 const cutoff=Date.parse('2027-03-01T00:00:00+09:00')
 function closing(){
  if(Date.now()<cutoff)return
- if(!sessionStorage.getItem('closed-grads')){sessionStorage.setItem('closed-grads','1');location.reload()}
+ location.reload()
 }
-setInterval(closing,1000)
+if(Date.now()<cutoff)setInterval(closing,1000)
 let countRequest=0
 async function refreshMessageCounts(){
  const request=++countRequest
@@ -499,7 +517,7 @@ async function poll(){
  try{
   const response=await api({op:'read',...room,snapshot:true})
   if([403,404,410].includes(response.status)){
-   sessionStorage.removeItem(cacheKey);sessionStorage.removeItem('graduation-view')
+   try{sessionStorage.removeItem(cacheKey);sessionStorage.removeItem('graduation-view')}catch{}
    location.replace(location.pathname);return
   }
   if(!response.ok)throw Error()
@@ -529,12 +547,16 @@ async function poll(){
 }
 if(!room){
  wall.classList.add('demo');$('#status').textContent='LIVE  ·  미리보기'
- start();gate(wall)
-}else{
- document.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
+ start();gate(wall,enterRoom)
+}else enterRoom(room)
+function enterRoom(view){
+ room=view
+ wall.classList.remove('demo')
+ $('.ps-service-qr')?.setAttribute('aria-label','축하 메시지 QR 크게 보기')
+ wall.querySelectorAll('.qr').forEach(el=>el.innerHTML=makeQR('https://parcyun.github.io/grads-message/#'+room.id))
  $('#status').textContent=room.school+' · '+room.code
- notes=[];messages=[]
- if('serviceWorker' in navigator)navigator.serviceWorker.register('./wall-cache.js').catch(()=>{})
+ notes=[];messages=[];queue=[];start()
+ try{navigator.serviceWorker?.register('./wall-cache.js').catch(()=>{})}catch{}
  function offline(){connection('lost');restore()}
  window.addEventListener('offline',offline)
  window.addEventListener('online',poll)
@@ -554,11 +576,9 @@ async function studioDock(){
  if(!row)return
  const avatar=document.createElement('button');avatar.dataset.studioMenu='';avatar.type='button';row.prepend(avatar)
  const counter=document.createElement('div');counter.id='visitor-stats';counter.className='ps-visits ps-visits-float';counter.innerHTML='<span class="ps-visits-item">오늘 <b>–</b></span><span class="ps-visits-item">전체 <b>–</b></span>';body.append(counter)
- if(room){
  const trigger=$('.ps-service-qr')
- trigger.setAttribute('aria-label','축하 메시지 QR 크게 보기')
- trigger.addEventListener('click',event=>{event.stopImmediatePropagation();$('aside').click()},true)
- }
+ if(room)trigger?.setAttribute('aria-label','축하 메시지 QR 크게 보기')
+ trigger?.addEventListener('click',event=>{if(room){event.stopImmediatePropagation();$('aside').click()}},true)
  await Promise.all([load('/visitor-counter.js?v=20261215-grad'),import('/game-footer.js?v=20261215-grad'),load('/service-context.js?v=20261208-tenten-scope-1')])
  await load('/ps-footer.js?v=20261216-panels-1')
  const {createStudioMenu}=await import('/studio-menu.js')
